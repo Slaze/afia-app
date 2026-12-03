@@ -6,124 +6,173 @@
         "id": "zcJQQrFUgsU",
         "title": "THE LANDMARK EFFECT: INSIDE THE  ONGOING TRANSFORMATION OF NIKE LAKE RESORT | PART 1",
         "section": "AFIA SPOTLIGHT",
-        "views": 25000,
-        "likes": 0
+        "views": 25897,
+        "likes": 427
       },
       {
         "id": "_U4Y71eKDys",
         "title": "ENUGU’S NEW CNG BUSES HIT THE ROAD | PASSENGER EXPERIENCE AT HOLY GHOST TERMINAL",
         "section": "MAN ON THE STREET",
-        "views": 20000,
-        "likes": 0
+        "views": 20121,
+        "likes": 319
       },
       {
         "id": "0AwJ5ZIUaco",
         "title": "PETER OBI–KWANKWASO TICKET: NDC HOLDS ENUGU TOWN HALL AHEAD OF 2027 ELECTIONS",
         "section": "LIVE",
-        "views": 10000,
-        "likes": 0
+        "views": 10372,
+        "likes": 96
       },
       {
         "id": "E_b6BCJTGZI",
         "title": "ENUGU SMART GREEN SCHOOLS LAUNCH | GOVERNOR PETER MBAH SPECIAL BROADCAST",
         "section": "AFIA DOCUMENTARIES",
-        "views": 8200,
-        "likes": 0
+        "views": 8240,
+        "likes": 212
       },
       {
         "id": "mION_2Pu2w4",
         "title": "IGNORE YUSUF DATTI BABA-AHMED, HE IS JUST DISGRUNTLED — EMMA AZIKEN REACTS TO PETER OBI CONTROVERSY",
         "section": "THE AM SHOW",
         "views": 7400,
-        "likes": 0
+        "likes": 107
       },
       {
         "id": "OAUyhe-G3Ao",
         "title": "ENUGU STATE TO COMMISSION HOTEL PRESIDENTIAL | FROM ABANDONMENT TO ICONIC REBIRTH",
         "section": "ENUGU KWENU",
-        "views": 7000,
-        "likes": 0
+        "views": 7072,
+        "likes": 153
       },
       {
         "id": "YPeZq7QFPNA",
         "title": "LIVE: APC SOUTH-EAST PRESIDENTIAL CAMPAIGN RALLY",
         "section": "LIVE",
-        "views": 6000,
-        "likes": 0
+        "views": 6084,
+        "likes": 15
       },
       {
         "id": "z-bJf1Grz64",
         "title": "NWANNE DI NA PETER MBAH: ENUGU SET FOR GRAND ASSEMBLY AT MICHAEL OKPARA SQUARE",
         "section": "LIVE",
-        "views": 4900,
-        "likes": 0
+        "views": 4990,
+        "likes": 15
       }
     ],
     "mostLiked": [
       {
-        "id": "Kqh8QS_Dnnc",
-        "title": "ANAMBRA DECIDES 2025 | LIVE ELECTION COVERAGE ON AFIA TV",
-        "section": "ANAMBRA ELECTION 2025",
-        "views": 2257,
-        "likes": 17
-      }
-    ],
-    "trending": [
-      {
-        "id": "ot-TWOF_qag",
-        "title": "LIVE: TINUBU FLAGS OFF CONSTRUCTION OF 660MW COAL-FIRED POWER PLANT IN ENUGU | GOV. PETER MBAH",
-        "section": "LIVE",
-        "views": 3300,
-        "likes": 0
+        "id": "zcJQQrFUgsU",
+        "title": "THE LANDMARK EFFECT: INSIDE THE  ONGOING TRANSFORMATION OF NIKE LAKE RESORT | PART 1",
+        "section": "AFIA SPOTLIGHT",
+        "views": 25897,
+        "likes": 427
       },
       {
-        "id": "YPeZq7QFPNA",
-        "title": "LIVE: APC SOUTH-EAST PRESIDENTIAL CAMPAIGN RALLY",
-        "section": "LIVE",
-        "views": 6000,
-        "likes": 0
+        "id": "_U4Y71eKDys",
+        "title": "ENUGU’S NEW CNG BUSES HIT THE ROAD | PASSENGER EXPERIENCE AT HOLY GHOST TERMINAL",
+        "section": "MAN ON THE STREET",
+        "views": 20121,
+        "likes": 319
       },
       {
-        "id": "c4OL6ukqqaA",
-        "title": "TOP VIEW ESTATE DEMOLITION: COURT DENIES AUTHORISING DESTRUCTION OF 30–40 PROPERTIES IN ENUGU",
-        "section": "News Today",
-        "views": 1600,
-        "likes": 0
+        "id": "E_b6BCJTGZI",
+        "title": "ENUGU SMART GREEN SCHOOLS LAUNCH | GOVERNOR PETER MBAH SPECIAL BROADCAST",
+        "section": "AFIA DOCUMENTARIES",
+        "views": 8240,
+        "likes": 212
+      },
+      {
+        "id": "OAUyhe-G3Ao",
+        "title": "ENUGU STATE TO COMMISSION HOTEL PRESIDENTIAL | FROM ABANDONMENT TO ICONIC REBIRTH",
+        "section": "ENUGU KWENU",
+        "views": 7072,
+        "likes": 153
+      },
+      {
+        "id": "qxUsk_y8RM8",
+        "title": "SOUTH EAST STUDENTS COMPLETE INTERNATIONAL STEM OLYMPIAD | RESULTS AWAITED",
+        "section": "AFIA DOCUMENTARIES",
+        "views": 3637,
+        "likes": 132
+      },
+      {
+        "id": "PywZ_kqj-S0",
+        "title": "ENUGU’S CNG REVOLUTION: TERMINALS, BUSES & THE ROAD AHEAD",
+        "section": "ENUGU KWENU",
+        "views": 4824,
+        "likes": 109
+      },
+      {
+        "id": "mION_2Pu2w4",
+        "title": "IGNORE YUSUF DATTI BABA-AHMED, HE IS JUST DISGRUNTLED — EMMA AZIKEN REACTS TO PETER OBI CONTROVERSY",
+        "section": "THE AM SHOW",
+        "views": 7400,
+        "likes": 107
       },
       {
         "id": "0AwJ5ZIUaco",
         "title": "PETER OBI–KWANKWASO TICKET: NDC HOLDS ENUGU TOWN HALL AHEAD OF 2027 ELECTIONS",
         "section": "LIVE",
-        "views": 10000,
-        "likes": 0
+        "views": 10372,
+        "likes": 96
+      }
+    ],
+    "trending": [
+      {
+        "id": "HoCDxjsCvvo",
+        "title": "3,600MW POWER AMBITION: ENUGU’S COAL PROJECT RAISES HOPES FOR JOBS AND CHEAPER ELECTRICITY",
+        "section": "AROUND THE REGION",
+        "views": 4482,
+        "likes": 38
+      },
+      {
+        "id": "ot-TWOF_qag",
+        "title": "LIVE: TINUBU FLAGS OFF CONSTRUCTION OF 660MW COAL-FIRED POWER PLANT IN ENUGU | GOV. PETER MBAH",
+        "section": "LIVE",
+        "views": 3591,
+        "likes": 25
+      },
+      {
+        "id": "YPeZq7QFPNA",
+        "title": "LIVE: APC SOUTH-EAST PRESIDENTIAL CAMPAIGN RALLY",
+        "section": "LIVE",
+        "views": 6084,
+        "likes": 15
+      },
+      {
+        "id": "L7ivyw4kekQ",
+        "title": "SINOMART IS HERE! WHAT ARE ENUGU RESIDENTS SAYING ABOUT THE NEW STORE?",
+        "section": "AROUND THE REGION",
+        "views": 1128,
+        "likes": 12
+      },
+      {
+        "id": "c4OL6ukqqaA",
+        "title": "TOP VIEW ESTATE DEMOLITION: COURT DENIES AUTHORISING DESTRUCTION OF 30–40 PROPERTIES IN ENUGU",
+        "section": "News Today",
+        "views": 1677,
+        "likes": 13
+      },
+      {
+        "id": "0AwJ5ZIUaco",
+        "title": "PETER OBI–KWANKWASO TICKET: NDC HOLDS ENUGU TOWN HALL AHEAD OF 2027 ELECTIONS",
+        "section": "LIVE",
+        "views": 10372,
+        "likes": 96
       },
       {
         "id": "J5ty0IwCHNk",
         "title": "SINOMART PROMISES QUALITY PRODUCTS AND AFFORDABLE PRICES AS IT OPENS IN ENUGU",
         "section": "AROUND THE REGION",
-        "views": 2000,
-        "likes": 0
+        "views": 2076,
+        "likes": 32
       },
       {
         "id": "z-bJf1Grz64",
         "title": "NWANNE DI NA PETER MBAH: ENUGU SET FOR GRAND ASSEMBLY AT MICHAEL OKPARA SQUARE",
         "section": "LIVE",
-        "views": 4900,
-        "likes": 0
-      },
-      {
-        "id": "zaF-U5cl15M",
-        "title": "GOV. PETER MBAH PRESENTS MANIFESTO PERFORMANCE UPDATE",
-        "section": "LIVE",
-        "views": 4100,
-        "likes": 0
-      },
-      {
-        "id": "DNSrMO0A-Ms",
-        "title": "EXPERIENCE NIGERIA'S RICH HERITAGE! NAFEST OFFICIAL OPENING CEREMONY LIVE FROM OKPARA SQUARE",
-        "section": "LIVE",
-        "views": 1500,
-        "likes": 0
+        "views": 4990,
+        "likes": 15
       }
     ]
   },
@@ -135,8 +184,9 @@
         {
           "id": "BPh9D5FpX_o",
           "title": "MIDNIGHT MARKET BLACK FRIDAY SALES SPECIAL",
-          "views": 116,
-          "likes": 0,
+          "views": 120,
+          "likes": 4,
+          "published": "2026-11-28T09:19:36-08:00",
           "chat": []
         }
       ]
@@ -148,16 +198,17 @@
         {
           "id": "iLaqAUXsopA",
           "title": "PRESS FREEDOM UNDER PRESSURE? JOURNALIST FRIDAY ALEFIA SHARES DETENTION ORDEAL",
-          "views": 1400,
-          "likes": 0,
+          "views": 1468,
+          "likes": 13,
+          "published": "2026-02-02T10:33:21-08:00",
           "chat": [
             {
               "name": "chrisdollaTv",
-              "text": "I'm writing a commentary on this."
+              "text": "Might write and keep as usual not everything I write I publish."
             },
             {
               "name": "chrisdollaTv",
-              "text": "Might write and keep as usual not everything I write I publish."
+              "text": "I'm writing a commentary on this."
             },
             {
               "name": "Ugojah",
@@ -168,43 +219,49 @@
         {
           "id": "7ydOLX9sFqA",
           "title": "“EBONYI IS ONE OF THE BACKWARD STATES IN THE REGION.\"",
-          "views": 262,
-          "likes": 0,
+          "views": 263,
+          "likes": 4,
+          "published": "2026-09-07T22:36:41-07:00",
           "chat": []
         },
         {
           "id": "OQHqru2WOLs",
           "title": "“GEN MUSA IS TALKING TOO MUCH” | KIDNAPPING FEARS RAISE QUESTIONS OVER NIGERIA’S SECURITY",
           "views": 70,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-07T22:29:50-07:00",
           "chat": []
         },
         {
           "id": "71Ad_UK4YMc",
           "title": "IS ATIKU’S FUEL SUBSIDY RETURN PLAN REALISTIC? | WILL NIGERIA BE OK?",
           "views": 51,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-07T13:20:15-07:00",
           "chat": []
         },
         {
           "id": "iL8RXrlEpaU",
           "title": "SERAP DEMANDS ANSWERS OVER ₦78.8BN SOCIAL SAFETY NET FUNDS | WHERE ARE THE MONIES?",
           "views": 65,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-07T13:07:41-07:00",
           "chat": []
         },
         {
           "id": "NwSCEPPrOCA",
           "title": "NDLEA INTERCEPTS FUEL TANKER LOADED WITH 2,145KG OF CANNABIS",
           "views": 53,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-09-07T13:00:46-07:00",
           "chat": []
         },
         {
           "id": "f0iARKApQSY",
           "title": "UNN SPECIAL NEEDS STUDENTS SHOWCASE EXTRAORDINARY ABILITIES | MORE THAN LIMITS",
           "views": 147,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-09-07T11:34:05-07:00",
           "chat": [
             {
               "name": "ugwuanyichristian7249",
@@ -216,7 +273,8 @@
           "id": "lEyx-ubfcRI",
           "title": "PROJECT VANGUARD PUSHES INDIGENOUS FILM REVIVAL, EYES TWO GUINNESS WORLD RECORD ATTEMPTS",
           "views": 90,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-09-07T11:17:19-07:00",
           "chat": [
             {
               "name": "fistandpen2505",
@@ -228,14 +286,16 @@
           "id": "hABXI4rcxjk",
           "title": "FRUSTRATION AS BENIN–AGBOR EXPRESSWAY GRIDLOCK PERSISTS",
           "views": 153,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-07T09:45:12-07:00",
           "chat": []
         },
         {
           "id": "mION_2Pu2w4",
           "title": "IGNORE YUSUF DATTI BABA-AHMED, HE IS JUST DISGRUNTLED — EMMA AZIKEN REACTS TO PETER OBI CONTROVERSY",
           "views": 7400,
-          "likes": 0,
+          "likes": 107,
+          "published": "2026-09-07T09:36:49-07:00",
           "chat": [
             {
               "name": "Albert-yc8lf",
@@ -246,28 +306,28 @@
               "text": "If Datti Baba Ahmed could turn around to attack his former principal in this manner, it shows that trusting any politician is a project bein"
             },
             {
-              "name": "enjay4381",
-              "text": "Very well said sir. Datti has no electoral value,he over rates himself,some one that couldn’t even win his pooling unit,the noise maker didn"
-            },
-            {
               "name": "chinomsoobiekea6076",
               "text": "Datti said Ahmed Tinubu should not handover any of the opposition leader leader even if he loses election shows that Datti Baba-Ahmed is an "
             },
             {
-              "name": "ebasski4958",
-              "text": "Datti has zero electoral value. Religious and ethnic bigot. Working for Atiku. That jab wasn’t kudos for Tinubu. It was aimed at Obi’s growi"
-            },
-            {
-              "name": "ougidenwajiudo7266",
-              "text": "HE IS NAIVE TO PUSH A CLUELESS NARRATIVE. HE SHOULD ACCEPT THE CHANGE."
-            },
-            {
-              "name": "IhekeOkoronkwo-h9t",
-              "text": "He is making himself look so stupid, even if he is being sponsored by his paymaster Tinubu, he should know that he is belittling himself"
-            },
-            {
               "name": "enjay4381",
-              "text": "Datti is just traumatized. So he was never a senator and he’s been busy brandishing that,na wa o."
+              "text": "Very well said sir. Datti has no electoral value,he over rates himself,some one that couldn’t even win his pooling unit,the noise maker didn"
+            },
+            {
+              "name": "elizabethidemudia6039",
+              "text": "That is politics for you ,"
+            },
+            {
+              "name": "JohnOsita-x3m",
+              "text": "Datti Baba Ahmed should have stayed in LP pick the Presidential ticket & run since he thinks OBI should have stayed. As Obi's former running"
+            },
+            {
+              "name": "ObjectiveObserver-xh4vk",
+              "text": "If Peter Obi had not left LP , Tinubu would have destroyed LP . So Peter Obi made a smart political move. Datti is politically naive."
+            },
+            {
+              "name": "chrisenyanko6684",
+              "text": "Same Daniel bwala"
             }
           ]
         },
@@ -275,28 +335,32 @@
           "id": "BLXayt8iRx0",
           "title": "FAKE PFIPC PROBE: REPS UNCOVER 12 FAKE AGENCIES, 58 BANK ACCOUNTS | CECE EMECHEBE",
           "views": 322,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-09-06T04:52:42-07:00",
           "chat": []
         },
         {
           "id": "4XuRqn1tUuY",
           "title": "“WE DON’T HAVE MANY ENVIRONMENTAL LAWS TO GUIDE PEOPLE”",
           "views": 59,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-06T04:46:27-07:00",
           "chat": []
         },
         {
           "id": "vv_sS_R1P_g",
           "title": "'THE ONLY THING SOME POLITICIANS IN NIGERIA ARE AFRAID OF IS A FREE AND FAIR ELECTION' – BARR. CHIDI",
           "views": 365,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-09-06T04:39:53-07:00",
           "chat": []
         },
         {
           "id": "dec8iTMcmBw",
           "title": "'IF THE PRESIDENT IS INNOCENT, THEN WHY IS HE SPENDING BILLIONS ON STOPPING IT GOING PUBLIC' - CHIDI",
-          "views": 2400,
-          "likes": 0,
+          "views": 2499,
+          "likes": 29,
+          "published": "2026-09-06T04:34:07-07:00",
           "chat": [
             {
               "name": "buzuzu2000",
@@ -315,8 +379,9 @@
         {
           "id": "z9kln95rwEo",
           "title": "\"ENUGU TERMINALS NEED TO BE MAINTAINED BETTER\"- NNAMDI OBANYA",
-          "views": 2200,
-          "likes": 0,
+          "views": 2219,
+          "likes": 40,
+          "published": "2026-09-05T11:26:23-07:00",
           "chat": [
             {
               "name": "ucheani2078",
@@ -339,24 +404,25 @@
               "text": "Na so black man things de be. If na white man or even Asian, all those recruited to work in the terminals will undergo intensive training co"
             },
             {
-              "name": "justinokolo7876",
-              "text": "Your audio quality is cracking up. Can only hear your guest well. Are you kidding me, how can GM Oprations/Manager managing CNG buses in Enu"
-            },
-            {
               "name": "CosmasUdeshucwu",
               "text": "A lot of noise about enugu terminal also very thing looks semi primitive, dirty everywhere"
             },
             {
               "name": "onwedaniel8753",
               "text": "Thank you Nnamdi.... I really respect Gov. Mbah.. but he has to urgently look into this Terminals ... Its going bad"
+            },
+            {
+              "name": "basilebekonye6571",
+              "text": "One of the problems is lack of governance. It must be clear who's responsible for what. Is Peter Mba supposed to do everything ? In Abia Sta"
             }
           ]
         },
         {
           "id": "yjYodDypsj4",
           "title": "HOLY GHOST BUS TERMINAL: HAS ORDER REALLY BEEN RESTORED? | ENUGU TRANSPORT UPDATE",
-          "views": 3000,
-          "likes": 0,
+          "views": 3005,
+          "likes": 58,
+          "published": "2026-09-05T11:22:57-07:00",
           "chat": [
             {
               "name": "ucheuzuigwenwali1318",
@@ -371,24 +437,24 @@
               "text": "Mbah should find Enugu people or Igbo people to manage these terminals. Period!"
             },
             {
-              "name": "basilebekonye6571",
-              "text": "Wow, Enugu Air Yoruba, Ground Transportation Yoruba. With all the universities and higher institutions in the state, does it mean Mba can't "
+              "name": "theaitrakkstudio",
+              "text": "Okay, progress check - weldone, afia tv"
             },
             {
               "name": "TonyBlend-s9n",
               "text": "What is the bond between governor Mbah and yoruba people And they keep messing up, yet he keep getting them involved in Enugu's affairs"
             },
             {
-              "name": "theaitrakkstudio",
-              "text": "Okay, progress check - weldone, afia tv"
+              "name": "basilebekonye6571",
+              "text": "Wow, Enugu Air Yoruba, Ground Transportation Yoruba. With all the universities and higher institutions in the state, does it mean Mba can't "
+            },
+            {
+              "name": "basilebekonye6571",
+              "text": "Enugu Ndo nu indeed"
             },
             {
               "name": "jembamoh",
               "text": "It also sounds like the terminal is run remotely. There has to be a proper management team on ground"
-            },
-            {
-              "name": "tmstms2769",
-              "text": "Rotten egg has no boundary. Enugu people have enter one chance car o. God have mercy."
             }
           ]
         },
@@ -396,14 +462,16 @@
           "id": "Dd76TdFAjdQ",
           "title": "2026 WAEC-WASSCE: MATTERS ARISING AS WAEC ADDRESSES KEY ISSUES | OLANREWAJU ADEKUNLE FADEHAN",
           "views": 267,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-05T11:12:58-07:00",
           "chat": []
         },
         {
           "id": "NIorPOK-hrE",
           "title": "CECE EMECHEBE REATES TO SHARAF ADEEN ALLI’S VIDEO WITH STUDENT SPARKS REACTIONS",
           "views": 110,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-09-05T04:48:35-07:00",
           "chat": []
         }
       ]
@@ -415,15 +483,17 @@
         {
           "id": "cgY_QRsMJk8",
           "title": "A TRIBUTE TO THE LATE FRANCIS DURU | NOLLYWOOD SHOW",
-          "views": 87,
-          "likes": 0,
+          "views": 89,
+          "likes": 2,
+          "published": "2026-11-04T02:02:13-08:00",
           "chat": []
         },
         {
           "id": "75ULDONM0U8",
           "title": "OLÓDÒ UPRISING, NOLLYWOOD CLASSICS & LATEST INDUSTRY GIST",
           "views": 116,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-08-12T06:22:07-07:00",
           "chat": [
             {
               "name": "Thekogiman",
@@ -435,35 +505,40 @@
           "id": "dea6IXzKxfo",
           "title": "The biggest driver of culture and tourism is film.",
           "views": 29,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-29T03:01:32-07:00",
           "chat": []
         },
         {
           "id": "JGQkAjCEwHI",
           "title": "There is still a cultural challenge we have in Igbo land",
           "views": 36,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-29T02:59:50-07:00",
           "chat": []
         },
         {
           "id": "cJ5Yi4eHgLI",
           "title": "We started with a kind of energy about telling the kind of stories that would make people talk.",
           "views": 31,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-29T02:56:46-07:00",
           "chat": []
         },
         {
           "id": "vkXHTJSgHEY",
           "title": "Everyone when Nollywood started was really targeting the market, the money, and commercial success.",
           "views": 46,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-29T02:54:57-07:00",
           "chat": []
         },
         {
           "id": "PaZDIUbFtvU",
           "title": "How Nollywood Portrayed Igbos: Storytelling or Stereotyping? ft. Chief Emeka Mba",
           "views": 355,
-          "likes": 0,
+          "likes": 14,
+          "published": "2026-07-28T04:00:06-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -481,7 +556,8 @@
           "id": "lTNRkqk2ORQ",
           "title": "BEYOND PEER PRESSURE: WHY YOUNG PEOPLE TURN TO DRUGS | COACH DAVID FOLARANMI",
           "views": 140,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-10-31T09:04:23-07:00",
           "chat": [
             {
               "name": "ezeemmanuelnwachi6662",
@@ -493,7 +569,8 @@
           "id": "Z-O-bri2dPU",
           "title": "VIOLENCE AGAINST WOMEN & CHILDREN: THE HIDDEN HEALTH EFFECTS OF ABUSE",
           "views": 194,
-          "likes": 0,
+          "likes": 18,
+          "published": "2026-10-05T01:16:12-07:00",
           "chat": [
             {
               "name": "nwa_ndoo",
@@ -509,7 +586,8 @@
           "id": "HxbfrwrJG34",
           "title": "CHILDHOOD KIDNEY DISEASE: WARNING SIGNS EVERY PARENT SHOULD KNOW | PROF. HENRITTA OKAFOR",
           "views": 116,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-09-21T12:56:51-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -526,37 +604,41 @@
         {
           "id": "3k441EnSpaE",
           "title": "EXCLUSIVE INTERVIEW OF EBERE UKAGA (ADA iGBO n'ILE)",
-          "views": 187,
-          "likes": 0,
+          "views": 190,
+          "likes": 3,
+          "published": "2026-11-16T11:04:23-08:00",
           "chat": []
         },
         {
           "id": "Qwcfbo7iWUk",
           "title": "FYT: THE STORY BEHIND “ODACITY” AND THE INSPIRATION FOR “ONYILU ONWU”",
           "views": 95,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-03T11:44:16-08:00",
           "chat": []
         },
         {
           "id": "8mFNy0W5MfI",
           "title": "MEET SYNERGY Q! DJ, ARTISTE AND SONGWRITER ON HIS MUSIC JOURNEY",
           "views": 64,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-10-23T03:49:52-07:00",
           "chat": []
         },
         {
           "id": "Ic97IYhhFr8",
           "title": "MUNACHI4U OPENS UP: HIS MUSIC JOURNEY, NEW EP & WHY YOU NEED TO LISTEN",
           "views": 120,
-          "likes": 0,
+          "likes": 12,
+          "published": "2026-10-07T11:10:10-07:00",
           "chat": [
-            {
-              "name": "miraclega",
-              "text": "Big love from the USA 🫶🇺🇸💫"
-            },
             {
               "name": "arinzewisdom6601",
               "text": "Very correct Jesus is for everybody ❤"
+            },
+            {
+              "name": "miraclega",
+              "text": "Big love from the USA 🫶🇺🇸💫"
             },
             {
               "name": "arinzewisdom6601",
@@ -567,8 +649,9 @@
         {
           "id": "5YXypMIq29M",
           "title": "MTN RETURNS WITH 'NEXT AFROBEAT STAR SEASON 2'",
-          "views": 603,
-          "likes": 0,
+          "views": 604,
+          "likes": 10,
+          "published": "2026-08-27T10:11:17-07:00",
           "chat": [
             {
               "name": "ELMOZAYTV",
@@ -580,23 +663,17 @@
           "id": "7SePVzYwtSE",
           "title": "SAMSONG GANIRU SPEAKS ON MUSIC, SONGWRITING, HIS JOURNEY & THE FUTURE OF NIGERIAN MUSIC",
           "views": 39,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-08-19T00:17:33-07:00",
           "chat": []
         },
         {
           "id": "xZzqzaiVF1w",
           "title": "EXCLUSIVE INTERVIEW WITH SLIMWIZ: THE ARTISTE BEHIND “STREET IS EVIL” | MUSIC, LIFE & THE JOURNEY",
           "views": 90,
-          "likes": 0,
+          "likes": 11,
+          "published": "2026-08-15T10:00:31-07:00",
           "chat": [
-            {
-              "name": "candihammers",
-              "text": "Slim Wiz is the next big thing"
-            },
-            {
-              "name": "LeoActive-k2g",
-              "text": "SlimWiz is a superstar 🔥"
-            },
             {
               "name": "Emstunna-c9h",
               "text": "SlimWiz is the truth! 🎉"
@@ -604,6 +681,14 @@
             {
               "name": "XRPQFSTeam1778",
               "text": "We can't wait for the EP 🎉❤"
+            },
+            {
+              "name": "LeoActive-k2g",
+              "text": "SlimWiz is a superstar 🔥"
+            },
+            {
+              "name": "candihammers",
+              "text": "Slim Wiz is the next big thing"
             },
             {
               "name": "chinwubasixtus2861",
@@ -615,8 +700,13 @@
           "id": "i4t7GJekyfY",
           "title": "EXCLUSIVE INTERVIEW WITH FITMAN: THE SINGER & SONGWRITER ON MUSIC, INSPIRATION & HIS JOURNEY",
           "views": 156,
-          "likes": 0,
+          "likes": 22,
+          "published": "2026-08-15T09:55:28-07:00",
           "chat": [
+            {
+              "name": "ChiomaEkwerike",
+              "text": "Congrats to U kid brother. May God continue to shower his blessings upon U in Jesus name amen."
+            },
             {
               "name": "kizzyyoungflc1",
               "text": "Bigger u I pray brr 🎉"
@@ -624,10 +714,6 @@
             {
               "name": "EgbuChiagozieSamuel",
               "text": "Biggest 🎉"
-            },
-            {
-              "name": "ChiomaEkwerike",
-              "text": "Congrats to U kid brother. May God continue to shower his blessings upon U in Jesus name amen."
             }
           ]
         },
@@ -635,7 +721,8 @@
           "id": "FSxj_Kw7tBg",
           "title": "AI & ROBOTICS: HOW ARTIFICIAL INTELLIGENCE IS SHAPING THE FUTURE",
           "views": 104,
-          "likes": 0,
+          "likes": 8,
+          "published": "2026-07-10T09:24:49-07:00",
           "chat": []
         }
       ]
@@ -647,8 +734,9 @@
         {
           "id": "XCCWcHSq_So",
           "title": "ARSENAL VS MAN CITY, RANGERS’ NPFL TITLE PUSH & THE AFCON CAS VERDICT | PREVIEW SQUARE",
-          "views": 96,
-          "likes": 0,
+          "views": 97,
+          "likes": 7,
+          "published": "2026-11-27T11:16:19-08:00",
           "chat": []
         },
         {
@@ -656,34 +744,39 @@
           "title": "SENEGAL, MOROCCO AND THE AFCON TITLE CONTROVERSY | MANCHESTER UNITED'S RELEGATION FEARS",
           "views": 0,
           "likes": 0,
+          "published": "2026-11-27T09:10:02-08:00",
           "chat": []
         },
         {
           "id": "CFS-aVpnYRQ",
           "title": "MAN UNITED: CARRICK SAYS GOODBYE AS POCHETTINO ARRIVES? EMEKA MADUEKWE REACTS | AFIA HOME OF SPORTS",
-          "views": 137,
-          "likes": 0,
+          "views": 139,
+          "likes": 1,
+          "published": "2026-11-16T08:34:28-08:00",
           "chat": []
         },
         {
           "id": "tcJKZnzv7sc",
           "title": "FLAMINGOS EYE WORLD CUP GLORY! RANGERS LAND BIG SPONSORSHIP DEAL",
           "views": 127,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-11-06T10:58:05-08:00",
           "chat": []
         },
         {
           "id": "wruL5MA0pC4",
           "title": "CR7 QUITS INTERNATIONAL FOOTBALL: IS PORTUGAL BETTER OFF WITHOUT HIM?",
           "views": 84,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-11-06T09:12:41-08:00",
           "chat": []
         },
         {
           "id": "gNPyD4AUXns",
           "title": "RANGERS VS RIVERS UNITED! LIVERPOOL VS ARSENAL! CR7 CLOSER TO 1,000 GOALS",
           "views": 170,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-11-01T04:58:36-08:00",
           "chat": [
             {
               "name": "TMT_GENERAL",
@@ -694,8 +787,9 @@
         {
           "id": "Sl9z2_t6XoI",
           "title": "CAN RANGERS SHOCK MC ALGER IN ALGIERS? HARRY KANE JOINS THE BALLON D’OR DEBATE!",
-          "views": 246,
-          "likes": 0,
+          "views": 248,
+          "likes": 3,
+          "published": "2026-10-23T05:49:26-07:00",
           "chat": [
             {
               "name": "obutermise",
@@ -707,7 +801,8 @@
           "id": "qzzENiAHDgs",
           "title": "SUPER FALCONS IN TROUBLE? | VINICIUS JR’S 4-MATCH BAN: FAIR OR HARSH?",
           "views": 37,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-10-16T04:09:12-07:00",
           "chat": [
             {
               "name": "VincenteChijioke",
@@ -719,35 +814,40 @@
           "id": "sIf-CTGXRSg",
           "title": "RANGERS’ LAST-GASP POINT, MAN CITY HUMILIATE LIVERPOOL & SUPER FALCONS WIN! | AFIA SPORTS",
           "views": 17,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-10-13T05:27:28-07:00",
           "chat": []
         },
         {
           "id": "YhUiuYCUxNI",
           "title": "ENYIMBA’S AWAY POINT, SUPER EAGLES WIN & MAN CITY CHARGES: AFIA SPORTS REVIEW SPOT",
           "views": 48,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-29T10:03:09-07:00",
           "chat": []
         },
         {
           "id": "zLqIfDS0lAw",
           "title": "EGUAVOEN TAKES CHARGE OF SUPER FALCONS | MAN UNITED VS MAN CITY & BALLON D’OR NOMINATIONS",
           "views": 80,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-09-11T12:11:01-07:00",
           "chat": []
         },
         {
           "id": "CMavYOxSUjA",
           "title": "“CRISTIANO RONALDO’S EXCLUSION FROM L’EQUIPE’S ALL-TIME UCL XI IS A BIG JOKE” — QUEEN | BANTER BOX",
           "views": 128,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-09-11T11:57:50-07:00",
           "chat": []
         },
         {
           "id": "M1ry-J_WMRk",
           "title": "'THIS YEAR WAS BETTER THAN LAST YEAR' – Chief Mrs. Yetunde Olopade, MD Nilayo Sports",
           "views": 124,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-08-31T22:29:13-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -759,7 +859,8 @@
           "id": "bZs_UJchzCo",
           "title": "“ENUGU DID THAT!” – NADEEM KHAN PRAISES ENUGU CITY INTERNATIONAL MARATHON 2026",
           "views": 128,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-08-31T09:40:43-07:00",
           "chat": [
             {
               "name": "cyrilsixty544",
@@ -771,14 +872,16 @@
           "id": "a__ESNy2R1U",
           "title": "“WE PUT THE PRESSURE ON OURSELVES TO MAKE THIS YEAR BETTER” — LLOYD IKE EKWEREMADU",
           "views": 163,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-08-31T09:39:20-07:00",
           "chat": []
         },
         {
           "id": "aL4d2GaRX-8",
           "title": "76-YEAR-OLD ENUGU MARATHON RUNNER EMERGES AS INSPIRATION",
           "views": 50,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-08-31T09:25:57-07:00",
           "chat": [
             {
               "name": "adj5767",
@@ -790,7 +893,8 @@
           "id": "BQDNpEukZkQ",
           "title": "ENUGU CITY INTERNATIONAL MARATHON 2026: JIDE ODI ON THE RACE, IMPACT & WHAT’S NEXT",
           "views": 47,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-08-31T09:15:39-07:00",
           "chat": [
             {
               "name": "cyrilsixty544",
@@ -802,7 +906,8 @@
           "id": "ukj_hleo8-o",
           "title": "OMOYele SOWORE PRAISES ENUGU MARATHON 2026, CALLS FOR ALL STATES TO FOLLOW SUIT",
           "views": 404,
-          "likes": 0,
+          "likes": 7,
+          "published": "2026-08-31T09:11:07-07:00",
           "chat": [
             {
               "name": "cyrilsixty544",
@@ -819,22 +924,25 @@
         {
           "id": "dV0ilpM9GuI",
           "title": "EASE OF DOING BUSINESS IN NIGERIA: ARE GOVERNMENT POLICIES REALLY WORKING?",
-          "views": 245,
-          "likes": 0,
+          "views": 246,
+          "likes": 3,
+          "published": "2026-07-08T01:50:05-07:00",
           "chat": []
         },
         {
           "id": "_CjYl-lUIR0",
           "title": "SHELTER HOME OF COMFORT UNVEILS WINNIE ESTATE IN ENUGU: PROMOTIONAL PROPERTY PRICES ANNOUNCED",
-          "views": 557,
-          "likes": 0,
+          "views": 558,
+          "likes": 13,
+          "published": "2026-07-08T11:16:41-07:00",
           "chat": []
         },
         {
           "id": "1dtRmxM4yn4",
           "title": "AFIA TV UNVEILS ROADMAP FOR DEVELOPMENT AT ANNUAL PRESS CONFERENCE | TRADING IDEAS FOR PROGRESS",
           "views": 186,
-          "likes": 0,
+          "likes": 13,
+          "published": "2026-07-09T10:50:08-07:00",
           "chat": [
             {
               "name": "FavouredFavoured-e8i",
@@ -854,14 +962,16 @@
           "id": "vbr93zvxGxc",
           "title": "WHY MANY GRADUATES STRUGGLE TO GET JOBS | BUILDING WORKPLACE-READY TALENT IN THE SOUTH EAST",
           "views": 57,
-          "likes": 0,
+          "likes": 6,
+          "published": "2026-07-10T14:36:28-07:00",
           "chat": []
         },
         {
           "id": "q8f_UjB7yZ4",
           "title": "HOW TO BUILD EXECUTIVE RESILIENCE & SUCCESSFULLY PIVOT YOUR CAREER | DR. IFEOMA",
           "views": 64,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-07-13T11:45:16-07:00",
           "chat": [
             {
               "name": "NecheXTech",
@@ -873,23 +983,24 @@
           "id": "1Ixd8Hy_e80",
           "title": "CAN TECHNOLOGY SAVE SMALL BUSINESSES IN NIGERIA?",
           "views": 151,
-          "likes": 0,
+          "likes": 13,
+          "published": "2026-07-15T00:37:08-07:00",
           "chat": [
-            {
-              "name": "NecheXTech",
-              "text": "The opening phase is dope The guest speaker is very educated and speaks clearly He's going to make a good name in the Igbo nation"
-            },
             {
               "name": "ELMOZAYTV",
               "text": "Im a benefit of 3mtt great initiative Nextgen"
             },
             {
               "name": "NecheXTech",
-              "text": "She's improving and I'm liking her new presenting skills. The language of technology That's quite and amazing phrasing Looking forward to se"
+              "text": "The opening phase is dope The guest speaker is very educated and speaks clearly He's going to make a good name in the Igbo nation"
             },
             {
               "name": "NecheXTech",
               "text": "The conversation is packed with knowledge and I encourage you to watch it"
+            },
+            {
+              "name": "NecheXTech",
+              "text": "She's improving and I'm liking her new presenting skills. The language of technology That's quite and amazing phrasing Looking forward to se"
             },
             {
               "name": "NecheXTech",
@@ -901,7 +1012,8 @@
           "id": "jT9QsPLYfeI",
           "title": "HOW SOUTHEAST NIGERIA-MADE FOODS CAN COMPETE GLOBALLY | ECCIMA DG UCHECHUKWU MBA EXPLAINS",
           "views": 702,
-          "likes": 0,
+          "likes": 21,
+          "published": "2026-07-16T07:36:36-07:00",
           "chat": [
             {
               "name": "NecheXTech",
@@ -921,21 +1033,24 @@
           "id": "wGvziuLqNsI",
           "title": "HOW WOMEN CAN BUILD LASTING BUSINESS LEGACIES | JOANA CHUKWUMERIJE ON ENTREPRENEURSHIP & LEADERSHIP",
           "views": 32,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-07-22T02:36:10-07:00",
           "chat": []
         },
         {
           "id": "fgmawURPzV8",
           "title": "BUILDING A LEGACY BUSINESS IN NIGERIA",
           "views": 30,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-07-22T11:01:26-07:00",
           "chat": []
         },
         {
           "id": "xUnreOZBaII",
           "title": "HOW WOMEN ENTREPRENEURS CAN PROTECT THEIR BUSINESSES & ASSETS | LEGAL EXPERT EXPLAINS",
           "views": 52,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-07-23T13:20:47-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -947,15 +1062,16 @@
           "id": "7gJzCqWHs0s",
           "title": "CAN THE SOUTH-EAST FEED ITSELF?",
           "views": 382,
-          "likes": 0,
+          "likes": 16,
+          "published": "2026-07-27T09:41:39-07:00",
           "chat": [
-            {
-              "name": "tmstms2769",
-              "text": "We are not blessed with vast land to argur for large scale farming practice. The behaviour of ndigbo have changed when it comes farming sinc"
-            },
             {
               "name": "ChijiokePrince-bt9wm",
               "text": "I pray for you Ms ojukwu you'll get better in Jesus name, amen"
+            },
+            {
+              "name": "tmstms2769",
+              "text": "We are not blessed with vast land to argur for large scale farming practice. The behaviour of ndigbo have changed when it comes farming sinc"
             },
             {
               "name": "sheriseofili3721",
@@ -967,21 +1083,24 @@
           "id": "fzmKPGnSOBk",
           "title": "THE POWER OF NETWORKING FOR WOMEN IN BUSINESS",
           "views": 61,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-07-28T11:16:04-07:00",
           "chat": []
         },
         {
           "id": "YpsDPWyPsP8",
           "title": "The ministry of housing sets housing policies and also makes intervention where necesary",
           "views": 37,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-29T11:34:13-07:00",
           "chat": []
         },
         {
           "id": "2-rs3KbbauM",
           "title": "DIGNITY OF LABOUR VS EXECUTIVE PRIDE | WHY NIGERIANS ARE REDEFINING SUCCESS & SURVIVAL",
           "views": 54,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-07-30T06:29:33-07:00",
           "chat": []
         },
         {
@@ -989,13 +1108,15 @@
           "title": "Irregularity in public policies affects businesses.",
           "views": 8,
           "likes": 0,
+          "published": "2026-07-30T10:42:12-07:00",
           "chat": []
         },
         {
           "id": "-_YT3uMAtk8",
           "title": "ELIMINATING FRICTION: HOW A HOST-FRIENDLY ENVIRONMENT CAN EMPOWER EASTERN ENTREPRENEURS",
           "views": 63,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-07-30T11:09:52-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -1008,13 +1129,15 @@
           "title": "By now we are suppose to have declared state of emergency in the area of agriculture.",
           "views": 21,
           "likes": 0,
+          "published": "2026-07-30T11:45:21-07:00",
           "chat": []
         },
         {
           "id": "vBOMaL67Tso",
           "title": "HOW TO EMPOWER MSMES & CREATIVES FOR SUSTAINABLE GROWTH",
           "views": 24,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-08-01T10:27:49-07:00",
           "chat": [
             {
               "name": "ChijiokePrince-bt9wm",
@@ -1031,28 +1154,29 @@
         {
           "id": "ot-TWOF_qag",
           "title": "LIVE: TINUBU FLAGS OFF CONSTRUCTION OF 660MW COAL-FIRED POWER PLANT IN ENUGU | GOV. PETER MBAH",
-          "views": 3300,
-          "likes": 0,
+          "views": 3591,
+          "likes": 25,
+          "published": "2026-12-01T18:28:08-08:00",
           "chat": [
             {
               "name": "Gaskiya-tk",
               "text": "Great development. This is the project everyone has been waiting for. Well done Gov Peter Mbah and his team and Afia TV Official, the eyes a"
             },
             {
-              "name": "mmeeddyy2021",
-              "text": "Love Peter Mbah...Great stride. Intelligent and strategic move to the centre. Presidential Material. Love from the UK."
-            },
-            {
               "name": "odojudechinwendu8576",
               "text": "The minister of power said that the president attracted this project which is a lie. The state government attracted it"
             },
             {
-              "name": "muneedeh5096",
-              "text": "Weldone mr Governor , very smart and ingelligent"
+              "name": "mmeeddyy2021",
+              "text": "Love Peter Mbah...Great stride. Intelligent and strategic move to the centre. Presidential Material. Love from the UK."
             },
             {
-              "name": "constancenwosu2981",
-              "text": "This coal powered thingie is dangerous. Did you guys consider the environmental consequences before approving this project."
+              "name": "BroPhinianUzor",
+              "text": "Clueless governors who don't even know their rights in a federal government of a federal republic; you promised to deliver this plant before"
+            },
+            {
+              "name": "muneedeh5096",
+              "text": "Weldone mr Governor , very smart and ingelligent"
             },
             {
               "name": "Moneyman_157",
@@ -1063,37 +1187,41 @@
               "text": "why Eastern line to Madugri and not Kano the buisiness hub of the North"
             },
             {
-              "name": "BroPhinianUzor",
-              "text": "Clueless governors who don't even know their rights in a federal government of a federal republic; you promised to deliver this plant before"
+              "name": "constancenwosu2981",
+              "text": "This coal powered thingie is dangerous. Did you guys consider the environmental consequences before approving this project."
             }
           ]
         },
         {
           "id": "YPeZq7QFPNA",
           "title": "LIVE: APC SOUTH-EAST PRESIDENTIAL CAMPAIGN RALLY",
-          "views": 6000,
-          "likes": 0,
+          "views": 6084,
+          "likes": 15,
+          "published": "2026-11-28T06:12:16-08:00",
           "chat": []
         },
         {
           "id": "DNSrMO0A-Ms",
           "title": "EXPERIENCE NIGERIA'S RICH HERITAGE! NAFEST OFFICIAL OPENING CEREMONY LIVE FROM OKPARA SQUARE",
-          "views": 1500,
-          "likes": 0,
+          "views": 1558,
+          "likes": 15,
+          "published": "2026-11-21T19:58:13-08:00",
           "chat": []
         },
         {
           "id": "KRmN0sR6PwY",
           "title": "ESUT 22ND CONVOCATION CEREMONY 2026 | AWARD OF DEGREES, HONORARY DEGREES & SPECIAL PRIZES",
-          "views": 458,
-          "likes": 0,
+          "views": 459,
+          "likes": 5,
+          "published": "2026-11-21T17:10:08-08:00",
           "chat": []
         },
         {
           "id": "Ku1Pb6JZhAc",
           "title": "ESUT 3RD DISTINGUISHED PERSONALITY LECTURE",
           "views": 693,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-19T20:58:24-08:00",
           "chat": [
             {
               "name": "chinozioko5745",
@@ -1104,15 +1232,17 @@
         {
           "id": "vgGuFL_qVfo",
           "title": "48TH NATIONAL COUNCIL ON AGRICULTURE & FOOD SECURITY",
-          "views": 1100,
-          "likes": 0,
+          "views": 1105,
+          "likes": 11,
+          "published": "2026-11-05T16:56:17-08:00",
           "chat": []
         },
         {
           "id": "LYAH9xTf7Ms",
           "title": "ENUGU APC FLAGS OFF 2027 ELECTION CAMPAIGN",
-          "views": 3500,
-          "likes": 0,
+          "views": 3571,
+          "likes": 5,
+          "published": "2026-11-04T20:33:57-08:00",
           "chat": [
             {
               "name": "Gaskiya-tk",
@@ -1123,36 +1253,38 @@
         {
           "id": "9XyLeu-lcZA",
           "title": "APC SOUTH EAST WOMEN MEGA RALLY & EMPOWERMENT",
-          "views": 3300,
-          "likes": 0,
+          "views": 3344,
+          "likes": 8,
+          "published": "2026-10-31T18:50:18-07:00",
           "chat": [
             {
-              "name": "tmstms2769",
-              "text": "What's this bohaha for, our vote ? Where were this APC woman southeast when southeast was denied it share of the federal railway project? Fo"
+              "name": "QuietMindMedia-k2e",
+              "text": "See their faces."
             },
             {
               "name": "PatrickOdina",
               "text": "MAD PAID PEOPLE"
             },
             {
-              "name": "QuietMindMedia-k2e",
-              "text": "See their faces."
-            },
-            {
-              "name": "nonyagbo",
-              "text": "If my Igbo people can take a step back and remove sentiments... we shall believe that no President has done more for Igbos like Tinibu... on"
+              "name": "tmstms2769",
+              "text": "What's this bohaha for, our vote ? Where were this APC woman southeast when southeast was denied it share of the federal railway project? Fo"
             },
             {
               "name": "Jonathansmith4841",
               "text": "Election day go shock tinubu wife. Obi owns South East 100%"
+            },
+            {
+              "name": "nonyagbo",
+              "text": "If my Igbo people can take a step back and remove sentiments... we shall believe that no President has done more for Igbos like Tinibu... on"
             }
           ]
         },
         {
           "id": "z-bJf1Grz64",
           "title": "NWANNE DI NA PETER MBAH: ENUGU SET FOR GRAND ASSEMBLY AT MICHAEL OKPARA SQUARE",
-          "views": 4900,
-          "likes": 0,
+          "views": 4990,
+          "likes": 15,
+          "published": "2026-10-30T21:08:15-07:00",
           "chat": [
             {
               "name": "onochiechude1225",
@@ -1163,8 +1295,9 @@
         {
           "id": "0AwJ5ZIUaco",
           "title": "PETER OBI–KWANKWASO TICKET: NDC HOLDS ENUGU TOWN HALL AHEAD OF 2027 ELECTIONS",
-          "views": 10000,
-          "likes": 0,
+          "views": 10372,
+          "likes": 96,
+          "published": "2026-10-29T22:16:37-07:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -1179,16 +1312,16 @@
               "text": "I love Afia tv"
             },
             {
-              "name": "Olu956",
-              "text": "This is Great for OK"
-            },
-            {
               "name": "MillitarySergeant-t1o",
               "text": "Aisha on fire ❤"
             },
             {
               "name": "fridaygeorge4468",
               "text": "OK💯"
+            },
+            {
+              "name": "Olu956",
+              "text": "This is Great for OK"
             },
             {
               "name": "NestornnamdiNwakor",
@@ -1199,24 +1332,25 @@
         {
           "id": "zaF-U5cl15M",
           "title": "GOV. PETER MBAH PRESENTS MANIFESTO PERFORMANCE UPDATE",
-          "views": 4100,
-          "likes": 0,
+          "views": 4164,
+          "likes": 16,
+          "published": "2026-10-29T20:20:43-07:00",
           "chat": [
             {
               "name": "raphnwokobia3301",
               "text": "Mr Peter Mbah is indeed a phenomenal: young, intelligent and visionary. Like I always say: he is in a class of his own! Enugu people vote in"
             },
             {
-              "name": "AJlivestudio-q5s",
-              "text": "No book this Peter mbah de try ❤"
+              "name": "nnezevitus995",
+              "text": "This Man is learned. He is only hated because he joined APC not because he was not working."
             },
             {
               "name": "muneedeh5096",
               "text": "You are a lion , the ungratful pepole may not see but many of us appriciate you"
             },
             {
-              "name": "nnezevitus995",
-              "text": "May God keep strengthening you Governor Barr. Peter Mbah"
+              "name": "AJlivestudio-q5s",
+              "text": "No book this Peter mbah de try ❤"
             },
             {
               "name": "ogomordi279",
@@ -1224,7 +1358,7 @@
             },
             {
               "name": "nnezevitus995",
-              "text": "This Man is learned. He is only hated because he joined APC not because he was not working."
+              "text": "May God keep strengthening you Governor Barr. Peter Mbah"
             },
             {
               "name": "OkonkwoChibuzo-b3f",
@@ -1236,33 +1370,36 @@
           "id": "6PaXhrdWP7E",
           "title": "GOV. PETER MBAH PRESENTS MANIFESTO PERFORMANCE UPDATE",
           "views": 450,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-10-29T18:12:07-07:00",
           "chat": []
         },
         {
           "id": "2_wK1_ILlGU",
           "title": "CANON LAW SOCIETY OF NIGERIA 38TH ANNUAL CONVENTION",
-          "views": 1500,
-          "likes": 0,
+          "views": 1553,
+          "likes": 8,
+          "published": "2026-10-28T18:20:16-07:00",
           "chat": []
         },
         {
           "id": "L7mrA7hxqYc",
           "title": "SOUTH EAST GAS PIPELINE INFRASTRUCTURE INVESTMENT CEREMONY | SEDC",
-          "views": 3200,
-          "likes": 0,
+          "views": 3242,
+          "likes": 23,
+          "published": "2026-10-27T19:32:17-07:00",
           "chat": [
             {
-              "name": "AgogoTV1",
-              "text": "I was very happy to watch this guy speak what l wanted to hear. I am proud of him and l hope he can drive the project through. We want fast "
+              "name": "DFNNewsworld-l2f",
+              "text": "😏 until we see that happen, every time meeting upon meetings are always held 😢"
             },
             {
               "name": "viralcommentaries",
               "text": "Why is the federal government building for others but south east has to figure out its own future. Well this would build stronger efficiency"
             },
             {
-              "name": "DFNNewsworld-l2f",
-              "text": "😏 until we see that happen, every time meeting upon meetings are always held 😢"
+              "name": "AgogoTV1",
+              "text": "I was very happy to watch this guy speak what l wanted to hear. I am proud of him and l hope he can drive the project through. We want fast "
             },
             {
               "name": "DanielZeal-k7r",
@@ -1273,12 +1410,12 @@
               "text": "All about Apc politics, election time 😂"
             },
             {
-              "name": "DFNNewsworld-l2f",
-              "text": "Do southeast know that they didn't have data, that our data is showing other region, such as Lagos and Port Harcourt"
-            },
-            {
               "name": "DogonTurenchi-c6y",
               "text": "Na lie. Gas pipelines laid inside presidential hotel. All na \"ceremony\". Will Mark Okoye and Orji Kalu now give public update on the missing"
+            },
+            {
+              "name": "DFNNewsworld-l2f",
+              "text": "Do southeast know that they didn't have data, that our data is showing other region, such as Lagos and Port Harcourt"
             },
             {
               "name": "obinna1400",
@@ -1290,7 +1427,8 @@
           "id": "EpJA2dc7uw4",
           "title": "SOUTH EAST GAS PIPELINE INFRASTRUCTURE INVESTMENT CEREMONY | SEDC",
           "views": 669,
-          "likes": 0,
+          "likes": 15,
+          "published": "2026-10-27T16:09:00-07:00",
           "chat": [
             {
               "name": "ChijiokePrince-bt9wm",
@@ -1310,27 +1448,29 @@
           "id": "-0bD0en_cZ4",
           "title": "ENUGU KWENU: MEET THE CANDIDATES | EPISODE 1: GOV. PETER MBAH TOWNHALL | HIGHLIGHTS",
           "views": 411,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-10-24T03:07:26-07:00",
           "chat": [
             {
               "name": "digitalguy4242",
               "text": "Why is transparency a problem in Nigeria, this baffles me"
             },
             {
-              "name": "tmstms2769",
-              "text": "Everything about Peter mbah is like looking through thick cloud. Look at the bus terminals uncompleted. Pipe water project abandoned Smart s"
-            },
-            {
               "name": "screamtv4293",
               "text": "2027 Presidential Election will not be easy oo.. APC will print their own fake voters cards, likewise the Nigerians their own genuine cards."
+            },
+            {
+              "name": "tmstms2769",
+              "text": "Everything about Peter mbah is like looking through thick cloud. Look at the bus terminals uncompleted. Pipe water project abandoned Smart s"
             }
           ]
         },
         {
           "id": "PZHeR-TohzE",
           "title": "ENUGU KWENU: MEET THE CANDIDATES | EPISODE 1: GOV. PETER MBAH TOWNHALL | AFIA TV",
-          "views": 2900,
-          "likes": 0,
+          "views": 2988,
+          "likes": 82,
+          "published": "2026-10-21T20:46:07-07:00",
           "chat": [
             {
               "name": "FidelisAni",
@@ -1361,8 +1501,8 @@
               "text": "Peter Mbah made me feel interested in politics again He revived Enugu, let's keep industralizing Enugu and AlaIgbo"
             },
             {
-              "name": "ikechukwuMkpume",
-              "text": "All this people parading as candidates for governorship election in Enugu state, can not do half what Peter mbah has done in three years in "
+              "name": "TonyBlend-s9n",
+              "text": "Mbah's commissioners and other appointees are the only ones that clap 👏"
             }
           ]
         },
@@ -1370,7 +1510,8 @@
           "id": "tcC1uj6bxag",
           "title": "2026 OFALA FESTIVAL (DAY 2 - AZU OFALA) | LIVE FROM EZECHIMA SQUARE, ONITSHA ADO N'IDU",
           "views": 277,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-10-17T19:21:28-07:00",
           "chat": []
         }
       ]
@@ -1383,7 +1524,8 @@
           "id": "yzeY8r5r6CY",
           "title": "PEACEFUL POLLS IN ONITSHA NORTH: VOTERS COMMEND INEC’S CONDUCT IN ANAMBRA ELECTION",
           "views": 194,
-          "likes": 0,
+          "likes": 2,
+          "published": "2025-11-11T10:36:39-08:00",
           "chat": [
             {
               "name": "emmanuelogonna5196",
@@ -1394,16 +1536,17 @@
         {
           "id": "p0YNWFAR-MA",
           "title": "UNITED NIGERIA AIRLINES MAKES HISTORY! INAUGURAL FLIGHT FROM ABUJA TO ACCRA",
-          "views": 1100,
-          "likes": 0,
+          "views": 1149,
+          "likes": 18,
+          "published": "2025-11-10T05:46:58-08:00",
           "chat": [
-            {
-              "name": "chisaluke6793",
-              "text": "Nice one 👍 ❤"
-            },
             {
               "name": "AndRoid-km7qr",
               "text": "Progress ❤"
+            },
+            {
+              "name": "chisaluke6793",
+              "text": "Nice one 👍 ❤"
             }
           ]
         },
@@ -1411,7 +1554,8 @@
           "id": "UKjwSTl98Ug",
           "title": "ANAMBRA DECIDES 2025 | LIVE ELECTION VOTE COUNTING COVERAGE ON AFIA TV",
           "views": 629,
-          "likes": 0,
+          "likes": 8,
+          "published": "2025-11-09T14:23:39-08:00",
           "chat": []
         },
         {
@@ -1426,7 +1570,8 @@
           "id": "AdhD0qBhc8c",
           "title": "ANAMBRA ELECTION COUNTDOWN | CHANCES OF CANDIDATES AS CAMPAIGN ENDS",
           "views": 125,
-          "likes": 0,
+          "likes": 3,
+          "published": "2025-11-07T09:17:41-08:00",
           "chat": [
             {
               "name": "OgungbayeAdejare",
@@ -1438,7 +1583,8 @@
           "id": "4buxoRmdpdA",
           "title": "ANAMBRA 2025 ELECTION COUNTDOWN: WHO’S WINNING THE BATTLE OF NARRATIVES? | WITH CHIEF NDUKA OBIKWELU",
           "views": 199,
-          "likes": 0,
+          "likes": 5,
+          "published": "2025-11-05T15:19:45-08:00",
           "chat": [
             {
               "name": "Kachimoses",
@@ -1450,7 +1596,8 @@
           "id": "JS7a5I-Pv8A",
           "title": "ANAMBRA 2025: IS INEC READY? INSIDE THE FINAL LAP TO ELECTION DAY | AFIA MORNING SHOW",
           "views": 44,
-          "likes": 0,
+          "likes": 1,
+          "published": "2025-11-05T14:21:31-08:00",
           "chat": []
         }
       ]
@@ -1460,17 +1607,81 @@
       "id": "PL3yoLLvzikiOpMpRByMLvdrtAouV_du5-",
       "episodes": [
         {
+          "id": "L7ivyw4kekQ",
+          "title": "SINOMART IS HERE! WHAT ARE ENUGU RESIDENTS SAYING ABOUT THE NEW STORE?",
+          "views": 1128,
+          "likes": 12,
+          "published": "2026-12-02T10:38:36-08:00",
+          "chat": [
+            {
+              "name": "JoyceJoy-c4g",
+              "text": "Nice one"
+            }
+          ]
+        },
+        {
+          "id": "HoCDxjsCvvo",
+          "title": "3,600MW POWER AMBITION: ENUGU’S COAL PROJECT RAISES HOPES FOR JOBS AND CHEAPER ELECTRICITY",
+          "views": 4482,
+          "likes": 38,
+          "published": "2026-12-02T10:04:10-08:00",
+          "chat": [
+            {
+              "name": "africanday7337",
+              "text": "Enugu is exploiting their Coal minerals to generate electricity to industrialize the state but Hope Uzodimma cannot use the huge Gas deposit"
+            },
+            {
+              "name": "OkechukwuChinonso-fb2sl",
+              "text": "These is an awesome development"
+            },
+            {
+              "name": "endee7189",
+              "text": "Audio election groundbreaking! Where are the expatriates in the video? What's the name and details of the technical partners. Governor Peter"
+            },
+            {
+              "name": "Scorpion1968ife",
+              "text": "Enugu why wait this long to do this.This is a good new because coal is in abundant"
+            },
+            {
+              "name": "brendanonyebuchi6769",
+              "text": "Purely for election, this is a fake project that will not see light of the day, Quote me, by September 2027 someone just reminds us if it's "
+            },
+            {
+              "name": "ucheuzuigwenwali1318",
+              "text": "Believe apc occultic party at ur own risk"
+            },
+            {
+              "name": "benakor8575",
+              "text": "This is how electricity will be resolved in Nigeria, each state will have to lead, you generate and sell your power to your state and if you"
+            },
+            {
+              "name": "longinusukenta",
+              "text": "Which company is building the power plant? Gilbert Nnaji?"
+            }
+          ]
+        },
+        {
+          "id": "TZ6oGfB2gj0",
+          "title": "“DEMOCRACY IS NOT INTIMIDATION” — PDP, LABOUR PARTY BLAST NWIFURU OVER REPORTED THREATS",
+          "views": 96,
+          "likes": 2,
+          "published": "2026-12-02T09:52:24-08:00",
+          "chat": []
+        },
+        {
           "id": "lMADTlks6Hs",
           "title": "ADP IN MOSCOW: YABAGI SANI ADVOCATES AFRICAN ECONOMIC SOVEREIGNTY AND FREEDOM FROM NEOCOLONIALISM",
-          "views": 120,
-          "likes": 0,
+          "views": 140,
+          "likes": 7,
+          "published": "2026-12-01T08:10:43-08:00",
           "chat": []
         },
         {
           "id": "1tjGGJF4_E4",
           "title": "THE COST OF BEING INDEPENDENT AS A NIGERIAN YOUTH",
-          "views": 273,
-          "likes": 0,
+          "views": 274,
+          "likes": 9,
+          "published": "2026-11-28T09:51:48-08:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -1486,14 +1697,16 @@
           "id": "-9mYwZRyPkE",
           "title": "SPOUSAL VIOLENCE: NHRC ENUGU HIGHLIGHTS HIDDEN HUMAN RIGHTS ABUSES IN MARRIAGES",
           "views": 55,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-11-27T09:41:05-08:00",
           "chat": []
         },
         {
           "id": "WR3mcTF-rcY",
           "title": "ELECTRICITY CRISIS IN NSUKKA: EERC ENGAGES RESIDENTS ON BILLING, TRANSFORMERS AND CONSUMER RIGHTS",
-          "views": 101,
-          "likes": 0,
+          "views": 103,
+          "likes": 5,
+          "published": "2026-11-27T08:27:26-08:00",
           "chat": [
             {
               "name": "YeisonPana-z3h",
@@ -1504,8 +1717,9 @@
         {
           "id": "56VmFVVd6AY",
           "title": "WILL NIGERIANS DEFEND THEIR VOTES IN 2027? UMUAHIA RESIDENTS WEIGH IN ON “RIG AND DIE”",
-          "views": 142,
-          "likes": 0,
+          "views": 145,
+          "likes": 3,
+          "published": "2026-11-26T04:03:32-08:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -1516,8 +1730,9 @@
         {
           "id": "EU1Fnq4RLtU",
           "title": "ARE ENUGU LANDLORDS AND TRADERS PAYING TOO MUCH TAX? ESIRS CHAIRMAN RESPONDS",
-          "views": 301,
-          "likes": 0,
+          "views": 304,
+          "likes": 6,
+          "published": "2026-11-26T03:45:55-08:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -1532,50 +1747,54 @@
         {
           "id": "MkG_znZFvbM",
           "title": "ABIA FARMERS COUNT LOSSES AFTER HERDERS ALLEGEDLY INVADE LIFE-ND CASSAVA FARMS",
-          "views": 304,
-          "likes": 0,
+          "views": 305,
+          "likes": 5,
+          "published": "2026-11-26T03:31:58-08:00",
           "chat": [
-            {
-              "name": "tmstms2769",
-              "text": "In law the word allege is use when there is no evidence. So in what way this destruction of sweat of farmers by the fulani herdsmen is alleg"
-            },
             {
               "name": "adj5767",
               "text": "Your use of the word 'allegedly' is so cowardly. You can hear the eye witness accounts."
+            },
+            {
+              "name": "tmstms2769",
+              "text": "In law the word allege is use when there is no evidence. So in what way this destruction of sweat of farmers by the fulani herdsmen is alleg"
             }
           ]
         },
         {
           "id": "E-bL7sd4YFU",
           "title": "MTN FOUNDATION HONOURS OUTSTANDING STUDENTS AT 16TH SCHOLARSHIP AWARDS, INDUCTS NEW ALUMNI IN ENUGU",
-          "views": 63,
-          "likes": 0,
+          "views": 66,
+          "likes": 4,
+          "published": "2026-11-25T07:37:05-08:00",
           "chat": []
         },
         {
           "id": "CHGLuHhvicU",
           "title": "WACOL, RANGERS FC USE FOOTBALL TO KICK AGAINST GENDER-BASED VIOLENCE AHEAD OF 16 DAYS OF ACTIVISM",
           "views": 168,
-          "likes": 0,
+          "likes": 7,
+          "published": "2026-11-24T09:41:15-08:00",
           "chat": []
         },
         {
           "id": "J5ty0IwCHNk",
           "title": "SINOMART PROMISES QUALITY PRODUCTS AND AFFORDABLE PRICES AS IT OPENS IN ENUGU",
-          "views": 2000,
-          "likes": 0,
+          "views": 2076,
+          "likes": 32,
+          "published": "2026-11-23T07:36:04-08:00",
           "chat": [
             {
-              "name": "onyedikachi5376",
-              "text": "Success to Sionmart and congratulations to ndi Enugu"
+              "name": "TMT_GENERAL",
+              "text": "Nice 👍 one"
             },
             {
               "name": "nonyagbo",
               "text": "They should fix the roads inside Polo park... also SINOMART must do everything to avoid differing... No personal bags inside store"
             },
             {
-              "name": "TMT_GENERAL",
-              "text": "Nice 👍 one"
+              "name": "adekunleyussuf4259",
+              "text": "I thought the Ibos are against the Chinese selling there products to Nigerians? Why are they allowed to set up shop and those Ibos in Lagos "
             },
             {
               "name": "longinusukenta",
@@ -1586,8 +1805,8 @@
               "text": "Those shameless opposition elements have lost it. They said that it was high tax by the state government taxes that drove Shoprite out from "
             },
             {
-              "name": "adekunleyussuf4259",
-              "text": "I thought the Ibos are against the Chinese selling there products to Nigerians? Why are they allowed to set up shop and those Ibos in Lagos "
+              "name": "onyedikachi5376",
+              "text": "Success to Sionmart and congratulations to ndi Enugu"
             },
             {
               "name": "UgochukwuokaforUgochukwu",
@@ -1598,15 +1817,17 @@
         {
           "id": "XtKPoXk9hx0",
           "title": "NAFEST 2026: ENUGU HOSTS NIGERIA’S CULTURAL SHOWCASE AS STATES CELEBRATE DIVERSITY",
-          "views": 247,
-          "likes": 0,
+          "views": 250,
+          "likes": 8,
+          "published": "2026-11-23T07:27:58-08:00",
           "chat": []
         },
         {
           "id": "nQTkAeEcFYw",
           "title": "ESUT’S BEST GRADUATING STUDENT EMERGES WITH 4.85 CGPA AT 22ND CONVOCATION",
-          "views": 158,
-          "likes": 0,
+          "views": 163,
+          "likes": 6,
+          "published": "2026-11-23T07:17:23-08:00",
           "chat": [
             {
               "name": "onyekakingofboys",
@@ -1617,8 +1838,9 @@
         {
           "id": "79zH9uamoEk",
           "title": "“WE CANNOT KEEP LIVING LIKE THIS” — UGWUOYE RESIDENTS DEMAND LASTING FLOOD SOLUTION",
-          "views": 221,
-          "likes": 0,
+          "views": 224,
+          "likes": 5,
+          "published": "2026-11-23T07:12:41-08:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -1630,14 +1852,16 @@
           "id": "TBwQxWpUp5M",
           "title": "WACOL TO TRADITIONAL RULERS: CULTURE MUST NOT OVERRIDE WOMEN’S CONSTITUTIONAL RIGHTS",
           "views": 51,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-11-20T08:38:44-08:00",
           "chat": []
         },
         {
           "id": "5sMih1I1Vzg",
           "title": "ENUGU TENANCY LAW: WHAT LANDLORDS AND TENANTS MUST KNOW | HON. OKEY MBAH EXPLAINS",
-          "views": 401,
-          "likes": 0,
+          "views": 402,
+          "likes": 8,
+          "published": "2026-11-19T05:19:05-08:00",
           "chat": [
             {
               "name": "onyedikachi5376",
@@ -1652,49 +1876,6 @@
               "text": "This is truly commendable but I must say that 2% increase in rent every 4 years is too small for the landlords. It supposed to be 30% to 50%"
             }
           ]
-        },
-        {
-          "id": "f34yDphkyJc",
-          "title": "\"Peace has finally returned to the South East, what does Simon Ekpa's release mean?\"",
-          "views": 321,
-          "likes": 0,
-          "chat": [
-            {
-              "name": "eotlati1763",
-              "text": "There was no peace in the southeast when he was in the prison. Was it Simon Ekpa who directed the fulani terrorist to kidnapped the bus full"
-            }
-          ]
-        },
-        {
-          "id": "aosiSOK545w",
-          "title": "ENUGU TENANCY BILL: LANDLORDS FACE FOUR-YEAR RENT INCREASE RESTRICTION | WHAT TENANTS SHOULD KNOW",
-          "views": 223,
-          "likes": 0,
-          "chat": [
-            {
-              "name": "BananaTVNews",
-              "text": "Implementation matters"
-            },
-            {
-              "name": "nnezevitus995",
-              "text": "It is good I love it but I must say that 2% in increase in rent every 4 years is too poor. People might feel reluctant for building of house"
-            },
-            {
-              "name": "adj5767",
-              "text": "Good deal."
-            },
-            {
-              "name": "gordodgreatest",
-              "text": "How will the Enugu State government execute this law?"
-            }
-          ]
-        },
-        {
-          "id": "G5otYi5FDo0",
-          "title": "2027 ELECTIONS: FEMI FALANA, MINISTERS AND SECURITY STAKEHOLDERS WARN AGAINST POLITICAL VIOLENCE",
-          "views": 86,
-          "likes": 0,
-          "chat": []
         }
       ]
     },
@@ -1705,28 +1886,29 @@
         {
           "id": "ot-TWOF_qag",
           "title": "LIVE: TINUBU FLAGS OFF CONSTRUCTION OF 660MW COAL-FIRED POWER PLANT IN ENUGU | GOV. PETER MBAH",
-          "views": 3300,
-          "likes": 0,
+          "views": 3591,
+          "likes": 25,
+          "published": "2026-12-01T18:28:08-08:00",
           "chat": [
             {
               "name": "Gaskiya-tk",
               "text": "Great development. This is the project everyone has been waiting for. Well done Gov Peter Mbah and his team and Afia TV Official, the eyes a"
             },
             {
-              "name": "mmeeddyy2021",
-              "text": "Love Peter Mbah...Great stride. Intelligent and strategic move to the centre. Presidential Material. Love from the UK."
-            },
-            {
               "name": "odojudechinwendu8576",
               "text": "The minister of power said that the president attracted this project which is a lie. The state government attracted it"
             },
             {
-              "name": "muneedeh5096",
-              "text": "Weldone mr Governor , very smart and ingelligent"
+              "name": "mmeeddyy2021",
+              "text": "Love Peter Mbah...Great stride. Intelligent and strategic move to the centre. Presidential Material. Love from the UK."
             },
             {
-              "name": "constancenwosu2981",
-              "text": "This coal powered thingie is dangerous. Did you guys consider the environmental consequences before approving this project."
+              "name": "BroPhinianUzor",
+              "text": "Clueless governors who don't even know their rights in a federal government of a federal republic; you promised to deliver this plant before"
+            },
+            {
+              "name": "muneedeh5096",
+              "text": "Weldone mr Governor , very smart and ingelligent"
             },
             {
               "name": "Moneyman_157",
@@ -1737,37 +1919,41 @@
               "text": "why Eastern line to Madugri and not Kano the buisiness hub of the North"
             },
             {
-              "name": "BroPhinianUzor",
-              "text": "Clueless governors who don't even know their rights in a federal government of a federal republic; you promised to deliver this plant before"
+              "name": "constancenwosu2981",
+              "text": "This coal powered thingie is dangerous. Did you guys consider the environmental consequences before approving this project."
             }
           ]
         },
         {
           "id": "YPeZq7QFPNA",
           "title": "LIVE: APC SOUTH-EAST PRESIDENTIAL CAMPAIGN RALLY",
-          "views": 6000,
-          "likes": 0,
+          "views": 6084,
+          "likes": 15,
+          "published": "2026-11-28T06:12:16-08:00",
           "chat": []
         },
         {
           "id": "DNSrMO0A-Ms",
           "title": "EXPERIENCE NIGERIA'S RICH HERITAGE! NAFEST OFFICIAL OPENING CEREMONY LIVE FROM OKPARA SQUARE",
-          "views": 1500,
-          "likes": 0,
+          "views": 1558,
+          "likes": 15,
+          "published": "2026-11-21T19:58:13-08:00",
           "chat": []
         },
         {
           "id": "KRmN0sR6PwY",
           "title": "ESUT 22ND CONVOCATION CEREMONY 2026 | AWARD OF DEGREES, HONORARY DEGREES & SPECIAL PRIZES",
-          "views": 458,
-          "likes": 0,
+          "views": 459,
+          "likes": 5,
+          "published": "2026-11-21T17:10:08-08:00",
           "chat": []
         },
         {
           "id": "Ku1Pb6JZhAc",
           "title": "ESUT 3RD DISTINGUISHED PERSONALITY LECTURE",
           "views": 693,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-19T20:58:24-08:00",
           "chat": [
             {
               "name": "chinozioko5745",
@@ -1778,15 +1964,17 @@
         {
           "id": "vgGuFL_qVfo",
           "title": "48TH NATIONAL COUNCIL ON AGRICULTURE & FOOD SECURITY",
-          "views": 1100,
-          "likes": 0,
+          "views": 1105,
+          "likes": 11,
+          "published": "2026-11-05T16:56:17-08:00",
           "chat": []
         },
         {
           "id": "LYAH9xTf7Ms",
           "title": "ENUGU APC FLAGS OFF 2027 ELECTION CAMPAIGN",
-          "views": 3500,
-          "likes": 0,
+          "views": 3571,
+          "likes": 5,
+          "published": "2026-11-04T20:33:57-08:00",
           "chat": [
             {
               "name": "Gaskiya-tk",
@@ -1797,36 +1985,38 @@
         {
           "id": "9XyLeu-lcZA",
           "title": "APC SOUTH EAST WOMEN MEGA RALLY & EMPOWERMENT",
-          "views": 3300,
-          "likes": 0,
+          "views": 3344,
+          "likes": 8,
+          "published": "2026-10-31T18:50:18-07:00",
           "chat": [
             {
-              "name": "tmstms2769",
-              "text": "What's this bohaha for, our vote ? Where were this APC woman southeast when southeast was denied it share of the federal railway project? Fo"
+              "name": "QuietMindMedia-k2e",
+              "text": "See their faces."
             },
             {
               "name": "PatrickOdina",
               "text": "MAD PAID PEOPLE"
             },
             {
-              "name": "QuietMindMedia-k2e",
-              "text": "See their faces."
-            },
-            {
-              "name": "nonyagbo",
-              "text": "If my Igbo people can take a step back and remove sentiments... we shall believe that no President has done more for Igbos like Tinibu... on"
+              "name": "tmstms2769",
+              "text": "What's this bohaha for, our vote ? Where were this APC woman southeast when southeast was denied it share of the federal railway project? Fo"
             },
             {
               "name": "Jonathansmith4841",
               "text": "Election day go shock tinubu wife. Obi owns South East 100%"
+            },
+            {
+              "name": "nonyagbo",
+              "text": "If my Igbo people can take a step back and remove sentiments... we shall believe that no President has done more for Igbos like Tinibu... on"
             }
           ]
         },
         {
           "id": "z-bJf1Grz64",
           "title": "NWANNE DI NA PETER MBAH: ENUGU SET FOR GRAND ASSEMBLY AT MICHAEL OKPARA SQUARE",
-          "views": 4900,
-          "likes": 0,
+          "views": 4990,
+          "likes": 15,
+          "published": "2026-10-30T21:08:15-07:00",
           "chat": [
             {
               "name": "onochiechude1225",
@@ -1837,8 +2027,9 @@
         {
           "id": "0AwJ5ZIUaco",
           "title": "PETER OBI–KWANKWASO TICKET: NDC HOLDS ENUGU TOWN HALL AHEAD OF 2027 ELECTIONS",
-          "views": 10000,
-          "likes": 0,
+          "views": 10372,
+          "likes": 96,
+          "published": "2026-10-29T22:16:37-07:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -1853,16 +2044,16 @@
               "text": "I love Afia tv"
             },
             {
-              "name": "Olu956",
-              "text": "This is Great for OK"
-            },
-            {
               "name": "MillitarySergeant-t1o",
               "text": "Aisha on fire ❤"
             },
             {
               "name": "fridaygeorge4468",
               "text": "OK💯"
+            },
+            {
+              "name": "Olu956",
+              "text": "This is Great for OK"
             },
             {
               "name": "NestornnamdiNwakor",
@@ -1873,24 +2064,25 @@
         {
           "id": "zaF-U5cl15M",
           "title": "GOV. PETER MBAH PRESENTS MANIFESTO PERFORMANCE UPDATE",
-          "views": 4100,
-          "likes": 0,
+          "views": 4164,
+          "likes": 16,
+          "published": "2026-10-29T20:20:43-07:00",
           "chat": [
             {
               "name": "raphnwokobia3301",
               "text": "Mr Peter Mbah is indeed a phenomenal: young, intelligent and visionary. Like I always say: he is in a class of his own! Enugu people vote in"
             },
             {
-              "name": "AJlivestudio-q5s",
-              "text": "No book this Peter mbah de try ❤"
+              "name": "nnezevitus995",
+              "text": "This Man is learned. He is only hated because he joined APC not because he was not working."
             },
             {
               "name": "muneedeh5096",
               "text": "You are a lion , the ungratful pepole may not see but many of us appriciate you"
             },
             {
-              "name": "nnezevitus995",
-              "text": "May God keep strengthening you Governor Barr. Peter Mbah"
+              "name": "AJlivestudio-q5s",
+              "text": "No book this Peter mbah de try ❤"
             },
             {
               "name": "ogomordi279",
@@ -1898,7 +2090,7 @@
             },
             {
               "name": "nnezevitus995",
-              "text": "This Man is learned. He is only hated because he joined APC not because he was not working."
+              "text": "May God keep strengthening you Governor Barr. Peter Mbah"
             },
             {
               "name": "OkonkwoChibuzo-b3f",
@@ -1910,33 +2102,36 @@
           "id": "6PaXhrdWP7E",
           "title": "GOV. PETER MBAH PRESENTS MANIFESTO PERFORMANCE UPDATE",
           "views": 450,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-10-29T18:12:07-07:00",
           "chat": []
         },
         {
           "id": "2_wK1_ILlGU",
           "title": "CANON LAW SOCIETY OF NIGERIA 38TH ANNUAL CONVENTION",
-          "views": 1500,
-          "likes": 0,
+          "views": 1553,
+          "likes": 8,
+          "published": "2026-10-28T18:20:16-07:00",
           "chat": []
         },
         {
           "id": "L7mrA7hxqYc",
           "title": "SOUTH EAST GAS PIPELINE INFRASTRUCTURE INVESTMENT CEREMONY | SEDC",
-          "views": 3200,
-          "likes": 0,
+          "views": 3242,
+          "likes": 23,
+          "published": "2026-10-27T19:32:17-07:00",
           "chat": [
             {
-              "name": "AgogoTV1",
-              "text": "I was very happy to watch this guy speak what l wanted to hear. I am proud of him and l hope he can drive the project through. We want fast "
+              "name": "DFNNewsworld-l2f",
+              "text": "😏 until we see that happen, every time meeting upon meetings are always held 😢"
             },
             {
               "name": "viralcommentaries",
               "text": "Why is the federal government building for others but south east has to figure out its own future. Well this would build stronger efficiency"
             },
             {
-              "name": "DFNNewsworld-l2f",
-              "text": "😏 until we see that happen, every time meeting upon meetings are always held 😢"
+              "name": "AgogoTV1",
+              "text": "I was very happy to watch this guy speak what l wanted to hear. I am proud of him and l hope he can drive the project through. We want fast "
             },
             {
               "name": "DanielZeal-k7r",
@@ -1947,12 +2142,12 @@
               "text": "All about Apc politics, election time 😂"
             },
             {
-              "name": "DFNNewsworld-l2f",
-              "text": "Do southeast know that they didn't have data, that our data is showing other region, such as Lagos and Port Harcourt"
-            },
-            {
               "name": "DogonTurenchi-c6y",
               "text": "Na lie. Gas pipelines laid inside presidential hotel. All na \"ceremony\". Will Mark Okoye and Orji Kalu now give public update on the missing"
+            },
+            {
+              "name": "DFNNewsworld-l2f",
+              "text": "Do southeast know that they didn't have data, that our data is showing other region, such as Lagos and Port Harcourt"
             },
             {
               "name": "obinna1400",
@@ -1964,7 +2159,8 @@
           "id": "EpJA2dc7uw4",
           "title": "SOUTH EAST GAS PIPELINE INFRASTRUCTURE INVESTMENT CEREMONY | SEDC",
           "views": 669,
-          "likes": 0,
+          "likes": 15,
+          "published": "2026-10-27T16:09:00-07:00",
           "chat": [
             {
               "name": "ChijiokePrince-bt9wm",
@@ -1984,7 +2180,8 @@
           "id": "1Fa03tdehho",
           "title": "“DEVELOPMENT IS A MARATHON” — MARK OKOYE ON SEDC GAS PIPELINE, YOUTH JOBS & INDUSTRIAL GROWTH",
           "views": 185,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-10-27T10:48:51-07:00",
           "chat": []
         },
         {
@@ -1992,13 +2189,15 @@
           "title": "MARK OKOYE PROPOSES SOUTH EAST OIL AND GAS WEEK TO UNLOCK INVESTMENT OPPORTUNITIES | SEDC",
           "views": 92,
           "likes": 0,
+          "published": "2026-10-27T10:37:20-07:00",
           "chat": []
         },
         {
           "id": "SFA58SFYVZ4",
           "title": "MARK OKOYE: WHY STRATEGIC INFRASTRUCTURE IS KEY TO THE SOUTH EAST ECONOMY | SEDC GAS PIPELINE",
           "views": 113,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-10-27T09:36:29-07:00",
           "chat": []
         }
       ]
@@ -2011,7 +2210,8 @@
           "id": "Y_YOi2DnHJk",
           "title": "THE FUTURE OF ENERGY: CHUKWUEMEKA NWANGELE AND THE GREENAGE DREAM PART 2",
           "views": 357,
-          "likes": 0,
+          "likes": 27,
+          "published": "2025-08-05T08:23:56-07:00",
           "chat": [
             {
               "name": "mralex9146",
@@ -2043,7 +2243,8 @@
           "id": "QZzOHc3jB-k",
           "title": "THE FUTURE OF ENERGY: CHUKWUEMEKA NWANGELE AND THE GREENAGE DREAM PART 1",
           "views": 954,
-          "likes": 0,
+          "likes": 43,
+          "published": "2025-07-31T09:27:23-07:00",
           "chat": [
             {
               "name": "Egwuatu83",
@@ -2077,59 +2278,38 @@
           "id": "edUewhWVG1k",
           "title": "RUSSIA SEEKS MORE AFRICA BUSINESS DEALS: MOSCOW CHAMBER OF COMMERCE PRESIDENT ON UPCOMING SUMMIT",
           "views": 154,
-          "likes": 0,
+          "likes": 7,
+          "published": "2026-10-10T05:19:19-07:00",
           "chat": []
         },
         {
           "id": "JAbWw7eO00c",
           "title": "UNDER THE SMOKE THE DARK SIDE OF THE SLAUGHTER HOUSE",
           "views": 591,
-          "likes": 0,
+          "likes": 15,
+          "published": "2025-08-29T08:27:42-07:00",
           "chat": [
             {
               "name": "mralex9146",
               "text": "That is the reason Abia State government have band the use it..."
             },
             {
-              "name": "tbdplays7215",
-              "text": "Well done Afia and Nathalie for this"
-            },
-            {
               "name": "tmstms2769",
               "text": "I 100% agreed with Nnamdi Obayan. In this 21st century this practice is unacceptable whatsoever. And I wonder if they pay tax."
+            },
+            {
+              "name": "tbdplays7215",
+              "text": "Well done Afia and Nathalie for this"
             }
           ]
         },
         {
           "id": "zcJQQrFUgsU",
           "title": "THE LANDMARK EFFECT: INSIDE THE  ONGOING TRANSFORMATION OF NIKE LAKE RESORT | PART 1",
-          "views": 25000,
-          "likes": 0,
+          "views": 25897,
+          "likes": 427,
+          "published": "2025-08-04T05:25:56-07:00",
           "chat": [
-            {
-              "name": "Ocean-w3k4",
-              "text": "I’m so proud of what the South Easterners are doing in their region. More power to them. Paul is a visionary. Big up to him❤"
-            },
-            {
-              "name": "fistandpen2505",
-              "text": "Big oga needs to listen more and talk less. He was jumping in while Mr. Paul was trying to introduce updates and explain stuff. While a pers"
-            },
-            {
-              "name": "viralcommentaries",
-              "text": "This is the way to go. The day educated Igbos begin to show interest in the south east with political support, we will be sprinting forward"
-            },
-            {
-              "name": "ernestkanu1247",
-              "text": "1.Have an enclosed outdoor botanical garden of plants of different species and butterflies. 2. Have two buses available to do a separately p"
-            },
-            {
-              "name": "Ne-YoF",
-              "text": "This man have a very high taste I love his visions and standard ❤"
-            },
-            {
-              "name": "ted.n9609",
-              "text": "This resort will be a wonderful entertainment center for Detty December locations and a good quite holiday retreat in the future for the Nig"
-            },
             {
               "name": "sheriseofili3721",
               "text": "We need ten , twenty places like this across the SE and Ani - Igbo."
@@ -2137,14 +2317,39 @@
             {
               "name": "chukschuks5069",
               "text": "The newly launched Enugu Air will compliment nicely whatever plans he has for the resort."
+            },
+            {
+              "name": "Ocean-w3k4",
+              "text": "I’m so proud of what the South Easterners are doing in their region. More power to them. Paul is a visionary. Big up to him❤"
+            },
+            {
+              "name": "NnamdiOkafor-h7o",
+              "text": "This is massive I am visiting Nike lake for my December holiday"
+            },
+            {
+              "name": "tristandeportivo4990",
+              "text": "I will be here in December. Kudos to Landmark. Have a mini zoo here and it will sell out. 👍🏽"
+            },
+            {
+              "name": "adj5767",
+              "text": "An Architect and Businessman - a powerful combination."
+            },
+            {
+              "name": "ernestkanu1247",
+              "text": "Make sure you have a resident suya spot 24/7. That will be a #1 attraction for sure."
+            },
+            {
+              "name": "TheViableAlternative",
+              "text": "This is what I call a true visionary. What is refreshing about him is that he's building at an international standard unlike much of the lea"
             }
           ]
         },
         {
           "id": "mLBkNHSQVyk",
           "title": "DUALISATION OF PENOKS–NSUKKA ROAD: CHALLENGES & PROGRESS | AFIA SPOTLIGHT",
-          "views": 2400,
-          "likes": 0,
+          "views": 2471,
+          "likes": 42,
+          "published": "2025-07-28T10:06:16-07:00",
           "chat": [
             {
               "name": "ikechukwuMkpume",
@@ -2155,6 +2360,10 @@
               "text": "Thank God the south east states are waking up to put road infrastructure in place."
             },
             {
+              "name": "OAKDAVISGASDAVISGASLIMITED",
+              "text": "Enugu is Fine and I schooled in Esut...but my problem with the Government is that they don't ever sweep there roads and sweeping your roads "
+            },
+            {
               "name": "emmaakona4674",
               "text": "Keep it up Afia Tv You are the best ❤"
             },
@@ -2163,20 +2372,16 @@
               "text": "Our people will express themselves better in Igbo!! #GwaMOkwuNIgbo"
             },
             {
-              "name": "OAKDAVISGASDAVISGASLIMITED",
-              "text": "Enugu is Fine and I schooled in Esut...but my problem with the Government is that they don't ever sweep there roads and sweeping your roads "
-            },
-            {
               "name": "AugustineAnijielo",
               "text": "Engr. you are doing great in explaining the projects and roles. However, please try and curtail the use of ah, eeh and so in your speech. Yo"
             },
             {
-              "name": "OAKDAVISGASDAVISGASLIMITED",
-              "text": "Roads can't continue to be this sandy and Dusty"
+              "name": "chukschuks5069",
+              "text": "If they’re any slower even snails will laugh at them! I don’t see any appreciable progress on the job many months after they started."
             },
             {
-              "name": "JohnOkayo",
-              "text": "Why that all this project peter mba is doing is not reaching mgbagbu-owa in ezeagu l.g.a"
+              "name": "ucheegbo1135",
+              "text": "Education is the problem of people inability to express themselves, it's well, education will help some to articulate his or her words prope"
             }
           ]
         },
@@ -2184,7 +2389,8 @@
           "id": "slJL92fS_m4",
           "title": "BATTLE OF THE TARIFFS: ENUGU ELECTRICITY SHAKEUP SPARKS NATIONAL POWER STRUGGLE",
           "views": 872,
-          "likes": 0,
+          "likes": 21,
+          "published": "2025-07-25T11:03:34-07:00",
           "chat": [
             {
               "name": "OmaTV821",
@@ -2209,8 +2415,9 @@
         {
           "id": "n9AOKm0N32U",
           "title": "ENUGU'S ₦406 BILLION TAX MIRACLE: A NECESSARY PRICE FOR PROGRESS OR A BURDEN ON THE STREET?",
-          "views": 551,
-          "likes": 0,
+          "views": 552,
+          "likes": 26,
+          "published": "2026-07-11T09:59:06-07:00",
           "chat": [
             {
               "name": "dilichukwudavidson8560",
@@ -2221,12 +2428,12 @@
               "text": "No place in the world people like to pay Taxes but reality is if we want good road good school good hospital and security we have to pay Tax"
             },
             {
-              "name": "john3501-s2v",
-              "text": "Enugu need to pay tax to develop enugu states."
-            },
-            {
               "name": "greatwall007",
               "text": "Industralization is what will solve nigeria issue of generating money for tge country. Tax wont work"
+            },
+            {
+              "name": "john3501-s2v",
+              "text": "Enugu need to pay tax to develop enugu states."
             },
             {
               "name": "onyedikachi5376",
@@ -2250,7 +2457,8 @@
           "id": "Shcgl4TZGOg",
           "title": "From Southeast Nigeria to Rome: Inside the International STEM Olympiad Grand Finals!",
           "views": 632,
-          "likes": 0,
+          "likes": 18,
+          "published": "2026-07-04T02:04:32-07:00",
           "chat": [
             {
               "name": "onyedikachi5376",
@@ -2273,8 +2481,9 @@
         {
           "id": "tgwhl0k_FD8",
           "title": "ONE DAY, TWO TRIPS, ZERO FILTER: SHEKINA BREAKS DOWN ENUGU’S CNG BUS EXPERIENCE",
-          "views": 1100,
-          "likes": 0,
+          "views": 1168,
+          "likes": 47,
+          "published": "2026-03-30T05:59:32-07:00",
           "chat": [
             {
               "name": "onyedikachi5376",
@@ -2297,16 +2506,16 @@
               "text": "I don’t know why they gave this buses to the firm running Lagos brt buses. We now have more buses on hire than the ones actually functional."
             },
             {
-              "name": "BrisaLotte",
-              "text": "The issue Is keke they should over look those keke and work"
+              "name": "owentkicks9505",
+              "text": "We don't have buses going to abakpa..they told me I missed 12:00 bus that another bus,I should expect another abakpa bus by 3:00pm..where as"
             },
             {
               "name": "morah76",
               "text": "They should not permit passengers to sit on the aisle, and also should not allow hawking in the terminal."
             },
             {
-              "name": "owentkicks9505",
-              "text": "We don't have buses going to abakpa..they told me I missed 12:00 bus that another bus,I should expect another abakpa bus by 3:00pm..where as"
+              "name": "BrisaLotte",
+              "text": "The issue Is keke they should over look those keke and work"
             }
           ]
         },
@@ -2314,7 +2523,8 @@
           "id": "UZO9GAt-8IY",
           "title": "ENUGU’S CNG BUS REVOLUTION: COMFORT, COST & COMMUTER REALITY FROM ENUGU TO NSUKKA",
           "views": 889,
-          "likes": 0,
+          "likes": 35,
+          "published": "2026-03-30T05:34:48-07:00",
           "chat": [
             {
               "name": "henrymmaduabuchi4720",
@@ -2326,14 +2536,16 @@
           "id": "Z10D6XMbbaE",
           "title": "“NEPA STRIKES AGAIN?” ENUGU TRADERS SPEAK OUT ON POWER CRISIS AT NEW HAVEN MARKET",
           "views": 130,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-03-18T08:16:31-07:00",
           "chat": []
         },
         {
           "id": "qn6yIFza-ig",
           "title": "VOICE OF THE PEOPLE: ENUGU RESIDENTS REACT TO CLEANEST STATE AWARD",
           "views": 497,
-          "likes": 0,
+          "likes": 15,
+          "published": "2025-09-17T10:09:38-07:00",
           "chat": [
             {
               "name": "adj5767",
@@ -2345,14 +2557,16 @@
           "id": "SsvnsQgSN5Q",
           "title": "Election 2027 - Are you ready to vote",
           "views": 211,
-          "likes": 0,
+          "likes": 4,
+          "published": "2025-09-16T15:08:20-07:00",
           "chat": []
         },
         {
           "id": "bMN2q8YeRys",
           "title": "REACTIONS TRAIL REVAMPED NIGER GAS COMPANY LTD IN ENUGU | MAN ON THE STREET",
-          "views": 2600,
-          "likes": 0,
+          "views": 2609,
+          "likes": 75,
+          "published": "2025-08-29T09:05:27-07:00",
           "chat": [
             {
               "name": "Radiotv-s2l",
@@ -2367,12 +2581,12 @@
               "text": "Why won't you allow people to speak Igbo? Some of the English people are using is not saying what they think it means. Allow them to express"
             },
             {
-              "name": "DanielZeal-k7r",
-              "text": "You're too sharp in your broadcaster job... You're an aspiration to many kids.. ❤"
-            },
-            {
               "name": "dicksonhaul4895",
               "text": "We need Enugwu state cement industry 🙏"
+            },
+            {
+              "name": "DanielZeal-k7r",
+              "text": "You're too sharp in your broadcaster job... You're an aspiration to many kids.. ❤"
             },
             {
               "name": "ucheegbo1135",
@@ -2391,20 +2605,29 @@
         {
           "id": "_U4Y71eKDys",
           "title": "ENUGU’S NEW CNG BUSES HIT THE ROAD | PASSENGER EXPERIENCE AT HOLY GHOST TERMINAL",
-          "views": 20000,
-          "likes": 0,
+          "views": 20121,
+          "likes": 319,
+          "published": "2025-08-19T13:28:53-07:00",
           "chat": [
             {
-              "name": "Chukwuagoziem",
-              "text": "My love for Enugu is above the moon. When you travel to the foreign land, bring it home. Governor Mba, I am super proud of you"
+              "name": "keeneudeh8339",
+              "text": "I'm so happy South East are waking up! Instead of waiting for Abuja for everything. Kudos to Ndi-Enugu, Kudos to Ndi-Igbo"
+            },
+            {
+              "name": "chigozieenyoghasi4523",
+              "text": "I’m glad that Enugu has learnt from Lagos State. If it could work in Lagos, it would work in the entire South East and other parts of the co"
             },
             {
               "name": "fimbaikenna",
               "text": "This girl is one of the best broadcasters in Africa. Sooo top notch"
             },
             {
-              "name": "keeneudeh8339",
-              "text": "I'm so happy South East are waking up! Instead of waiting for Abuja for everything. Kudos to Ndi-Enugu, Kudos to Ndi-Igbo"
+              "name": "Chukwuagoziem",
+              "text": "My love for Enugu is above the moon. When you travel to the foreign land, bring it home. Governor Mba, I am super proud of you"
+            },
+            {
+              "name": "okechukwusaint3948",
+              "text": "The government should provide the bus hangers for the vehicles in strategic locations. After the closing hours, they should be moved to the "
             },
             {
               "name": "FrankOgbonnia",
@@ -2417,14 +2640,6 @@
             {
               "name": "unlimitedAccess-md",
               "text": "Enugu state is turning into modern city 🏙️ weldone our active Governor 💯"
-            },
-            {
-              "name": "okechukwusaint3948",
-              "text": "The government should provide the bus hangers for the vehicles in strategic locations. After the closing hours, they should be moved to the "
-            },
-            {
-              "name": "chigozieenyoghasi4523",
-              "text": "I’m glad that Enugu has learnt from Lagos State. If it could work in Lagos, it would work in the entire South East and other parts of the co"
             }
           ]
         },
@@ -2432,7 +2647,8 @@
           "id": "GyYgYSfTL7k",
           "title": "WOMEN’S FOOTBALL TOURNAMENT KICKS OFF IN ENUGU | MAN ON THE STREET",
           "views": 435,
-          "likes": 0,
+          "likes": 19,
+          "published": "2025-08-16T07:03:52-07:00",
           "chat": [
             {
               "name": "promiseigbozuruike2995",
@@ -2456,7 +2672,8 @@
           "id": "h7-AN91nZZ4",
           "title": "SHOULD STATES HAVE THEIR OWN POLICE? ENUGU RESIDENTS WEIGH IN | MAN ON THE STREET",
           "views": 390,
-          "likes": 0,
+          "likes": 12,
+          "published": "2025-07-18T08:03:18-07:00",
           "chat": [
             {
               "name": "chrismoney305",
@@ -2471,12 +2688,12 @@
               "text": "I support state police, its the only way to ensure security and unity."
             },
             {
-              "name": "joem551",
-              "text": "State police will be worse than the police you have now."
-            },
-            {
               "name": "JohnOkayo",
               "text": "This first guy talking here , his mind set is blocked he is not reason properly because of hardship. He needs to be rest"
+            },
+            {
+              "name": "joem551",
+              "text": "State police will be worse than the police you have now."
             }
           ]
         }
@@ -2490,19 +2707,20 @@
           "id": "kpV3KSJB5e0",
           "title": "FROM CLASSROOMS IN THE SOUTH EAST TO ROME: THE JOURNEY TO THE INTERNATIONAL STEM OLYMPIAD",
           "views": 775,
-          "likes": 0,
+          "likes": 25,
+          "published": "2026-09-13T13:05:44-07:00",
           "chat": [
             {
-              "name": "KhunPascas",
-              "text": "Nice one,all thanks goes to mr Alex onyia and also to afia television for promoting the the whole stories 🎉❤"
+              "name": "TochukwuInnocent-u5o",
+              "text": "God bless The Nation"
             },
             {
               "name": "UcheGodfrey-y1p",
               "text": "Wholesome documentary I must say, Thanks to all who made this a success. Big shout-out to Mr Alex Onyia, the Teachers, the Schools and the e"
             },
             {
-              "name": "TochukwuInnocent-u5o",
-              "text": "God bless The Nation"
+              "name": "KhunPascas",
+              "text": "Nice one,all thanks goes to mr Alex onyia and also to afia television for promoting the the whole stories 🎉❤"
             }
           ]
         },
@@ -2510,7 +2728,8 @@
           "id": "EGvv23Gwtpg",
           "title": "ORJI NWACHUKWU SITS DOWN WITH ENUGU'S GLOBAL STEM CHAMPIONS",
           "views": 119,
-          "likes": 0,
+          "likes": 10,
+          "published": "2026-07-21T23:13:11-07:00",
           "chat": [
             {
               "name": "wills5293",
@@ -2521,8 +2740,9 @@
         {
           "id": "n9AOKm0N32U",
           "title": "ENUGU'S ₦406 BILLION TAX MIRACLE: A NECESSARY PRICE FOR PROGRESS OR A BURDEN ON THE STREET?",
-          "views": 551,
-          "likes": 0,
+          "views": 552,
+          "likes": 26,
+          "published": "2026-07-11T09:59:06-07:00",
           "chat": [
             {
               "name": "dilichukwudavidson8560",
@@ -2533,12 +2753,12 @@
               "text": "No place in the world people like to pay Taxes but reality is if we want good road good school good hospital and security we have to pay Tax"
             },
             {
-              "name": "john3501-s2v",
-              "text": "Enugu need to pay tax to develop enugu states."
-            },
-            {
               "name": "greatwall007",
               "text": "Industralization is what will solve nigeria issue of generating money for tge country. Tax wont work"
+            },
+            {
+              "name": "john3501-s2v",
+              "text": "Enugu need to pay tax to develop enugu states."
             },
             {
               "name": "onyedikachi5376",
@@ -2562,30 +2782,28 @@
           "id": "2KckyKJ6kVk",
           "title": "A SCHOLAR AMONG SOLDIERS: THE UNTOLD STORY OF UKPADI ASIKA & THE REBUILDING OF NIGERIA",
           "views": 428,
-          "likes": 0,
+          "likes": 7,
+          "published": "2026-07-07T07:00:06-07:00",
           "chat": []
         },
         {
           "id": "qxUsk_y8RM8",
           "title": "SOUTH EAST STUDENTS COMPLETE INTERNATIONAL STEM OLYMPIAD | RESULTS AWAITED",
-          "views": 3600,
-          "likes": 0,
+          "views": 3637,
+          "likes": 132,
+          "published": "2026-07-04T10:26:15-07:00",
           "chat": [
             {
               "name": "alliswell1605",
               "text": "This is to show you that if we allow each other go our separate ways . We all would make progress at our own pace . Each region will focus o"
             },
             {
-              "name": "vincentezeora",
-              "text": "Beautiful to behold. Big thanks to Alex Onyia of Educare. You are a TRUE breed of Ndigbo. Other nonentities are still all over space in Nige"
-            },
-            {
               "name": "johnochi5678",
               "text": "It's seems the questions were hard for all the participants. Congratulations to our own boys for the outing. We pray for the best for them"
             },
             {
-              "name": "brendanonyebuchi6769",
-              "text": "Ụmụ igbo jisie ike nụ ooh"
+              "name": "vincentezeora",
+              "text": "Beautiful to behold. Big thanks to Alex Onyia of Educare. You are a TRUE breed of Ndigbo. Other nonentities are still all over space in Nige"
             },
             {
               "name": "johnochi5678",
@@ -2596,12 +2814,16 @@
               "text": "Thanks to Afia TV for covering this important moment for us"
             },
             {
+              "name": "brendanonyebuchi6769",
+              "text": "Ụmụ igbo jisie ike nụ ooh"
+            },
+            {
               "name": "elvisnnaemeka6722",
               "text": "Afia TV, ofu mkpuru anya ji isi ugwo. Good one"
             },
             {
-              "name": "cyrilsixty544",
-              "text": "Congratulations boys, we are proud of you"
+              "name": "Ogbonna-p2n",
+              "text": "Igbo Amaka ❤❤❤❤❤❤"
             }
           ]
         },
@@ -2609,7 +2831,8 @@
           "id": "Shcgl4TZGOg",
           "title": "From Southeast Nigeria to Rome: Inside the International STEM Olympiad Grand Finals!",
           "views": 632,
-          "likes": 0,
+          "likes": 18,
+          "published": "2026-07-04T02:04:32-07:00",
           "chat": [
             {
               "name": "onyedikachi5376",
@@ -2633,14 +2856,16 @@
           "id": "iN5g714XWo8",
           "title": "THE ENUGU FEAR LOOP: IS THE CITY AS DANGEROUS AS SOCIAL MEDIA SAYS?",
           "views": 353,
-          "likes": 0,
+          "likes": 9,
+          "published": "2026-03-14T02:06:09-07:00",
           "chat": []
         },
         {
           "id": "3XvhWJpsjJM",
           "title": "PROGRESS THAT SPEAKS: INSIDE ABIA’S TRANSFORMATION UNDER GOVERNOR ALEX OTTI",
-          "views": 1400,
-          "likes": 0,
+          "views": 1430,
+          "likes": 46,
+          "published": "2026-01-10T06:11:47-08:00",
           "chat": [
             {
               "name": "adj5767",
@@ -2676,23 +2901,20 @@
           "id": "OhRnArdOjBI",
           "title": "GOVERNOR PETER MBAH’S 2026 NEW YEAR MESSAGE TO NDI ENUGU",
           "views": 950,
-          "likes": 0,
+          "likes": 27,
+          "published": "2026-01-01T11:24:02-08:00",
           "chat": [
             {
               "name": "valentinemadu8595",
               "text": "The next president needs to revert to our previous National anthem abeg"
             },
             {
-              "name": "uchennaonyekachivlog6269",
-              "text": "God bless governor mbah, God bless governor Alex otti."
-            },
-            {
               "name": "nnezevitus995",
               "text": "God bless and strengthens you Peter mbah"
             },
             {
-              "name": "donaldhwokike3948",
-              "text": "Nathalie🍔"
+              "name": "uchennaonyekachivlog6269",
+              "text": "God bless governor mbah, God bless governor Alex otti."
             },
             {
               "name": "IfoegbuikeEmmanuel",
@@ -2707,6 +2929,10 @@
               "text": "That was how you guys were busy praising Ifeanyi Ugwuanyi till una learn the hard way. Continue praising failure."
             },
             {
+              "name": "donaldhwokike3948",
+              "text": "Nathalie🍔"
+            },
+            {
               "name": "NeatUbasinachi",
               "text": "Peter mbah is a big failure. Go to Abia state you will understand better. Before you will come to insult your self I'm indigen of Enugu nkan"
             }
@@ -2716,7 +2942,8 @@
           "id": "qPi2mW1qHFU",
           "title": "A NEW YEAR MESSAGE OF GRATITUDE, GROWTH & RENEWED COMMITMENT: CHIEF EMEKA MBA ADDRESSES THE AFIA FAM",
           "views": 72,
-          "likes": 0,
+          "likes": 5,
+          "published": "2025-12-31T15:01:23-08:00",
           "chat": [
             {
               "name": "chimapatrick7978",
@@ -2727,8 +2954,9 @@
         {
           "id": "1NEnLzRvpN8",
           "title": "PETER MBAH JOINS APC | LIVE ON AFIA TV | 14th OCTOBER 2025",
-          "views": 2300,
-          "likes": 0,
+          "views": 2360,
+          "likes": 25,
+          "published": "2025-10-14T14:41:08-07:00",
           "chat": [
             {
               "name": "chukwumaeneh7974",
@@ -2740,7 +2968,7 @@
             },
             {
               "name": "QueenOsinachi",
-              "text": "You are working. These 260 Type 3 Primary Health Centers speak for you 24/7. They are beautiful, accommodating, and peaceful. The quarters w"
+              "text": "On Thursday, I will go and see the big Enugu Fashion and Garment Hub. You are blessed!"
             },
             {
               "name": "QueenOsinachi",
@@ -2748,7 +2976,7 @@
             },
             {
               "name": "QueenOsinachi",
-              "text": "On Thursday, I will go and see the big Enugu Fashion and Garment Hub. You are blessed!"
+              "text": "You are working. These 260 Type 3 Primary Health Centers speak for you 24/7. They are beautiful, accommodating, and peaceful. The quarters w"
             },
             {
               "name": "TonyBlend-s9n",
@@ -2756,7 +2984,7 @@
             },
             {
               "name": "QueenOsinachi",
-              "text": "Congratulations Governor Peter Mbah for attaining National Relevance!"
+              "text": "👏👏👏👏👏👏👏👏"
             },
             {
               "name": "obinwavictorkingsley5144",
@@ -2767,16 +2995,17 @@
         {
           "id": "E_b6BCJTGZI",
           "title": "ENUGU SMART GREEN SCHOOLS LAUNCH | GOVERNOR PETER MBAH SPECIAL BROADCAST",
-          "views": 8200,
-          "likes": 0,
+          "views": 8240,
+          "likes": 212,
+          "published": "2025-09-22T00:39:45-07:00",
           "chat": [
-            {
-              "name": "chuckchukwuma7085",
-              "text": "I listened to this broadcast—and I broke down in tears. You may wonder, why did I cry? It is because, in every word, I felt sincerity—pure, "
-            },
             {
               "name": "MagicChemist-gt4mp",
               "text": "\"True sovereignty will not be handed to us. It will be built by us through investing in our children\" POWERFUL WORDS!🔥"
+            },
+            {
+              "name": "ekegodfrey6900",
+              "text": "What the governor didn’t mention is that most of these mushroom private schools may soon become history. Many parents, despite lacking the m"
             },
             {
               "name": "therealist2866",
@@ -2787,20 +3016,20 @@
               "text": "This is how you know good people. What a man. I am so happy that we still have good people in government. I am also glad that I have a good "
             },
             {
-              "name": "Godnessakways",
-              "text": "Your speech is emotional and moving you are a real human and may God bless you mightily and your dreams / vision for enugu state"
-            },
-            {
-              "name": "KelRicher",
-              "text": "The best thing to happen to the entirety of Africa! Thanks for this breakthrough!"
-            },
-            {
               "name": "Christabelmitchellofficial",
               "text": "Enugu on the move,education is a key to nations building God bless you peter mbah."
             },
             {
+              "name": "Godnessakways",
+              "text": "Your speech is emotional and moving you are a real human and may God bless you mightily and your dreams / vision for enugu state"
+            },
+            {
               "name": "Italianeye7",
               "text": "God bless you my Governor. We will support you to achieve your dreams for our people. Keep moving step by step. Results is always the answer"
+            },
+            {
+              "name": "KelRicher",
+              "text": "The best thing to happen to the entirety of Africa! Thanks for this breakthrough!"
             }
           ]
         },
@@ -2808,15 +3037,16 @@
           "id": "tHxx4ddOzp0",
           "title": "#MyEnuguStory2025  FAQs",
           "views": 176,
-          "likes": 0,
+          "likes": 6,
+          "published": "2025-09-16T14:59:50-07:00",
           "chat": [
-            {
-              "name": "ChiemenaUwalaka-tm7eq",
-              "text": "Wow, on X too? Alright 😮"
-            },
             {
               "name": "Sirpew",
               "text": "Good one to participate in"
+            },
+            {
+              "name": "ChiemenaUwalaka-tm7eq",
+              "text": "Wow, on X too? Alright 😮"
             },
             {
               "name": "ChiemenaUwalaka-tm7eq",
@@ -2827,8 +3057,9 @@
         {
           "id": "eHWl_ZWTXK0",
           "title": "HOTEL PRESIDENTIAL ENUGU RETURNS: THE GRAND UNVEILING",
-          "views": 3100,
-          "likes": 0,
+          "views": 3139,
+          "likes": 58,
+          "published": "2025-08-22T09:17:55-07:00",
           "chat": [
             {
               "name": "adj5767",
@@ -2847,12 +3078,12 @@
               "text": "It should not be managed by the government oo"
             },
             {
-              "name": "bernameknnabugo",
-              "text": "Kudos for Ndi Enugu"
-            },
-            {
               "name": "jcjohnson628",
               "text": "Very good news 👍 👏 🙌 👌 😀. CONGRATULATIONS 🎊 🎉😊. I hope the Presidential hotel will be run by a private company with experiece running profit"
+            },
+            {
+              "name": "bernameknnabugo",
+              "text": "Kudos for Ndi Enugu"
             },
             {
               "name": "SparrowKenny3",
@@ -2868,21 +3099,24 @@
           "id": "zFzYgfGK93U",
           "title": "HOTEL PRESIDENTIAL ENUGU RETURNS: THE GRAND UNVEILING",
           "views": 96,
-          "likes": 0,
+          "likes": 4,
+          "published": "2025-08-22T07:26:26-07:00",
           "chat": []
         },
         {
           "id": "Y2QmmHaDSR0",
           "title": "GOV. PETER MBAH FLAGS OFF ENUGU’S HOLY GHOST TERMINAL: A NEW ERA FOR CITY TRANSPORT",
           "views": 115,
-          "likes": 0,
+          "likes": 1,
+          "published": "2025-08-19T11:58:02-07:00",
           "chat": []
         },
         {
           "id": "BZt99XA2crs",
           "title": "ENUGU’S NEW BUS TERMINAL: A JOURNEY INTO MODERN TRAVEL | AFIA TALK WITH ORJI NWACHUKWU & WILSON UCHE",
-          "views": 505,
-          "likes": 0,
+          "views": 506,
+          "likes": 11,
+          "published": "2025-08-17T00:56:58-07:00",
           "chat": [
             {
               "name": "OneonelegOga",
@@ -2898,7 +3132,8 @@
           "id": "3pfdJs0e2vM",
           "title": "ENUGU LAUNCHES NEW BUS TERMINAL: TRAVEL CONSULTANT WILSON UCHE WEIGHS IN",
           "views": 952,
-          "likes": 0,
+          "likes": 33,
+          "published": "2025-08-16T03:05:51-07:00",
           "chat": [
             {
               "name": "brendanonyebuchi6769",
@@ -2935,8 +3170,9 @@
         {
           "id": "1tjGGJF4_E4",
           "title": "THE COST OF BEING INDEPENDENT AS A NIGERIAN YOUTH",
-          "views": 273,
-          "likes": 0,
+          "views": 274,
+          "likes": 9,
+          "published": "2026-11-28T09:51:48-08:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -2952,7 +3188,8 @@
           "id": "aSDLUXaA81E",
           "title": "CONTENT CREATION: EXPECTATION VS REALITY — WHAT IT REALLY TAKES TO MAKE MONEY AS A DIGITAL CREATOR",
           "views": 123,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-11-16T07:01:07-08:00",
           "chat": [
             {
               "name": "Ogoolucia1991",
@@ -2964,21 +3201,24 @@
           "id": "CJq8FRoPmsA",
           "title": "EMBER RUSH: HOW EVENT VENDORS CAN MAXIMISE THE FESTIVE SEASON AND BOOST PROFITS | ROSEANN MUNACHI",
           "views": 133,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-11-16T05:08:36-08:00",
           "chat": []
         },
         {
           "id": "q5PxkYYBsmA",
           "title": "MONIEPOINT’S BIG MOVE INTO ENTERTAINMENT: WHAT THE JEANS CARNIVAL PARTNERSHIP MEANS",
-          "views": 178,
-          "likes": 0,
+          "views": 180,
+          "likes": 12,
+          "published": "2026-11-10T09:49:56-08:00",
           "chat": []
         },
         {
           "id": "LF39lpmy2RI",
           "title": "CAN ₦50,000 MONTHLY RELIEF EASE NIGERIANS’ ECONOMIC HARDSHIP? — CHIDI UJOATUMBA",
           "views": 223,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-10T09:34:24-08:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -2990,14 +3230,16 @@
           "id": "-LsMqK7Pdvk",
           "title": "ARE NIGERIANS PART OF THE PROBLEM? LEADERSHIP, ACCOUNTABILITY & PERSONAL RESPONSIBILITY — SOLOMON",
           "views": 166,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-11-01T06:21:45-08:00",
           "chat": []
         },
         {
           "id": "cbiszRUVJA4",
           "title": "GOSPEL MUSIC: MINISTRY OR BUSINESS? MIN. DFO ON FAITH, FAME AND THE CHANGING MUSIC INDUSTRY",
           "views": 170,
-          "likes": 0,
+          "likes": 12,
+          "published": "2026-11-01T05:24:22-08:00",
           "chat": [
             {
               "name": "OssieOdoh",
@@ -3013,21 +3255,24 @@
           "id": "ntHgVMi79lg",
           "title": "STROKE CAN KILL IN MINUTES! NEUROLOGIST EXPLAINS WARNING SIGNS AND WHAT TO DO",
           "views": 89,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-10-31T05:26:31-07:00",
           "chat": []
         },
         {
           "id": "lFkYyGnTg7M",
           "title": "“GOD CAN HEAR PRAYERS FROM NIGERIA!” — CECE EMECHEBA ON PRESIDENT’S MECCA PRAYERS",
           "views": 116,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-10-31T05:02:04-07:00",
           "chat": []
         },
         {
           "id": "czI-8MDE0p0",
           "title": "ARE NIGERIANS PART OF THE PROBLEM? LEADERSHIP, ACCOUNTABILITY & PERSONAL RESPONSIBILITY — SOLOMON",
           "views": 108,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-10-30T08:09:37-07:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -3039,7 +3284,8 @@
           "id": "6pkTGVGN5gY",
           "title": "CAN FESTIVALS TURN ENUGU INTO A CREATIVE ECONOMY POWERHOUSE? — JUDITH CHIDERA OKECHUKWU",
           "views": 353,
-          "likes": 0,
+          "likes": 13,
+          "published": "2026-10-30T08:06:40-07:00",
           "chat": [
             {
               "name": "PascalSame",
@@ -3051,35 +3297,40 @@
           "id": "7Z3XK7vvdPM",
           "title": "ENERGY, LAW AND THE FUTURE: UNDERSTANDING NIGERIA’S EVOLVING ENERGY SECTOR | ENERGY WEEK 2026",
           "views": 93,
-          "likes": 0,
+          "likes": 12,
+          "published": "2026-10-19T04:25:31-07:00",
           "chat": []
         },
         {
           "id": "HTv0cD7jT4c",
           "title": "RE-EVALUATING THE SOUTHEAST’S CREATIVE INDUSTRY: WHY ARE CREATIVES LEAVING ENUGU FOR LAGOS?",
           "views": 74,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-10-19T04:22:44-07:00",
           "chat": []
         },
         {
           "id": "NsmqLVM5Cvo",
           "title": "CHILD MARRIAGE IN NIGERIA: WHO IS PROTECTING THE GIRL CHILD? | CHIDIMMA FAVOUR CHIAHAOKE",
           "views": 65,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-10-17T07:25:16-07:00",
           "chat": []
         },
         {
           "id": "M7dytGDBF5U",
           "title": "INSIDER BEHIND ADEYEMI'S SCHEME TO BE IDENTIFIED, PROSECUTED - PRESIDENCY | NYSC SET FOR BIGGEST RE",
           "views": 122,
-          "likes": 0,
+          "likes": 6,
+          "published": "2026-07-04T13:15:24-07:00",
           "chat": []
         },
         {
           "id": "7RllYgJCyaQ",
           "title": "THE VOICES: THE UNTOLD JOURNEY BEHIND SUCCESS AND ACHIEVEMENT",
           "views": 82,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-07-04T13:12:40-07:00",
           "chat": [
             {
               "name": "OkwuosaMicheal",
@@ -3091,14 +3342,16 @@
           "id": "jQ4A4Ct3cj8",
           "title": "BUILDING FINANCIALLY EMPOWERED WOMEN | ACCESS TO OWNERSHIP, WEALTH CREATION & FINANCIAL FREEDOM",
           "views": 62,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-07-04T11:22:10-07:00",
           "chat": []
         },
         {
           "id": "zVtJOV4u3FU",
           "title": "NIGERIA'S SOUTH EAST STUDENTS TAKE ON THE WORLD AT STEM OLYMPIAD IN ITALY",
           "views": 187,
-          "likes": 0,
+          "likes": 12,
+          "published": "2026-07-04T08:24:09-07:00",
           "chat": [
             {
               "name": "alliswell1605",
@@ -3119,16 +3372,17 @@
         {
           "id": "MuK0tBu6984",
           "title": "ENUGU AIR IS A GOOD INVESTMENT | BULLYING AT FGCE | MODERN BUS TERMINALS | SEBIS PARTNERS AFIA",
-          "views": 1100,
-          "likes": 0,
+          "views": 1110,
+          "likes": 26,
+          "published": "2024-11-16T09:00:20-08:00",
           "chat": [
-            {
-              "name": "henrymmaduabuchi4720",
-              "text": "Félicitations Afia"
-            },
             {
               "name": "R.E.V.O.L.T",
               "text": "Akwa Ibom spent over 2 billion dollar in the Airlines and MRO.. they are in the red. Can Enugu afford that!?"
+            },
+            {
+              "name": "henrymmaduabuchi4720",
+              "text": "Félicitations Afia"
             }
           ]
         }
@@ -3141,20 +3395,18 @@
         {
           "id": "KXc7HisQpnQ",
           "title": "THERE IS NO AGRICULTURAL PRODUCE LEVY IN THE STATE -EMMANUEL NNAMANI",
-          "views": 733,
-          "likes": 0,
+          "views": 765,
+          "likes": 7,
+          "published": "2024-11-06T11:06:30-08:00",
           "chat": []
         },
         {
           "id": "1o0P2mOv_Zo",
           "title": "ENUGU KWENU: DEVELOPMENTS WITH THE ENUGU TRANSPORT INFRASTRUCTURE PROJECT",
-          "views": 890,
-          "likes": 0,
+          "views": 892,
+          "likes": 27,
+          "published": "2024-11-13T20:00:02-08:00",
           "chat": [
-            {
-              "name": "tristandeportivo4990",
-              "text": "We need more government appointees to come to your station and throw light on issues. Mbah should partner with United Nigeria airlines who h"
-            },
             {
               "name": "chrisglasson8998",
               "text": "Wow nice afiatv and ur guest"
@@ -3162,6 +3414,10 @@
             {
               "name": "henrymmaduabuchi4720",
               "text": "Nice one Afia TV 🎉🎉"
+            },
+            {
+              "name": "tristandeportivo4990",
+              "text": "We need more government appointees to come to your station and throw light on issues. Mbah should partner with United Nigeria airlines who h"
             },
             {
               "name": "TonyBlend-s9n",
@@ -3173,7 +3429,8 @@
           "id": "_IB8yEKnQcg",
           "title": "LATEST DEVELOPMENTS WITH THE ENUGU TRANSPORT INFRASTRUCTURE PROJECT",
           "views": 932,
-          "likes": 0,
+          "likes": 15,
+          "published": "2024-11-14T11:00:20-08:00",
           "chat": [
             {
               "name": "keneonyiba1801",
@@ -3185,15 +3442,16 @@
           "id": "snxv4gloicA",
           "title": "\"PETER MBAH'S BUDGET IS UNREALISTIC; I DOUBT THE STATE CAN GENERATE THE PROJECTED REVENUE\"-PROF. UBA",
           "views": 643,
-          "likes": 0,
+          "likes": 16,
+          "published": "2024-11-27T12:00:20-08:00",
           "chat": [
-            {
-              "name": "rokee1010",
-              "text": "Create more taxable projects or companies for increase in revenue collection,"
-            },
             {
               "name": "muneedeh5096",
               "text": "Don't call this joker to talk about this Goverment again"
+            },
+            {
+              "name": "rokee1010",
+              "text": "Create more taxable projects or companies for increase in revenue collection,"
             },
             {
               "name": "NwadinIgbodinOyibo",
@@ -3205,7 +3463,8 @@
           "id": "Y5sJWOHGqik",
           "title": "ENUGU TOWN HALL: ASSESSING DEVELOPMENTS IN ENUGU STATE 18 MONTHS LATER",
           "views": 331,
-          "likes": 0,
+          "likes": 6,
+          "published": "2024-12-20T11:00:19-08:00",
           "chat": [
             {
               "name": "chuckchukwuma7085",
@@ -3217,14 +3476,16 @@
           "id": "O2SoOU7ayqs",
           "title": "RESERVED SEATS FOR WOMEN: SOUTHEAST TAKES A STAND AT CONSTITUTIONAL REVIEW IN ENUGU!",
           "views": 836,
-          "likes": 0,
+          "likes": 19,
+          "published": "2025-07-03T03:44:22-07:00",
           "chat": []
         },
         {
           "id": "Zhw8woB3_JY",
           "title": "ENUGU IN MOTION: CABINET SHAKE-UP, TARIFF SLASH & STATE CREATION BUZZ | ENUGU KWENU",
-          "views": 1700,
-          "likes": 0,
+          "views": 1762,
+          "likes": 32,
+          "published": "2025-07-23T10:56:28-07:00",
           "chat": [
             {
               "name": "FredDeGreat",
@@ -3247,40 +3508,41 @@
         {
           "id": "QH0hUSGRKQw",
           "title": "SMART SCHOOLS, SHAKY STAIRS? ENUGU’S INFRASTRUCTURE DEBATE GETS A REALITY CHECK",
-          "views": 1800,
-          "likes": 0,
+          "views": 1871,
+          "likes": 29,
+          "published": "2025-07-30T13:25:29-07:00",
           "chat": [
             {
               "name": "leventisonyekachinnamani1224",
               "text": "Nonsense, if U are a commissioner and has no power to execute Ur job then resign but in a case U fail to resign U should be hold accountable"
             },
             {
-              "name": "leventisonyekachinnamani1224",
-              "text": "Exagerators, I mean a projects 260 smart schools and 260 health care centres is it not logical that there could be so lapses. U Mr ex commis"
-            },
-            {
               "name": "okechukwusaint3948",
               "text": "There is an abandonment of the 141 streets road construction.., my street ( thinkers Corner) has been deserted by the engineers., Afia tv , "
-            },
-            {
-              "name": "leventisonyekachinnamani1224",
-              "text": "It's big but not too big, that's how shameless people can be. U should be in jail since."
-            },
-            {
-              "name": "ChukwunedumJoseph",
-              "text": "I think communities should be watchful and demand for quality and standard for every project going on in their communities"
             },
             {
               "name": "thinkerscorner1",
               "text": "Even your personal house, if you're not careful, the Engineers will mess it up, this is a big problem in Nigeria today. Even the biggest con"
             },
             {
-              "name": "sopuruegbodo",
-              "text": "This is a governor Amuneke situation. Mbah is lying to the people."
+              "name": "ChukwunedumJoseph",
+              "text": "I think communities should be watchful and demand for quality and standard for every project going on in their communities"
             },
             {
-              "name": "eotlati1763",
-              "text": "Its sad how politicians voted into office first seek their own interest before interest of the people. Tommoro they make noise vote for me b"
+              "name": "leventisonyekachinnamani1224",
+              "text": "It's big but not too big, that's how shameless people can be. U should be in jail since."
+            },
+            {
+              "name": "leventisonyekachinnamani1224",
+              "text": "Exagerators, I mean a projects 260 smart schools and 260 health care centres is it not logical that there could be so lapses. U Mr ex commis"
+            },
+            {
+              "name": "sageo4389",
+              "text": "The former commissioner of work in this Peter Mbah administration was not doing his job, there were alot of complaint of poor quality work i"
+            },
+            {
+              "name": "sopuruegbodo",
+              "text": "This is a governor Amuneke situation. Mbah is lying to the people."
             }
           ]
         },
@@ -3288,7 +3550,8 @@
           "id": "MxQYDbtprGo",
           "title": "THE TASK BEFORE PROF. SIMON ORTUANYA: RESTORING THE DIGNITY OF MAN AT UNN",
           "views": 450,
-          "likes": 0,
+          "likes": 8,
+          "published": "2025-08-06T23:00:20-07:00",
           "chat": [
             {
               "name": "ToolsStationNg",
@@ -3315,8 +3578,9 @@
         {
           "id": "PywZ_kqj-S0",
           "title": "ENUGU’S CNG REVOLUTION: TERMINALS, BUSES & THE ROAD AHEAD",
-          "views": 4800,
-          "likes": 0,
+          "views": 4824,
+          "likes": 109,
+          "published": "2025-08-13T11:52:27-07:00",
           "chat": [
             {
               "name": "casmirnoel2347",
@@ -3327,41 +3591,38 @@
               "text": "This is the best current development from Enugu State Government. Nothing can be argued."
             },
             {
+              "name": "Chinweubaa",
+              "text": "Great discussion. Nice one Alex. It takes me 8 mins to walk from my house to the Busstop here in the UK. If you plan your movement and come "
+            },
+            {
               "name": "muneedeh5096",
               "text": "Thank you Alex , many people don't known that peter mbah is fearless man, he gos to what he belive on, he is smarter than ifeanyi ugwuanyi"
+            },
+            {
+              "name": "emmanuelogundipe3328",
+              "text": "This is beautiful, the ticketing system looks like what we have in Lagos on the bus, train and ferries. I like that Abuja and Enugu are adop"
             },
             {
               "name": "mature1",
               "text": "Enugu most move on , with much developmental projects that will make Enugu a beautiful place to live . ALEX ON POINT"
             },
             {
-              "name": "Chinweubaa",
-              "text": "Great discussion. Nice one Alex. It takes me 8 mins to walk from my house to the Busstop here in the UK. If you plan your movement and come "
-            },
-            {
               "name": "arinzedaniel3646",
               "text": "Governor Peter Mba is performing magic in Enugu. Awesome!"
             },
             {
-              "name": "OkechukwuEleke-s1v",
-              "text": "Poverty mindset have beclouded some of our people mba is doing his best may God bless him"
-            },
-            {
-              "name": "emmanuelogundipe3328",
-              "text": "This is beautiful, the ticketing system looks like what we have in Lagos on the bus, train and ferries. I like that Abuja and Enugu are adop"
+              "name": "endee7189",
+              "text": "The CNG Buses are going to operate alongside every other commercial vehicle in the City of Enugu. The Commissioner, Dr Obi Ozoh even alluded"
             }
           ]
         },
         {
           "id": "OAUyhe-G3Ao",
           "title": "ENUGU STATE TO COMMISSION HOTEL PRESIDENTIAL | FROM ABANDONMENT TO ICONIC REBIRTH",
-          "views": 7000,
-          "likes": 0,
+          "views": 7072,
+          "likes": 153,
+          "published": "2025-08-20T11:31:31-07:00",
           "chat": [
-            {
-              "name": "ikeukaegbu64",
-              "text": "The Commissioner was too aggressive and evasive. She needs a bit of training in public relations."
-            },
             {
               "name": "Emedo-wi2um",
               "text": "Im delighted the lawyers conference was moved to Enugu. Everything is happening at the time when Enugu commissioned new CNG Buses 🚌, the 5 t"
@@ -3373,6 +3634,10 @@
             {
               "name": "blessedygozie4923",
               "text": "When it comes to Enugu matters, joy joy joy 😂❤"
+            },
+            {
+              "name": "ikeukaegbu64",
+              "text": "The Commissioner was too aggressive and evasive. She needs a bit of training in public relations."
             },
             {
               "name": "ItsEbuka",
@@ -3387,8 +3652,8 @@
               "text": "Wow Mbah is really working"
             },
             {
-              "name": "arinzedaniel3646",
-              "text": "Enugu is building hotels while other South Eastern states are building chalets"
+              "name": "ikechukwuokoh5641",
+              "text": "Good News, Congratulations to Ndi Enugu"
             }
           ]
         },
@@ -3396,19 +3661,20 @@
           "id": "d1g-HIcExI0",
           "title": "ENUGU AT 34: GOVERNANCE, DEVELOPMENT & THE ROAD AHEAD",
           "views": 694,
-          "likes": 0,
+          "likes": 16,
+          "published": "2025-08-27T12:28:05-07:00",
           "chat": [
             {
               "name": "Rheelgizmo",
               "text": "Former governor did one thing that I really appreciate which is achieving putting Enugu on the map of oil producing states even though the p"
             },
             {
-              "name": "okechukwusaint3948",
-              "text": "On Ugwuanyi ,How do you mean a bit of where he came from? Is that Stereotyping him? During Ugwuanyi., recall there was recession & the peak "
-            },
-            {
               "name": "chukschuks5069",
               "text": "particularly interested in the greenery initiative. Enugu needs more tree lined avenues and streets and landscaping of open spaces and parks"
+            },
+            {
+              "name": "okechukwusaint3948",
+              "text": "On Ugwuanyi ,How do you mean a bit of where he came from? Is that Stereotyping him? During Ugwuanyi., recall there was recession & the peak "
             },
             {
               "name": "EbukaUgwu-d4d",
@@ -3424,19 +3690,20 @@
           "id": "TWrySq4CW9k",
           "title": "ENUGU KWENU: YOUTH & SPORTS DEVELOPMENT WITH BARR. LLOYD EKWEREMADU",
           "views": 760,
-          "likes": 0,
+          "likes": 26,
+          "published": "2025-09-03T14:01:39-07:00",
           "chat": [
             {
               "name": "thankGod2003",
               "text": "Exciting time ahead in Enugu i must say... The Commissioner(guest) gives some reassurance and embodies competence from the facts that he art"
             },
             {
-              "name": "finalwarningformankindlove32",
-              "text": "Good questions!!"
-            },
-            {
               "name": "onyegboancientpeople7179",
               "text": "why havent they started renovation when the festival is just next year ? it will be better if they build a new world class stadium that will"
+            },
+            {
+              "name": "finalwarningformankindlove32",
+              "text": "Good questions!!"
             },
             {
               "name": "StephenBloomberg",
@@ -3447,24 +3714,29 @@
         {
           "id": "waCKXrlG24g",
           "title": "SUJIMOTO VS ENUGU STATE: THE SMART SCHOOL CONTRACT SCANDAL UNFOLDS",
-          "views": 1300,
-          "likes": 0,
+          "views": 1362,
+          "likes": 31,
+          "published": "2025-09-13T17:58:59-07:00",
           "chat": [
             {
               "name": "anthonynwobbi5683",
               "text": "For once, someone explaining to novices that payment to zenith is of no consequence as regards jaiz bank responsibility"
             },
             {
-              "name": "chrisglasson8998",
-              "text": "Nice one from nnamdi"
-            },
-            {
               "name": "leonardtrevor",
               "text": "This guy is informed. God bless Enugu state"
             },
             {
+              "name": "chrisglasson8998",
+              "text": "Nice one from nnamdi"
+            },
+            {
               "name": "Ibiberi",
               "text": "😂😂😂😂So even after Madam Tinubu visited Enugu, Sujimoto still has not tasted freedom? Good. Let him face the music. Refund Enugu's Money and "
+            },
+            {
+              "name": "fgallant363",
+              "text": "Nnamdi never disappoint"
             },
             {
               "name": "Chuba-j8m",
@@ -3473,10 +3745,6 @@
             {
               "name": "nnezevitus995",
               "text": "Nnamdi is learned and he has a common sense. Thank you Nnamdi"
-            },
-            {
-              "name": "fgallant363",
-              "text": "Nnamdi never disappoint"
             },
             {
               "name": "muneedeh5096",
@@ -3488,15 +3756,21 @@
           "id": "Stg1na4qs5Q",
           "title": "VOTER REGISTRATION APATHY IN ENUGU: IS DEMOCRACY AT RISK?",
           "views": 131,
-          "likes": 0,
+          "likes": 1,
+          "published": "2025-09-17T13:28:26-07:00",
           "chat": []
         },
         {
           "id": "H1ZYV_Mhohw",
           "title": "INSIDE ENUGU’S SMART GREEN SCHOOL TRANSITION: NNAMDI OBANYA ON EDUCATION’S DIGITAL FUTURE",
           "views": 891,
-          "likes": 0,
+          "likes": 21,
+          "published": "2025-09-25T12:52:46-07:00",
           "chat": [
+            {
+              "name": "LoveLink2",
+              "text": "How can school children be sitting on the floor? That should be a crime. So Public school children sit on the floor while criminal politicia"
+            },
             {
               "name": "MaduKelvin-y3h",
               "text": "Nice"
@@ -3504,10 +3778,6 @@
             {
               "name": "EbowuJoy",
               "text": "Nathaniel I love you so much"
-            },
-            {
-              "name": "LoveLink2",
-              "text": "How can school children be sitting on the floor? That should be a crime. So Public school children sit on the floor while criminal politicia"
             }
           ]
         },
@@ -3515,7 +3785,8 @@
           "id": "JvGj-SYc8qE",
           "title": "ENUGU AND THE REST OF NIGERIA @65: SOBER REFLECTIONS ON NATIONHOOD & DEMOCRACY",
           "views": 583,
-          "likes": 0,
+          "likes": 18,
+          "published": "2025-10-01T17:23:19-07:00",
           "chat": [
             {
               "name": "nnezevitus995",
@@ -3543,7 +3814,8 @@
           "id": "mDa1-RgRokU",
           "title": "CARRY YOUR CROSS! UCHE NNAJI’S RESIGNATION AND THE POLITICS OF ACCOUNTABILITY IN ENUGU",
           "views": 370,
-          "likes": 0,
+          "likes": 6,
+          "published": "2025-10-08T17:39:51-07:00",
           "chat": [
             {
               "name": "leventisonyekachinnamani1224",
@@ -3564,35 +3836,38 @@
         {
           "id": "0ibNWsN1R1U",
           "title": "RIVERS STATE POLITICAL CRISIS: IS A POLITICAL SOLUTION STILL POSSIBLE",
-          "views": 558,
-          "likes": 0,
+          "views": 562,
+          "likes": 4,
+          "published": "2024-11-01T03:07:44-07:00",
           "chat": []
         },
         {
           "id": "9rsrBcmntqg",
           "title": "I MIGHT NOT AGREE WITH MAZI NNAMDI KANU TECHNIQUES AND IDEAS BUT I THINK IS TIME TO RELEASE HIM",
           "views": 726,
-          "likes": 0,
+          "likes": 5,
+          "published": "2024-11-03T01:08:12-07:00",
           "chat": [
             {
               "name": "Ossytechglobal",
               "text": "Good program but I want to advise you to change your logo because it represent illuminati logo, pls go and verify, thanks and keep up the go"
             },
             {
-              "name": "mbaetekaosita1221",
-              "text": "You people are always hypocritical about be loud of truth. MNK is up right and no two ways about it, don't defend a person when are afraid,"
-            },
-            {
               "name": "remigiusanichebe6591",
               "text": "Nonsense"
+            },
+            {
+              "name": "mbaetekaosita1221",
+              "text": "You people are always hypocritical about be loud of truth. MNK is up right and no two ways about it, don't defend a person when are afraid,"
             }
           ]
         },
         {
           "id": "45_kWm29U0c",
           "title": "BIGARD MEMORIAL SEMINARY: CELEBRATING 100 YEARS OF SERVICE TO GOD AND HUMANITY",
-          "views": 363,
-          "likes": 0,
+          "views": 364,
+          "likes": 5,
+          "published": "2024-11-09T05:54:30-08:00",
           "chat": [
             {
               "name": "TenTechhub",
@@ -3608,21 +3883,24 @@
           "id": "NqQ9o_tk7ek",
           "title": "EASTERN EYE: NIGERIA'S ECONOMY SO FAR: A FOURTH QUARTER PREVIEW",
           "views": 47,
-          "likes": 0,
+          "likes": 4,
+          "published": "2024-11-13T22:54:57-08:00",
           "chat": []
         },
         {
           "id": "7AO_5dzWV0g",
           "title": "EASTERN EYE: THE RISE OF SELF-DETERMINATION MOVEMENTS ACROSS NIGERIAN REGIONS | LIVE",
           "views": 15,
-          "likes": 0,
+          "likes": 1,
+          "published": "2024-11-22T10:14:48-08:00",
           "chat": []
         },
         {
           "id": "GrFPOQHbS8E",
           "title": "\"REUBEN ABATI'S CLAIM THAT IGBOS DON'T SELL LAND IS BECAUSE HE HAS HIS EYES ON SOMETHING\"-OGAZIMORAH",
           "views": 352,
-          "likes": 0,
+          "likes": 8,
+          "published": "2024-11-26T11:00:07-08:00",
           "chat": [
             {
               "name": "davevisualnow",
@@ -3642,7 +3920,8 @@
           "id": "XVkQ0lafiHA",
           "title": "CHRISTMAS IN ENUGU STATE: A REIMAGINATION OF A TREASURED HERITAGE",
           "views": 569,
-          "likes": 0,
+          "likes": 14,
+          "published": "2024-12-06T10:00:32-08:00",
           "chat": [
             {
               "name": "muneedeh5096",
@@ -3654,28 +3933,32 @@
           "id": "1jMY2BSwZLQ",
           "title": "NIGERIA'S JOURNEY TO ECONOMIC RECOVERY: ISSUES AND CONCERNS",
           "views": 26,
-          "likes": 0,
+          "likes": 2,
+          "published": "2024-12-07T10:00:01-08:00",
           "chat": []
         },
         {
           "id": "tpCZoIeiL_U",
           "title": "TINUBU'S TAX REFORM BILL: MATTERS ARISING",
           "views": 103,
-          "likes": 0,
+          "likes": 5,
+          "published": "2024-12-07T11:00:20-08:00",
           "chat": []
         },
         {
           "id": "IoqNyf3T6ls",
           "title": "LIFE AND LEGACIES OF DR. MICHAEL OKPARA: A GRAND DAUGHTER'S PERSPECTIVE",
           "views": 186,
-          "likes": 0,
+          "likes": 8,
+          "published": "2024-12-09T11:30:05-08:00",
           "chat": []
         },
         {
           "id": "rfIafjCBjW4",
           "title": "EASTERN EYE: WAY FORWARD FOR SOUTH EAST DEVELOPMENT COMMISSION | LIVE",
           "views": 156,
-          "likes": 0,
+          "likes": 7,
+          "published": "2024-12-09T23:02:44-08:00",
           "chat": [
             {
               "name": "tristandeportivo4990",
@@ -3686,16 +3969,17 @@
         {
           "id": "qgVyfm61XyI",
           "title": "WAY FORWARD FOR THE SOUTH EAST DEVELOPMENT COMMISSION",
-          "views": 1700,
-          "likes": 0,
+          "views": 1785,
+          "likes": 24,
+          "published": "2024-12-10T12:00:23-08:00",
           "chat": [
-            {
-              "name": "MarcelOgemdi-jd7zt",
-              "text": "Prof. Okey Ikechukwu ❤❤❤❤❤"
-            },
             {
               "name": "emmanuelobinna8832",
               "text": "Nice one sir but we need fully international airport, train rail and seaport in south east so that our people can come back home and develop"
+            },
+            {
+              "name": "MarcelOgemdi-jd7zt",
+              "text": "Prof. Okey Ikechukwu ❤❤❤❤❤"
             },
             {
               "name": "mralex9146",
@@ -3707,14 +3991,16 @@
           "id": "SWTEXVpP_64",
           "title": "EASTERN EYE - HUMAN RIGHTS IN NIGERIA: ISSUES, CONCERNS AND WAY FORWARD | 10TH DECEMBER | LIVE",
           "views": 41,
-          "likes": 0,
+          "likes": 1,
+          "published": "2024-12-11T01:48:32-08:00",
           "chat": []
         },
         {
           "id": "nXpno4oMsSk",
           "title": "SOUTHEAST DEVELOPMENT COMMISSION: UNDERSTANDING REGIONAL INTEGRATION CHALLENGES",
           "views": 290,
-          "likes": 0,
+          "likes": 11,
+          "published": "2024-12-13T11:00:30-08:00",
           "chat": [
             {
               "name": "ChijiokePrince-bt9wm",
@@ -3726,7 +4012,8 @@
           "id": "PzqMRQJhyjA",
           "title": "SEDC AND THE TASK BEFORE THE MARK OKOYE LED BOARD",
           "views": 493,
-          "likes": 0,
+          "likes": 12,
+          "published": "2024-12-14T10:00:16-08:00",
           "chat": [
             {
               "name": "tristandeportivo4990",
@@ -3741,8 +4028,9 @@
         {
           "id": "hL--ayKtOco",
           "title": "THE NEW OHANAEZE LEADERSHIP AND MATTERS ARISING",
-          "views": 1700,
-          "likes": 0,
+          "views": 1735,
+          "likes": 28,
+          "published": "2024-12-17T12:01:00-08:00",
           "chat": [
             {
               "name": "motownmt",
@@ -3758,11 +4046,11 @@
             },
             {
               "name": "ZeeMee-hm3cg",
-              "text": "If ohaneze is a well organised group the entire country would respect who ever is at the gelm of affairs. It must not be about age"
+              "text": "When will Youths become part of the leadership of Ohaneze ?"
             },
             {
               "name": "ZeeMee-hm3cg",
-              "text": "When will Youths become part of the leadership of Ohaneze ?"
+              "text": "If ohaneze is a well organised group the entire country would respect who ever is at the gelm of affairs. It must not be about age"
             },
             {
               "name": "leventisonyekachinnamani1224",
@@ -3773,8 +4061,9 @@
         {
           "id": "XwkEGw56C-8",
           "title": "REVIEW OF SOUTH EAST STATES: HOW HAVE THE GOVERNORS OF THE SOUTH EAST FARED?",
-          "views": 1600,
-          "likes": 0,
+          "views": 1681,
+          "likes": 26,
+          "published": "2024-12-18T11:30:03-08:00",
           "chat": [
             {
               "name": "Okeyumolu",
@@ -3785,24 +4074,24 @@
               "text": "Dr Ene I really appreciate listening to you... thank you so much for speaking truth"
             },
             {
-              "name": "larrykingsley3731",
-              "text": "Uli,Orsumoghu, Azia ,Iseeke and Ihiala area is no go area in Anambra state. Imo state don't have Governor. Best Governor in Southeast now is"
+              "name": "AK-ql1ww",
+              "text": "Sound guy."
             },
             {
-              "name": "jonexglobal4862",
-              "text": "Your opinion about Soludo does not represent his massive/visionary projects across d state nd Awka Capital, and has surpassed d former gover"
+              "name": "larrykingsley3731",
+              "text": "Uli,Orsumoghu, Azia ,Iseeke and Ihiala area is no go area in Anambra state. Imo state don't have Governor. Best Governor in Southeast now is"
             },
             {
               "name": "Ejiki-ln1tj",
               "text": "Soludo every day continued lamenting how he will fight insecurity from January to December yet nothing happens he only speaks big grammar an"
             },
             {
-              "name": "AK-ql1ww",
-              "text": "Sound guy."
-            },
-            {
               "name": "okechukwusaint3948",
               "text": "Railway infrastructure connecting the whole Southeastern states should be built. Governor Mbah has to fix the street roads in Enugu metropol"
+            },
+            {
+              "name": "rokee1010",
+              "text": "One area they are doing bad is internal generated revenue is still poor and they should stop building two lane roads and comeback to the dua"
             },
             {
               "name": "elijahdaberechukwu7534",
@@ -3814,7 +4103,8 @@
           "id": "omBBxYrx1wg",
           "title": "DEFECTIONS AND ITS IMPLICATIONS ON SOUTH EAST POLITICS",
           "views": 212,
-          "likes": 0,
+          "likes": 2,
+          "published": "2024-12-19T10:00:38-08:00",
           "chat": []
         }
       ]
@@ -3824,53 +4114,75 @@
       "id": "PL3yoLLvzikiNXn6TJzATygGJRGGHSnD3Z",
       "episodes": [
         {
+          "id": "HBt5Mm8WwZw",
+          "title": "NO MORE PROPERTY SCAMS? ENUGU REALTORS PUSH PROFESSIONALISM AND TRANSPARENCY IN REAL ESTATE",
+          "views": 82,
+          "likes": 2,
+          "published": "2026-12-02T11:07:01-08:00",
+          "chat": []
+        },
+        {
+          "id": "Wywaa1_RPnQ",
+          "title": "CAN FASHION KEEP OUR CULTURE ALIVE? ORÍ MAKES A BOLD STATEMENT IN ENUGU",
+          "views": 54,
+          "likes": 3,
+          "published": "2026-12-02T10:48:59-08:00",
+          "chat": []
+        },
+        {
           "id": "lMADTlks6Hs",
           "title": "ADP IN MOSCOW: YABAGI SANI ADVOCATES AFRICAN ECONOMIC SOVEREIGNTY AND FREEDOM FROM NEOCOLONIALISM",
-          "views": 120,
-          "likes": 0,
+          "views": 140,
+          "likes": 7,
+          "published": "2026-12-01T08:10:43-08:00",
           "chat": []
         },
         {
           "id": "NCXewkx5gDM",
           "title": "ENUGU EAST LGA: COMMUNITIES PRAISE ANIKE AS TRANSFORMERS ARE HANDED OVER",
           "views": 189,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-11-23T10:21:16-08:00",
           "chat": []
         },
         {
           "id": "fWw9YnL5WSM",
           "title": "ENJOYING TAX INCENTIVES? NRS WARNS BENEFICIARIES TO FILE ANNUAL RETURNS OR RISK SANCTIONS",
           "views": 131,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-11-23T10:15:18-08:00",
           "chat": []
         },
         {
           "id": "b01T9FpwDxQ",
           "title": "TRUMP, PUTIN & XI AT APEC: COULD THEIR MEETING CHANGE GLOBAL POLITICS? | ALISA KAZELKO",
           "views": 272,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-11-19T01:34:02-08:00",
           "chat": []
         },
         {
           "id": "-ICuvIbZKcY",
           "title": "IBAGWA NIKE AT 10: OFALA, CHIEFTAINCY TITLES FOR OTHER TRIBES PROMOTE UNITY AND CULTURAL INTEGRATION",
-          "views": 192,
-          "likes": 0,
+          "views": 194,
+          "likes": 3,
+          "published": "2026-11-10T09:50:24-08:00",
           "chat": []
         },
         {
           "id": "05C8Xaeu6H0",
           "title": "2027: IS ENUGU’S DEMOCRACY UNDER THREAT? NDC RAISES CONCERNS OVER POLITICAL VIOLENCE",
-          "views": 1000,
-          "likes": 0,
+          "views": 1075,
+          "likes": 15,
+          "published": "2026-11-09T08:41:42-08:00",
           "chat": [
-            {
-              "name": "chukwumaanthony6189",
-              "text": "This is what you get in the APC government what a shame. If you can't campaign with what you have done for 4 year's 😂😂"
-            },
             {
               "name": "ikechika3584",
               "text": "We will like to know what Olu Omole came to do in Enugu sometime ago. This is the man did all horrendous things against Igbos trying to vote"
+            },
+            {
+              "name": "chukwumaanthony6189",
+              "text": "This is what you get in the APC government what a shame. If you can't campaign with what you have done for 4 year's 😂😂"
             },
             {
               "name": "muneedeh5096",
@@ -3890,8 +4202,13 @@
           "id": "_sy1BWq5iuM",
           "title": "RUSSIA-AFRICA SUMMIT 2026: PUTIN REVEALS $28BN+ TRADE — WHAT DOES AFRICA GAIN?",
           "views": 912,
-          "likes": 0,
+          "likes": 22,
+          "published": "2026-10-29T05:31:40-07:00",
           "chat": [
+            {
+              "name": "folabosotunde2894",
+              "text": "Nigerian security services urgently need to study Russian drone warfare based on their experience from the SMO. We can cover every square km"
+            },
             {
               "name": "adewolejesutofunmi6392",
               "text": "Learnt a lot about Russia-Africa collaboration. Thank you Mr. Somto 🙌🏾"
@@ -3905,10 +4222,6 @@
               "text": "Very interesting insights Mr. Chukwuchebe 🔥🔥"
             },
             {
-              "name": "folabosotunde2894",
-              "text": "Nigerian security services urgently need to study Russian drone warfare based on their experience from the SMO. We can cover every square km"
-            },
-            {
               "name": "ibrahimmuhammed6210",
               "text": "Nigeria govt should partner with Russia in terms of food"
             }
@@ -3918,7 +4231,8 @@
           "id": "1JWgK1oxGk4",
           "title": "ALUMONA AWARDS SCHOLARSHIPS TO ST. PATRICK’S STUDENTS IN OBOLLO-AFOR",
           "views": 86,
-          "likes": 0,
+          "likes": 9,
+          "published": "2026-10-21T11:09:11-07:00",
           "chat": [
             {
               "name": "NecheXTech",
@@ -3930,7 +4244,8 @@
           "id": "vAme6tlSn1A",
           "title": "ABIA OFFERS FREE EYE SCREENING! NEW EYE CORRIDOR UNVEILED TO PROMOTE ROAD SAFETY",
           "views": 113,
-          "likes": 0,
+          "likes": 4,
+          "published": "2026-10-17T15:45:29-07:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -3942,7 +4257,8 @@
           "id": "fJhLGL2W0Ds",
           "title": "INTERNATIONAL FESTIVAL OF YOUTH 2026: A NIGERIAN PARTICIPANT SHARES HER EXPERIENCE",
           "views": 138,
-          "likes": 0,
+          "likes": 11,
+          "published": "2026-09-29T05:46:17-07:00",
           "chat": [
             {
               "name": "IAMIKEDIASHI",
@@ -3954,14 +4270,16 @@
           "id": "TNS4CO5zIkg",
           "title": "YOUTH IN POLITICS: WHY ARE YOUNG NIGERIANS STILL UNDERREPRESENTED? | JEFFREY UKEBUO",
           "views": 94,
-          "likes": 0,
+          "likes": 6,
+          "published": "2026-09-28T06:15:28-07:00",
           "chat": []
         },
         {
           "id": "NoUL2r8RbGg",
           "title": "NIGERIANS BETTER OFF UNDER MILITARY RULE? DONALD DUKE QUESTIONS 27 YEARS OF DEMOCRACY",
           "views": 341,
-          "likes": 0,
+          "likes": 9,
+          "published": "2026-09-09T23:00:34-07:00",
           "chat": [
             {
               "name": "joy5726",
@@ -3973,28 +4291,32 @@
           "id": "8EZtwQ583CY",
           "title": "EBONYI PDP ISSUES 24-HOUR ULTIMATUM TO NWIFURU OVER ALLEGED THREAT AGAINST OPPOSITION",
           "views": 132,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-09-07T11:00:22-07:00",
           "chat": []
         },
         {
           "id": "P0-mdqgaqxY",
           "title": "SHANGHAI COOPERATION ORGANIZATION MEMBERS DECLARE JOINT SUPPORT FOR IRAN AND PALESTINE",
           "views": 118,
-          "likes": 0,
+          "likes": 2,
+          "published": "2026-09-05T10:20:03-07:00",
           "chat": []
         },
         {
           "id": "04IhqTZz4kQ",
           "title": "RUSSIA-NIGERIA: NORTH WEST COMMISSION DEEPENS BILATERAL TIES",
           "views": 180,
-          "likes": 0,
+          "likes": 10,
+          "published": "2026-09-03T05:05:46-07:00",
           "chat": []
         },
         {
           "id": "gfzcTeEMees",
           "title": "ENUGU SET FOR NEW FEDERAL UNIVERSITY AS FG BEGINS ASSESSMENT OF PROPOSED AKO-NIKE SITE",
-          "views": 1300,
-          "likes": 0,
+          "views": 1391,
+          "likes": 22,
+          "published": "2026-09-02T05:44:04-07:00",
           "chat": [
             {
               "name": "sylvesterchikwado9719",
@@ -4013,25 +4335,6 @@
               "text": "Beautiful and kudos to honourable Paul Nnamchi.🙏🏻👏🏾😘"
             }
           ]
-        },
-        {
-          "id": "zMfhdUbyfu8",
-          "title": "ENUGU SET TO HOST 2ND INTERNATIONAL MARATHON: WORLD ATHLETICS REPRESENTATIVE SPEAKS",
-          "views": 377,
-          "likes": 0,
-          "chat": [
-            {
-              "name": "cyrilsixty544",
-              "text": "Good job"
-            }
-          ]
-        },
-        {
-          "id": "dH4Kzv1nfIc",
-          "title": "RUSSIA SET TO HOST WORLD’S LARGEST YOUTH FESTIVAL | ALEXEY STANONIS ON WYF 2026",
-          "views": 198,
-          "likes": 0,
-          "chat": []
         }
       ]
     },
@@ -4040,10 +4343,27 @@
       "id": "PL3yoLLvzikiODYsZTXSRP6oJa_o1n7EGD",
       "episodes": [
         {
+          "id": "vra7xUhsx8Y",
+          "title": "WORLD AIDS DAY 2026: ENUGU HEALTH STAKEHOLDERS ADDRESS HIV PREVENTION, TREATMENT AND CARE",
+          "views": 31,
+          "likes": 1,
+          "published": "2026-12-02T09:34:24-08:00",
+          "chat": []
+        },
+        {
+          "id": "G9Ch2E1zczM",
+          "title": "AI IN THE COURTROOM: NBA ENUGU LAW WEEK 2026 EXAMINES LEGAL ETHICS AND JUDICIAL INTEGRITY",
+          "views": 86,
+          "likes": 3,
+          "published": "2026-12-02T09:20:17-08:00",
+          "chat": []
+        },
+        {
           "id": "c4OL6ukqqaA",
           "title": "TOP VIEW ESTATE DEMOLITION: COURT DENIES AUTHORISING DESTRUCTION OF 30–40 PROPERTIES IN ENUGU",
-          "views": 1600,
-          "likes": 0,
+          "views": 1677,
+          "likes": 13,
+          "published": "2026-11-27T11:21:39-08:00",
           "chat": [
             {
               "name": "UkwaEast-m5q",
@@ -4055,36 +4375,36 @@
           "id": "z7bOLlu301Y",
           "title": "PETE EDOCHIE: CELEBRATING THE LEGACY OF NOLLYWOOD’S ICONIC ACTOR AND CULTURAL LEGEND",
           "views": 145,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-25T09:41:45-08:00",
           "chat": []
         },
         {
           "id": "h9WUm8DyDFA",
           "title": "WAIST (WASTE) BEADS: THE ART EXHIBITION CHALLENGING HOW WE SEE IGBO IDENTITY",
-          "views": 114,
-          "likes": 0,
+          "views": 115,
+          "likes": 3,
+          "published": "2026-11-25T09:27:34-08:00",
           "chat": []
         },
         {
           "id": "d_586mQP-7M",
           "title": "SEMA 2026: JERIQ, KOLABOY, PHYNO AND VICTONY AMONG TOP NOMINEES",
           "views": 155,
-          "likes": 0,
+          "likes": 6,
+          "published": "2026-11-23T10:08:07-08:00",
           "chat": []
         },
         {
           "id": "aosiSOK545w",
           "title": "ENUGU TENANCY BILL: LANDLORDS FACE FOUR-YEAR RENT INCREASE RESTRICTION | WHAT TENANTS SHOULD KNOW",
-          "views": 223,
-          "likes": 0,
+          "views": 224,
+          "likes": 5,
+          "published": "2026-11-18T07:16:50-08:00",
           "chat": [
             {
               "name": "BananaTVNews",
               "text": "Implementation matters"
-            },
-            {
-              "name": "nnezevitus995",
-              "text": "It is good I love it but I must say that 2% in increase in rent every 4 years is too poor. People might feel reluctant for building of house"
             },
             {
               "name": "adj5767",
@@ -4093,6 +4413,10 @@
             {
               "name": "gordodgreatest",
               "text": "How will the Enugu State government execute this law?"
+            },
+            {
+              "name": "nnezevitus995",
+              "text": "It is good I love it but I must say that 2% in increase in rent every 4 years is too poor. People might feel reluctant for building of house"
             }
           ]
         },
@@ -4100,14 +4424,16 @@
           "id": "PMNXwZeAXdQ",
           "title": "15 YEARS IN THE MAKING! POLICE SPOKESPERSON DANIEL NDUKWE UNVEILS BOOK ON ACADEMIC EXCELLENCE",
           "views": 269,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-11-16T10:39:35-08:00",
           "chat": []
         },
         {
           "id": "SZkfW6BGwYg",
           "title": "ENUGU WEST EYES 2031 GOVERNORSHIP AS PDP STAKEHOLDERS BEGIN STRATEGIC CONSULTATIONS",
           "views": 199,
-          "likes": 0,
+          "likes": 5,
+          "published": "2026-11-13T09:34:14-08:00",
           "chat": [
             {
               "name": "Ngenecynthiaujuuju-ll4bh",
@@ -4119,7 +4445,8 @@
           "id": "1FEKmfihTws",
           "title": "30 YEARS OF PENSION ARREARS CLEARED? EBONYI RETIREES BACK NWIFURU FOR SECOND TERM",
           "views": 131,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-11-13T07:20:41-08:00",
           "chat": [
             {
               "name": "ogomordi279",
@@ -4130,8 +4457,9 @@
         {
           "id": "6XBxaJO6zh0",
           "title": "BREASTFEEDING AND PNEUMONIA PREVENTION: HOW MOTHERS CAN HELP PROTECT THEIR CHILDREN | DR. JOY NKIRU",
-          "views": 198,
-          "likes": 0,
+          "views": 199,
+          "likes": 4,
+          "published": "2026-11-12T08:30:45-08:00",
           "chat": [
             {
               "name": "ezimdanielchukwunwike531",
@@ -4143,14 +4471,16 @@
           "id": "Ddw98l5Se2k",
           "title": "162,000 CHILD DEATHS FROM PNEUMONIA: HAS NIGERIA MADE PROGRESS? DR. JOY NKIRU EZE ANSWERS",
           "views": 106,
-          "likes": 0,
+          "likes": 1,
+          "published": "2026-11-12T08:24:34-08:00",
           "chat": []
         },
         {
           "id": "dhGTWaank7I",
           "title": "PNEUMONIA: WHY ARE SO MANY CHILDREN UNDER FIVE STILL AT RISK? | PROF. JOY NKIRU EZE",
           "views": 150,
-          "likes": 0,
+          "likes": 6,
+          "published": "2026-11-12T07:32:49-08:00",
           "chat": [
             {
               "name": "charityngene2080",
@@ -4162,7 +4492,8 @@
           "id": "SJk2Rgqw_kQ",
           "title": "AWKUNANAW YOUTHS BACK TINUBU AND MBAH FOR 2027: “ONE VOICE, ONE DESTINY!”",
           "views": 232,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-11T08:23:12-08:00",
           "chat": [
             {
               "name": "MrMani.t",
@@ -4185,8 +4516,9 @@
         {
           "id": "58oMSjqskjw",
           "title": "PETER MBAH TAKES APC CAMPAIGN TO NSUKKA: CAN DEVELOPMENT RECORDS WIN VOTERS’ SUPPORT?",
-          "views": 253,
-          "likes": 0,
+          "views": 254,
+          "likes": 3,
+          "published": "2026-11-11T07:27:29-08:00",
           "chat": [
             {
               "name": "tmstms2769",
@@ -4198,7 +4530,8 @@
           "id": "gtOsTYPnF1c",
           "title": "WHO CONTROLS ENUGU’S POLITICAL FUTURE? — PRINCE WILFRED IFENJIKA EDEOGA",
           "views": 285,
-          "likes": 0,
+          "likes": 9,
+          "published": "2026-11-09T09:56:30-08:00",
           "chat": [
             {
               "name": "OnyinyeMbanugo002",
@@ -4214,34 +4547,22 @@
           "id": "qtjw_M7mNXs",
           "title": "“THE JUDICIARY MUST NOT SUPPRESS CITIZENS!” — WEST AFRICAN STAKEHOLDERS DEMAND REFORMS",
           "views": 205,
-          "likes": 0,
+          "likes": 3,
+          "published": "2026-11-09T09:39:46-08:00",
           "chat": []
         },
         {
           "id": "cV1ni7sctlA",
           "title": "NAFEST 2026 RETURNS TO ENUGU: OBI ASIKA ON CULTURE, TOURISM AND ECONOMIC OPPORTUNITIES",
-          "views": 267,
-          "likes": 0,
+          "views": 268,
+          "likes": 9,
+          "published": "2026-10-20T23:03:03-07:00",
           "chat": [
             {
               "name": "amaechiobinna485",
               "text": "This is long expected. It is good to have it back. Congratulations."
             }
           ]
-        },
-        {
-          "id": "B-CXFvM8v7s",
-          "title": "“NORTH LONDON FOREVER!” ARSENAL SUPPORTERS BRING EMIRATES-STYLE ENERGY TO ABUJA",
-          "views": 198,
-          "likes": 0,
-          "chat": []
-        },
-        {
-          "id": "I-N6o6rKHfY",
-          "title": "ABIA RISING GEMS: MALACHY GIDEON WINS BIG AS GOVERNOR OTTI REWARDS CONTESTANTS",
-          "views": 63,
-          "likes": 0,
-          "chat": []
         }
       ]
     }
