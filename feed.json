@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:50:41.143439+01:00",
+  "updatedAt": "2026-12-18T23:30:51.379545+01:00",
   "onAir": null,
   "today": [
     {
@@ -522,8 +522,8 @@
   "streamChecks": [
     {
       "url": "https://stream.afia993.com/stream",
-      "status": 502,
-      "error": "HTTPError"
+      "status": 0,
+      "error": "URLError"
     }
   ]
 }
