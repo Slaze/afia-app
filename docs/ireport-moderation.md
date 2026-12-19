@@ -29,12 +29,10 @@ file may contain the token itself.
    with `status: "pending"`, and the app should show it under My reports
    as Waiting for approval.
    - If submit fails with a generic save error, the dataset may require
-     the schema types to exist. Deploy them with the Sanity CLI:
-     `npx -y sanity@latest init` (attach the existing project and
-     `production` dataset, blank template), paste the two types from
-     `docs/ireport-sanity-schema.js` into the generated schema types,
-     then `npx -y sanity@latest schema deploy`. Optionally
-     `npx -y sanity@latest deploy` for a hosted Studio. Retry the proof.
+     the schema types to exist. The types are ready in
+     `studio/schemaTypes/`: follow `studio/README.md` (init the Studio in
+     `studio/`, wire `schema.types`, then `npx sanity schema deploy` and
+     optionally `npx sanity deploy` for a hosted Studio). Retry the proof.
 6. Approve the proof (section below), confirm it appears at the top of
    the public timeline in the page and the Android app, then delete the
    test document in Sanity.
