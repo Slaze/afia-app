@@ -1,6 +1,7 @@
 // Tests for api/ireports.js with Stem + Sanity fetch stubbed.
 // Run: node scripts/test-ireports.js
 process.env.SANITY_WRITE_TOKEN = "test-token";
+process.env.SANITY_PROJECT_ID = "testproj";
 
 const state = {
   queries: [],
@@ -325,6 +326,18 @@ const valid = { title: "Test headline", body: "Something happened near the marke
   check("27 purgeMine chunks transactions, deletes all 30 docs",
     r.statusCode === 200 && r.body && r.body.deleted === 30 && state.mutates.length >= 2 && Array.from({ length: 30 }, (_, i) => "p" + i).every((x) => allIds27.includes(x)),
     { s: r.statusCode, b: r.body, calls: state.mutates.length, n: allIds27.length });
+
+  // 28 project id from env, station default fallback
+  reset();
+  await call("list");
+  const projUrl = state.queryUrls[0] || "";
+  check("28a list uses SANITY_PROJECT_ID when set", projUrl.includes("testproj.apicdn.sanity.io"), projUrl.slice(0, 90));
+  reset();
+  delete process.env.SANITY_PROJECT_ID;
+  await call("list");
+  const defUrl = state.queryUrls[0] || "";
+  process.env.SANITY_PROJECT_ID = "testproj";
+  check("28b list falls back to station project when unset", defUrl.includes("p9qytxax.apicdn.sanity.io"), defUrl.slice(0, 90));
 
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);

@@ -1,13 +1,19 @@
 // iReports server function: moderated community reports backed by Sanity.
 // Actions (query ?action=): list (public), mine, submit, report, delete, purgeMine.
 // Writes require SANITY_WRITE_TOKEN (Vercel env, set by the publisher).
+// Project defaults to the station project; set SANITY_PROJECT_ID (and
+// optionally SANITY_DATASET) to use the Iconia-owned project instead.
 // Until it is set, write actions return 503 not_configured and the public
 // timeline keeps working. See docs/ireport-moderation.md.
 
 const crypto = require("crypto");
 
-const PROJECT = "p9qytxax";
-const DATASET = "production";
+function projectId() {
+  return process.env.SANITY_PROJECT_ID || "p9qytxax";
+}
+function datasetName() {
+  return process.env.SANITY_DATASET || "production";
+}
 const STEM_BASE = "https://stem.iconiaglobal.com/api/v1";
 const CATEGORIES = ["News", "Event", "Traffic", "Weather", "Sport", "Community", "Other"];
 const LIMITS = {
@@ -85,8 +91,8 @@ function httpError(status, message, code) {
 async function sanityQuery(groq, params, opts) {
   const publicRead = !!(opts && opts.publicRead);
   const token = publicRead ? "" : writeToken();
-  const host = publicRead || !token ? PROJECT + ".apicdn.sanity.io" : PROJECT + ".api.sanity.io";
-  let url = "https://" + host + "/v2021-06-07/data/query/" + DATASET + "?query=" + encodeURIComponent(groq);
+  const host = publicRead || !token ? projectId() + ".apicdn.sanity.io" : projectId() + ".api.sanity.io";
+  let url = "https://" + host + "/v2021-06-07/data/query/" + datasetName() + "?query=" + encodeURIComponent(groq);
   for (const [k, v] of Object.entries(params || {})) {
     url += "&$" + k + "=" + encodeURIComponent(JSON.stringify(v));
   }
@@ -99,7 +105,7 @@ async function sanityQuery(groq, params, opts) {
 }
 
 async function sanityMutate(mutations) {
-  const response = await fetch("https://" + PROJECT + ".api.sanity.io/v2021-06-07/data/mutate/" + DATASET, {
+  const response = await fetch("https://" + projectId() + ".api.sanity.io/v2021-06-07/data/mutate/" + datasetName(), {
     method: "POST",
     headers: { Authorization: "Bearer " + writeToken(), "Content-Type": "application/json" },
     body: JSON.stringify({ mutations }),
@@ -117,7 +123,7 @@ function sniffImage(buf) {
 
 async function uploadAsset(buf, mime, ext) {
   const response = await fetch(
-    "https://" + PROJECT + ".api.sanity.io/v2021-06-07/assets/images/datasets/" + DATASET + "?filename=ireport." + ext,
+    "https://" + projectId() + ".api.sanity.io/v2021-06-07/assets/images/datasets/" + datasetName() + "?filename=ireport." + ext,
     { method: "POST", headers: { Authorization: "Bearer " + writeToken(), "Content-Type": mime }, body: buf }
   );
   if (!response.ok) throw httpError(502, "The photo could not be saved.");
