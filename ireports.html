@@ -147,6 +147,7 @@ const els = {};
 let session = null;
 let accountMode = "in";
 let noteOverride = "";
+let resetToken = "";
 let photoFile = null;
 let previewUrl = null;
 let lastCursor = null;
@@ -227,18 +228,21 @@ function paintAccount() {
   els.irTabMine.hidden = !signedIn;
   const up = accountMode === "up";
   const forgot = accountMode === "forgot";
+  const reset = accountMode === "reset";
   els.irNameLabel.hidden = !up;
   els.irPhoneLabel.hidden = !up;
-  els.irConfirmLabel.hidden = !up;
-  els.irModesRow.hidden = forgot;
+  els.irConfirmLabel.hidden = !up && !reset;
+  els.irModesRow.hidden = forgot || reset;
   els.irAccountPassword.parentElement.hidden = forgot;
-  els.irForgot.hidden = forgot || up;
-  els.irBackToSignIn.hidden = !forgot;
-  els.irAccountSubmit.textContent = forgot ? "Send reset link" : up ? "Create account" : "Sign in";
+  els.irAccountId.readOnly = reset;
+  els.irForgot.hidden = forgot || up || reset;
+  els.irBackToSignIn.hidden = !(forgot || reset);
+  els.irAccountSubmit.textContent = reset ? "Set new password" : forgot ? "Send reset link" : up ? "Create account" : "Sign in";
   els.irModeIn.setAttribute("aria-pressed", up ? "false" : "true");
   els.irModeUp.setAttribute("aria-pressed", up ? "true" : "false");
-  els.irAccountPassword.autocomplete = up ? "new-password" : "current-password";
-  if (forgot) els.irAccountNote.textContent = "Enter the email on the account. The reset link is sent there.";
+  els.irAccountPassword.autocomplete = up || reset ? "new-password" : "current-password";
+  if (reset) els.irAccountNote.textContent = "Choose a new password for your account.";
+  else if (forgot) els.irAccountNote.textContent = "Enter the email on the account. The reset link is sent there.";
   else if (!signedIn) els.irAccountNote.textContent = "Use your existing Afia account, or create one. Posting needs an account; reading does not.";
   if (noteOverride) {
     els.irAccountNote.textContent = noteOverride;
@@ -249,7 +253,7 @@ function paintAccount() {
 els.irModeIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
 els.irModeUp.addEventListener("click", () => { accountMode = "up"; setAccountError(""); paintAccount(); });
 els.irForgot.addEventListener("click", () => { accountMode = "forgot"; setAccountError(""); paintAccount(); });
-els.irBackToSignIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
+els.irBackToSignIn.addEventListener("click", () => { accountMode = "in"; resetToken = ""; setAccountError(""); paintAccount(); });
 els.irSignOut.addEventListener("click", async () => {
   try { await accountRequest("auth/logout", {}); } catch (e) {}
   signOutLocal();
@@ -261,8 +265,26 @@ els.irAccountForm.addEventListener("submit", async (event) => {
   setAccountError("");
   const submit = els.irAccountSubmit;
   submit.disabled = true;
-  submit.textContent = accountMode === "forgot" ? "Sending..." : accountMode === "up" ? "Creating account..." : "Signing in...";
+  submit.textContent = accountMode === "reset" ? "Saving..." : accountMode === "forgot" ? "Sending..." : accountMode === "up" ? "Creating account..." : "Signing in...";
   try {
+    if (accountMode === "reset") {
+      const password = els.irAccountPassword.value;
+      const confirm = els.irAccountConfirm.value;
+      if (password.length < 8) { setAccountError("Use at least 8 characters."); return; }
+      if (password !== confirm) { setAccountError("The two passwords do not match."); return; }
+      const data = await accountRequest("auth/reset-password", {
+        token: resetToken,
+        email: els.irAccountId.value.trim(),
+        password,
+        password_confirmation: confirm,
+      });
+      els.irAccountPassword.value = "";
+      els.irAccountConfirm.value = "";
+      resetToken = "";
+      accountMode = "in";
+      noteOverride = (data && data.message) || "Password changed. Sign in with your new password.";
+      return;
+    }
     if (accountMode === "forgot") {
       const email = els.irAccountId.value.trim();
       if (!email.includes("@")) { setAccountError("Enter the email on the account. The reset link is sent there."); return; }
@@ -582,6 +604,17 @@ els.irPurge.addEventListener("click", async () => {
     const raw = localStorage.getItem("afia-session");
     if (raw) session = JSON.parse(raw);
   } catch (e) { session = null; }
+  try {
+    const params = new URLSearchParams(location.search);
+    const token = params.get("reset_token") || "";
+    const email = params.get("email") || "";
+    if (token && email) {
+      resetToken = token;
+      accountMode = "reset";
+      els.irAccountId.value = email;
+      history.replaceState(null, "", location.pathname);
+    }
+  } catch (e) {}
   paintAccount();
   if (session && session.token) {
     accountRequest("auth/me").then((data) => {
