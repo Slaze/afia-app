@@ -4,6 +4,8 @@ process.env.SANITY_WRITE_TOKEN = "test-token";
 
 const state = {
   queries: [],
+  queryUrls: [],
+  queryOpts: [],
   mutates: [],
   assets: 0,
   deleteReadback: null,
@@ -11,6 +13,7 @@ const state = {
   purgeDocs: [],
   purgeReports: [],
   listResult: [],
+  failCreates: false,
 };
 
 function resp(ok, status, obj) {
@@ -32,6 +35,8 @@ global.fetch = async (url, opts = {}) => {
   if (u.includes("/data/query/")) {
     const q = new URL(u).searchParams.get("query") || "";
     state.queries.push(q);
+    state.queryUrls.push(u);
+    state.queryOpts.push(opts.headers || {});
     if (q.includes("ireportReport") && q.includes("reporterId")) return resp(true, 200, { result: state.purgeReports });
     if (q.includes("_id==")) return resp(true, 200, { result: state.deleteReadback ? [state.deleteReadback] : [] });
     if (q.includes("authorId") && state.purgeMode) return resp(true, 200, { result: state.purgeDocs });
@@ -44,6 +49,7 @@ global.fetch = async (url, opts = {}) => {
   }
   if (u.includes("/data/mutate/")) {
     const body = JSON.parse(opts.body || "{}");
+    if (state.failCreates && (body.mutations || []).some((m) => m.create)) return resp(false, 500, { error: "boom" });
     state.mutates.push(body.mutations || []);
     return resp(true, 200, { transactionId: "tx", results: (body.mutations || []).map(() => ({ id: "x", operation: "create" })) });
   }
@@ -58,9 +64,9 @@ function check(name, cond, extra) {
   else { fail += 1; console.log("FAIL", name, extra !== undefined ? JSON.stringify(extra) : ""); }
 }
 function reset() {
-  state.queries = []; state.mutates = []; state.assets = 0;
+  state.queries = []; state.queryUrls = []; state.queryOpts = []; state.mutates = []; state.assets = 0;
   state.deleteReadback = null; state.purgeMode = false;
-  state.purgeDocs = []; state.purgeReports = []; state.listResult = [];
+  state.purgeDocs = []; state.purgeReports = []; state.listResult = []; state.failCreates = false;
 }
 async function call(action, { method = "GET", token, body } = {}) {
   const req = { method, query: { action }, headers: token ? { authorization: "Bearer " + token } : {}, body };
@@ -236,6 +242,89 @@ const valid = { title: "Test headline", body: "Something happened near the marke
     rcodes.push(rr.statusCode);
   }
   check("17 report throttle: 20 pass then 429", rcodes.slice(0, 20).every((c) => c === 200) && rcodes[20] === 429, rcodes);
+
+  // 18 mine requires auth
+  reset();
+  r = await call("mine");
+  check("18 mine no auth 401", r.statusCode === 401 && state.queries.length === 0, r.statusCode);
+
+  // 19 report on pending post 404 (only approved can be reported)
+  reset();
+  state.deleteReadback = { _id: "p1", status: "pending" };
+  r = await call("report", { method: "POST", token: "good-token", body: { id: "p1" } });
+  check("19 report pending post 404, no writes", r.statusCode === 404 && state.mutates.length === 0, r.statusCode);
+
+  // 20 write actions 503 without env token (report/delete/purgeMine)
+  reset();
+  delete process.env.SANITY_WRITE_TOKEN;
+  state.deleteReadback = { _id: "p1", authorId: "42", status: "pending" };
+  const codes20 = [];
+  codes20.push((await call("report", { method: "POST", token: "good-token", body: { id: "p1" } })).statusCode);
+  codes20.push((await call("delete", { method: "POST", token: "good-token", body: { id: "p1" } })).statusCode);
+  codes20.push((await call("purgeMine", { method: "POST", token: "good-token", body: {} })).statusCode);
+  process.env.SANITY_WRITE_TOKEN = "test-token";
+  check("20 report/delete/purgeMine 503 without env token, no writes", codes20.every((c) => c === 503) && state.mutates.length === 0, codes20);
+
+  // 21 limit clamping on list
+  reset();
+  await call("list", { token: undefined });
+  reset();
+  await (async () => {
+    const req = { method: "GET", query: { action: "list", limit: "999" }, headers: {}, body: undefined };
+    const res = { statusCode: null, body: null, headers: {}, status(c) { this.statusCode = c; return this; }, json(o) { this.body = o; return this; }, setHeader(k, v) { this.headers[k] = v; } };
+    await handler(req, res);
+  })();
+  const clampQ = state.queries[0] || "";
+  check("21 list limit clamped to 50", clampQ.includes("[0...50]"), clampQ.slice(0, 120));
+
+  // 22 non-owner delete mismatch 404
+  reset();
+  state.deleteReadback = { _id: "p1", authorId: "someone-else", status: "pending" };
+  r = await call("delete", { method: "POST", token: "good-token", body: { id: "p1" } });
+  check("22 delete someone else's post 404, no delete mutation", r.statusCode === 404 && !deleteIds().includes("p1"), r.statusCode);
+
+  // 23 method enforcement + cache headers + public list sends no token
+  reset();
+  r = await call("purgeMine", { token: "good-token" }); // GET by default in helper
+  check("23a GET purgeMine 405, no writes", r.statusCode === 405 && state.mutates.length === 0, r.statusCode);
+  reset();
+  r = await call("mine", { token: "good-token" });
+  check("23b mine response no-store", r.statusCode === 200 && r.headers["Cache-Control"] === "no-store", r.headers);
+  reset();
+  await call("list");
+  const listUrl = state.queryUrls[0] || "";
+  const listOpts = state.queryOpts[0] || {};
+  check("23c public list uses CDN without auth header", listUrl.includes("apicdn.sanity.io") && !listOpts.Authorization, { listUrl: listUrl.slice(0, 80), listOpts });
+
+  // 24 non-string fields rejected
+  reset();
+  r = await call("submit", { method: "POST", token: "good-token", body: { title: { x: 1 }, body: valid.body, category: "News" } });
+  check("24 object title 400, no writes", r.statusCode === 400 && state.mutates.length === 0, r.statusCode);
+
+  // 25 orphan asset cleanup when create fails
+  reset();
+  state.failCreates = true;
+  r = await call("submit", { method: "POST", token: "good-token", body: { ...valid, imageBase64: PNG.toString("base64") } });
+  check("25 failed create cleans up uploaded asset, 502", r.statusCode === 502 && deleteIds().includes("asset1"), { s: r.statusCode, d: deleteIds() });
+
+  // 26 delete CAS patch when revision known
+  reset();
+  state.deleteReadback = { _id: "p1", authorId: "42", status: "pending", _rev: "rev1" };
+  r = await call("delete", { method: "POST", token: "good-token", body: { id: "p1" } });
+  const flat26 = state.mutates.flat();
+  check("26 delete uses ifRevisionID patch before delete",
+    r.statusCode === 200 && flat26.some((m) => m.patch && m.patch.ifRevisionID === "rev1") && deleteIds().includes("p1"),
+    { s: r.statusCode, flat: flat26 });
+
+  // 27 purgeMine chunking (30 docs -> multiple transactions)
+  reset();
+  state.purgeMode = true;
+  state.purgeDocs = Array.from({ length: 30 }, (_, i) => ({ _id: "p" + i, image: { asset: { _ref: "a" + i } } }));
+  r = await call("purgeMine", { method: "POST", token: "good-token", body: {} });
+  const allIds27 = deleteIds();
+  check("27 purgeMine chunks transactions, deletes all 30 docs",
+    r.statusCode === 200 && r.body && r.body.deleted === 30 && state.mutates.length >= 2 && Array.from({ length: 30 }, (_, i) => "p" + i).every((x) => allIds27.includes(x)),
+    { s: r.statusCode, b: r.body, calls: state.mutates.length, n: allIds27.length });
 
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);

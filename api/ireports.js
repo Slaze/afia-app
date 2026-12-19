@@ -82,13 +82,16 @@ function httpError(status, message, code) {
   return e;
 }
 
-async function sanityQuery(groq, params) {
-  let url = "https://" + PROJECT + ".apicdn.sanity.io/v2021-06-07/data/query/" + DATASET + "?query=" + encodeURIComponent(groq);
+async function sanityQuery(groq, params, opts) {
+  const publicRead = !!(opts && opts.publicRead);
+  const token = publicRead ? "" : writeToken();
+  const host = publicRead || !token ? PROJECT + ".apicdn.sanity.io" : PROJECT + ".api.sanity.io";
+  let url = "https://" + host + "/v2021-06-07/data/query/" + DATASET + "?query=" + encodeURIComponent(groq);
   for (const [k, v] of Object.entries(params || {})) {
     url += "&$" + k + "=" + encodeURIComponent(JSON.stringify(v));
   }
   const headers = {};
-  if (writeToken()) headers.Authorization = "Bearer " + writeToken();
+  if (token) headers.Authorization = "Bearer " + token;
   const response = await fetch(url, { headers });
   if (!response.ok) throw httpError(502, "The report store did not answer.");
   const data = await response.json().catch(() => ({}));
@@ -127,7 +130,8 @@ async function uploadAsset(buf, mime, ext) {
 function throttleHit(map, key, limit) {
   const now = Date.now();
   const arr = (map.get(key) || []).filter((t) => now - t < 3600000);
-  map.set(key, arr);
+  if (arr.length === 0) map.delete(key);
+  else map.set(key, arr);
   return arr.length >= limit;
 }
 
@@ -151,7 +155,7 @@ async function handleList(req, res) {
     '*[_type=="ireport" && status=="approved"' + beforeFilter + NO_DRAFTS +
     "] | order(coalesce(publishedAt, createdAt) desc)[0..." + limit + "]" +
     '{_id,title,body,location,category,authorName,authorId,publishedAt,createdAt,"imageUrl":image.asset->url}';
-  const rows = await sanityQuery(groq, before ? { before } : {});
+  const rows = await sanityQuery(groq, before ? { before } : {}, { publicRead: true });
   res.status(200).json({ posts: rows });
 }
 
@@ -165,10 +169,12 @@ async function handleMine(req, res, user) {
 
 async function handleSubmit(req, res, user) {
   const body = req.body || {};
-  const title = String(body.title || "").trim();
-  const text = String(body.body || "").trim();
-  const location = String(body.location || "").trim();
-  const category = String(body.category || "").trim();
+  const asString = (v) => (typeof v === "string" ? v : "");
+  const title = asString(body.title).trim();
+  const text = asString(body.body).trim();
+  const location = asString(body.location).trim();
+  const category = asString(body.category).trim();
+  if (body.imageBase64 !== undefined && body.imageBase64 !== null && typeof body.imageBase64 !== "string") throw httpError(400, "Photo must be sent as an image.");
   if (title.length < LIMITS.titleMin || title.length > LIMITS.titleMax) throw httpError(400, "Add a headline between 3 and 120 characters.");
   if (text.length < LIMITS.bodyMin || text.length > LIMITS.bodyMax) throw httpError(400, "Write a little more detail (at least 10 characters).");
   if (location.length > LIMITS.locationMax) throw httpError(400, "Location is too long.");
@@ -184,6 +190,7 @@ async function handleSubmit(req, res, user) {
   }
 
   if (throttleHit(submitLog, user.authorKey, LIMITS.submitsPerHour)) throw httpError(429, "You have sent many reports recently. Please wait a bit.");
+  throttleRecord(submitLog, user.authorKey);
   requireToken();
 
   let assetId = null;
@@ -202,17 +209,24 @@ async function handleSubmit(req, res, user) {
   if (location) doc.location = location;
   if (assetId) doc.image = { _type: "image", asset: { _type: "reference", _ref: assetId } };
 
-  const result = await sanityMutate([{ create: doc }]);
-  throttleRecord(submitLog, user.authorKey);
+  let result;
+  try {
+    result = await sanityMutate([{ create: doc }]);
+  } catch (error) {
+    if (assetId) {
+      try { await sanityMutate([{ delete: { id: assetId } }]); } catch (cleanupError) {}
+    }
+    throw error;
+  }
   const id = result && result.results && result.results[0] ? result.results[0].id : null;
   res.status(200).json({ id, status: "pending" });
 }
 
 async function handleReport(req, res, user) {
   const body = req.body || {};
-  const id = String(body.id || "").trim();
+  const id = typeof body.id === "string" ? body.id.trim() : "";
   if (!id) throw httpError(400, "Missing report id.");
-  const reason = String(body.reason || "").trim().slice(0, LIMITS.reasonMax);
+  const reason = (typeof body.reason === "string" ? body.reason : "").trim().slice(0, LIMITS.reasonMax);
   requireToken();
   if (throttleHit(reportLog, user.authorKey, LIMITS.reportsPerHour)) throw httpError(429, "You have sent many reports recently. Please wait a bit.");
   const foundRaw = await sanityQuery('*[_type=="ireport" && _id==$id' + NO_DRAFTS + '][0]{_id,status}', { id });
@@ -227,21 +241,32 @@ async function handleReport(req, res, user) {
   }
   const doc = { _type: "ireportReport", targetId: id, reporterId: user.authorKey, createdAt: new Date().toISOString() };
   if (reason) doc.reason = reason;
-  await sanityMutate([{ create: doc }]);
   throttleRecord(reportLog, user.authorKey);
+  await sanityMutate([{ create: doc }]);
   res.status(200).json({ ok: true });
 }
 
 async function handleDelete(req, res, user) {
   const body = req.body || {};
-  const id = String(body.id || "").trim();
+  const id = typeof body.id === "string" ? body.id.trim() : "";
   if (!id) throw httpError(400, "Missing report id.");
   requireToken();
-  const docRaw = await sanityQuery('*[_type=="ireport" && _id==$id' + NO_DRAFTS + '][0]{_id,authorId,status}', { id });
+  const readbackGroq = '*[_type=="ireport" && _id==$id' + NO_DRAFTS + '][0]{_id,authorId,status,_rev}';
+  const docRaw = await sanityQuery(readbackGroq, { id });
   const doc = Array.isArray(docRaw) ? docRaw[0] : docRaw;
   if (!doc || !doc._id || doc.authorId !== user.authorKey) throw httpError(404, "That report no longer exists.");
   if (doc.status !== "pending") throw httpError(409, "Only waiting reports can be deleted here.");
-  await sanityMutate([{ delete: { id } }]);
+  const mutations = doc._rev
+    ? [{ patch: { id, ifRevisionID: doc._rev, set: { deleteGuard: true } } }, { delete: { id } }]
+    : [{ delete: { id } }];
+  try {
+    await sanityMutate(mutations);
+  } catch (error) {
+    const againRaw = await sanityQuery(readbackGroq, { id }).catch(() => null);
+    const again = Array.isArray(againRaw) ? againRaw[0] : againRaw;
+    if (again && again.status === "approved") throw httpError(409, "Only waiting reports can be deleted here.");
+    throw error;
+  }
   res.status(200).json({ ok: true });
 }
 
@@ -256,11 +281,13 @@ async function handlePurgeMine(req, res, user) {
     if (assetId) mutations.push({ delete: { id: assetId } });
   }
   for (const r of reports) mutations.push({ delete: { id: r._id } });
-  if (mutations.length) await sanityMutate(mutations);
+  for (let i = 0; i < mutations.length; i += 25) {
+    await sanityMutate(mutations.slice(i, i + 25));
+  }
   res.status(200).json({ deleted: docs.length });
 }
 
-const PUBLIC_ACTIONS = new Set(["list"]);
+const ACTION_METHODS = { list: "GET", mine: "GET", submit: "POST", report: "POST", delete: "POST", purgeMine: "POST" };
 
 async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -271,12 +298,18 @@ async function handler(req, res) {
     return;
   }
   const action = String(req.query.action || "");
+  const expectedMethod = ACTION_METHODS[action];
+  if (!expectedMethod) {
+    res.status(404).json({ message: "Unknown action." });
+    return;
+  }
+  if (req.method !== expectedMethod) {
+    res.status(405).json({ message: "Method not allowed." });
+    return;
+  }
+  if (action !== "list") res.setHeader("Cache-Control", "no-store");
   try {
     if (action === "list") return await handleList(req, res);
-    if (!["mine", "submit", "report", "delete", "purgeMine"].includes(action)) {
-      res.status(404).json({ message: "Unknown action." });
-      return;
-    }
     const user = await verifyUser(req);
     if (!user) {
       res.status(401).json({ message: "Sign in to use iReports." });

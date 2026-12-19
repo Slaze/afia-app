@@ -233,7 +233,11 @@ function paintAccount() {
 
 els.irModeIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
 els.irModeUp.addEventListener("click", () => { accountMode = "up"; setAccountError(""); paintAccount(); });
-els.irSignOut.addEventListener("click", () => { signOutLocal(); setStatus("Signed out."); });
+els.irSignOut.addEventListener("click", async () => {
+  try { await accountRequest("auth/logout", {}); } catch (e) {}
+  signOutLocal();
+  setStatus("Signed out.");
+});
 
 els.irAccountForm.addEventListener("submit", async (event) => {
   event.preventDefault();
@@ -554,6 +558,20 @@ els.irPurge.addEventListener("click", async () => {
     if (raw) session = JSON.parse(raw);
   } catch (e) { session = null; }
   paintAccount();
+  if (session && session.token) {
+    accountRequest("auth/me").then((data) => {
+      if (!session) return;
+      const u = (data && data.user) || data || {};
+      if (u && (u.name || u.email)) {
+        rememberSession({
+          token: session.token,
+          name: u.name || session.name,
+          email: u.email || session.email,
+          phone: u.phone || session.phone || "",
+        });
+      }
+    }).catch((error) => { if (error.status === 401) signOutLocal(); });
+  }
   loadList(false);
 })();
 </script>
