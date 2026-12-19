@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iReports - Afia TV</title>
+<meta name="description" content="File a news report with Afia TV. Reports are checked by the newsroom before they appear in the timeline.">
+<style>
+  :root { color-scheme: dark; --bg:#111111; --card:#1c1c1c; --line:#2b2b2b; --ink:#f2f2f2; --dim:#a8a8a8; --accent:#f15a22; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  main { max-width:680px; margin:0 auto; padding:20px 16px 64px; }
+  header { display:flex; align-items:center; gap:14px; padding:6px 0 14px; }
+  header img { height:34px; }
+  h1 { font-size:1.35rem; margin:0; }
+  .sub { color:var(--dim); margin:2px 0 0; font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin:14px 0; }
+  label { display:block; font-size:.85rem; color:var(--dim); margin:12px 0 4px; }
+  input[type=text], input[type=email], input[type=password], input[type=tel], select, textarea {
+    width:100%; background:#141414; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:10px 12px; font:inherit; font-size:1rem; }
+  textarea { min-height:110px; resize:vertical; }
+  button { font:inherit; cursor:pointer; border-radius:999px; border:1px solid var(--line); background:#242424; color:var(--ink); padding:9px 16px; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  button:disabled { opacity:.55; cursor:default; }
+  button.ghost { background:transparent; border-color:transparent; color:var(--accent); padding:6px 8px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:12px; }
+  .tabs { display:flex; gap:8px; margin:18px 0 4px; }
+  .tabs button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+  .post img.photo { width:100%; border-radius:8px; display:block; margin-bottom:10px; }
+  .post h3 { margin:0 0 6px; font-size:1.08rem; }
+  .post p { margin:0 0 8px; white-space:pre-wrap; }
+  .meta { color:var(--dim); font-size:.85rem; }
+  .chip { display:inline-block; font-size:.72rem; letter-spacing:.04em; text-transform:uppercase; color:#fff; background:var(--accent); border-radius:999px; padding:2px 9px; margin-bottom:8px; }
+  .badge { display:inline-block; font-size:.75rem; border-radius:999px; padding:2px 9px; margin:6px 0; border:1px solid var(--line); color:var(--dim); }
+  .badge.approved { color:#7fd48a; border-color:#2f5233; }
+  .badge.rejected { color:#ff9a8a; border-color:#5c2e26; }
+  .error { color:#ff9a8a; min-height:1.2em; margin:8px 0 0; font-size:.92rem; }
+  .okmsg { color:#7fd48a; min-height:1.2em; margin:8px 0 0; font-size:.92rem; }
+  .reportbox { margin-top:10px; }
+  .reportbox input { margin-bottom:8px; }
+  #irPhotoPreview { max-width:100%; border-radius:8px; margin-top:10px; display:none; }
+  .empty { color:var(--dim); text-align:center; padding:28px 10px; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="afia-wordmark-white.png" alt="Afia">
+    <div>
+      <h1>iReports</h1>
+      <p class="sub">News from the public, checked by the Afia newsroom before it appears.</p>
+    </div>
+  </header>
+
+  <p id="irStatus" class="error" role="status"></p>
+
+  <section class="card" id="irAccountCard">
+    <form id="irAccountForm" autocomplete="on">
+      <div id="irSignedInBar" hidden>
+        <p style="margin:0">Posting as <strong id="irSignedInName"></strong></p>
+        <div class="row"><button type="button" id="irSignOut">Sign out</button></div>
+      </div>
+      <div id="irSignInFields">
+        <div class="row" style="margin-top:0">
+          <button type="button" id="irModeIn" aria-pressed="true">Sign in</button>
+          <button type="button" id="irModeUp" aria-pressed="false">Create account</button>
+        </div>
+        <label id="irNameLabel" hidden>Name
+          <input type="text" id="irAccountName" autocomplete="name" placeholder="Your name">
+        </label>
+        <label>Email or phone
+          <input type="text" id="irAccountId" autocomplete="username" placeholder="you@example.com">
+        </label>
+        <label id="irPhoneLabel" hidden>Phone (optional)
+          <input type="tel" id="irAccountPhone" autocomplete="tel" placeholder="0803 000 0000">
+        </label>
+        <label>Password
+          <input type="password" id="irAccountPassword" autocomplete="current-password">
+        </label>
+        <label id="irConfirmLabel" hidden>Confirm password
+          <input type="password" id="irAccountConfirm" autocomplete="new-password">
+        </label>
+        <p id="irAccountError" class="error"></p>
+        <div class="row"><button type="submit" class="primary" id="irAccountSubmit">Sign in</button></div>
+        <p class="meta" id="irAccountNote">Use your existing Afia account, or create one. Posting needs an account; reading does not.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="card" id="irCompose" hidden>
+    <h2 style="margin:0 0 4px;font-size:1.05rem">File a report</h2>
+    <p class="meta" style="margin:0">It stays private until the newsroom approves it.</p>
+    <label>Photo (optional)
+      <input type="file" id="irPhoto" accept="image/*">
+    </label>
+    <img id="irPhotoPreview" alt="Photo preview">
+    <label>Headline
+      <input type="text" id="irTitle" maxlength="120" placeholder="What happened?">
+    </label>
+    <label>Category
+      <select id="irCategory">
+        <option>News</option><option>Event</option><option>Traffic</option>
+        <option>Weather</option><option>Sport</option><option>Community</option><option>Other</option>
+      </select>
+    </label>
+    <label>Location (optional)
+      <input type="text" id="irLocation" maxlength="120" placeholder="Street, town, or area">
+    </label>
+    <label>Details
+      <textarea id="irBody" maxlength="4000" placeholder="Tell us what you saw. Who, what, where, when."></textarea>
+    </label>
+    <p id="irComposeMsg" class="okmsg"></p>
+    <div class="row"><button type="button" class="primary" id="irSubmit">Send report</button></div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button type="button" id="irTabTimeline" aria-pressed="true">Timeline</button>
+    <button type="button" id="irTabMine" aria-pressed="false" hidden>My reports</button>
+  </div>
+
+  <div id="irTimelineWrap">
+    <div id="irTimeline"></div>
+    <div class="row" style="justify-content:center"><button type="button" id="irMore" hidden>Load more</button></div>
+  </div>
+
+  <div id="irMineWrap" hidden>
+    <div id="irMine"></div>
+    <div class="row"><button type="button" id="irPurge" hidden>Delete all my iReports</button></div>
+  </div>
+</main>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const els = {};
+["irStatus","irAccountForm","irAccountId","irAccountName","irAccountPhone","irAccountPassword","irAccountConfirm",
+ "irAccountSubmit","irAccountError","irAccountNote","irSignedInBar","irSignedInName","irSignOut","irSignInFields",
+ "irModeIn","irModeUp","irNameLabel","irPhoneLabel","irConfirmLabel","irCompose","irPhoto","irPhotoPreview",
+ "irTitle","irCategory","irLocation","irBody","irSubmit","irComposeMsg","irTimeline","irMine","irTabTimeline",
+ "irTabMine","irMore","irPurge","irMineWrap","irTimelineWrap"].forEach((id) => { els[id] = $(id); });
+
+let session = null;
+let accountMode = "in";
+let photoFile = null;
+let lastCursor = null;
+let purgeArmed = false;
+let purgeTimer = null;
+
+function apiBase() {
+  return location.hostname.endsWith("vercel.app") ? "" : "https://afiatvapp.vercel.app";
+}
+function authEndpoint(path) {
+  if (location.hostname.endsWith("vercel.app")) return "/api/auth?path=" + encodeURIComponent(path);
+  return "https://stem.iconiaglobal.com/api/v1/" + path;
+}
+function irApi(action) {
+  return apiBase() + "/api/ireports?action=" + encodeURIComponent(action);
+}
+function digitsOf(v) { return String(v || "").replace(/\D/g, ""); }
+function setStatus(text) { els.irStatus.textContent = text || ""; }
+function setAccountError(text) { els.irAccountError.textContent = text || ""; }
+function blockedAuthors() {
+  try { const v = JSON.parse(localStorage.getItem("afia-blocked-authors") || "[]"); return Array.isArray(v) ? v : []; }
+  catch (e) { return []; }
+}
+function saveBlocked(list) { try { localStorage.setItem("afia-blocked-authors", JSON.stringify(list)); } catch (e) {} }
+
+async function accountRequest(path, body) {
+  const headers = { Accept: "application/json" };
+  if (body) headers["Content-Type"] = "application/json";
+  if (session && session.token) headers.Authorization = "Bearer " + session.token;
+  const response = await fetch(authEndpoint(path), {
+    method: body ? "POST" : "GET", headers,
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    let msg = data.message || "That did not work. Try again.";
+    if (data.errors) { const f = Object.values(data.errors)[0]; msg = Array.isArray(f) ? f[0] : String(f); }
+    if (String(msg).includes("artisan") || String(msg).includes("do not match")) msg = "No account matches that email or phone.";
+    const err = new Error(msg); err.status = response.status; throw err;
+  }
+  return data;
+}
+
+async function irRequest(action, options) {
+  const opts = options || {};
+  const headers = { Accept: "application/json" };
+  if (opts.body) headers["Content-Type"] = "application/json";
+  if (session && session.token) headers.Authorization = "Bearer " + session.token;
+  const response = await fetch(irApi(action), { method: opts.method || "GET", headers, body: opts.body ? JSON.stringify(opts.body) : undefined });
+  const data = await response.json().catch(() => ({}));
+  if (response.status === 401) { signOutLocal(); }
+  return { status: response.status, data };
+}
+
+function rememberSession(next) {
+  session = next;
+  try {
+    if (next) localStorage.setItem("afia-session", JSON.stringify(next));
+    else localStorage.removeItem("afia-session");
+  } catch (e) {}
+  paintAccount();
+}
+function signOutLocal() {
+  rememberSession(null);
+  els.irTabMine.hidden = true;
+  els.irMineWrap.hidden = true;
+  els.irTabTimeline.setAttribute("aria-pressed", "true");
+  els.irTabMine.setAttribute("aria-pressed", "false");
+  els.irTimelineWrap.hidden = false;
+}
+
+function paintAccount() {
+  const signedIn = !!(session && session.token);
+  els.irSignedInBar.hidden = !signedIn;
+  els.irSignInFields.hidden = signedIn;
+  els.irSignedInName.textContent = signedIn ? (session.name || "Account") : "";
+  els.irCompose.hidden = !signedIn;
+  els.irTabMine.hidden = !signedIn;
+  const up = accountMode === "up";
+  els.irNameLabel.hidden = !up;
+  els.irPhoneLabel.hidden = !up;
+  els.irConfirmLabel.hidden = !up;
+  els.irAccountSubmit.textContent = up ? "Create account" : "Sign in";
+  els.irModeIn.setAttribute("aria-pressed", up ? "false" : "true");
+  els.irModeUp.setAttribute("aria-pressed", up ? "true" : "false");
+  els.irAccountPassword.autocomplete = up ? "new-password" : "current-password";
+}
+
+els.irModeIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
+els.irModeUp.addEventListener("click", () => { accountMode = "up"; setAccountError(""); paintAccount(); });
+els.irSignOut.addEventListener("click", () => { signOutLocal(); setStatus("Signed out."); });
+
+els.irAccountForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  setAccountError("");
+  const submit = els.irAccountSubmit;
+  submit.disabled = true;
+  submit.textContent = accountMode === "up" ? "Creating account..." : "Signing in...";
+  try {
+    if (accountMode === "up") {
+      const name = els.irAccountName.value.trim();
+      const email = els.irAccountId.value.trim();
+      const phone = digitsOf(els.irAccountPhone.value);
+      const password = els.irAccountPassword.value;
+      const confirm = els.irAccountConfirm.value;
+      if (!name) { setAccountError("Add a username."); return; }
+      if (!email.includes("@")) { setAccountError("Add an email. That is where the confirmation is sent."); return; }
+      if (password.length < 8) { setAccountError("Use at least 8 characters."); return; }
+      if (password !== confirm) { setAccountError("The two passwords do not match."); return; }
+      if (phone && (phone.length < 10 || phone.length > 15)) { setAccountError("Check the phone number, or leave it blank."); return; }
+      const data = await accountRequest("auth/register", { name, email, phone: phone || null, password, password_confirmation: confirm });
+      rememberSession({
+        token: data.token,
+        name: (data.user && data.user.name) || name,
+        email: (data.user && data.user.email) || email,
+        phone: (data.user && data.user.phone) || "",
+      });
+      els.irAccountPassword.value = ""; els.irAccountConfirm.value = "";
+      setStatus("Account created. Check your email to confirm it.");
+    } else {
+      const raw = els.irAccountId.value.trim();
+      const body = { password: els.irAccountPassword.value };
+      if (raw.includes("@")) body.email = raw; else body.phone = digitsOf(raw);
+      if (!body.email && (!body.phone || body.phone.length < 10)) { setAccountError("Enter your email or phone."); return; }
+      const data = await accountRequest("auth/login", body);
+      rememberSession({
+        token: data.token,
+        name: (data.user && data.user.name) || "Account",
+        email: (data.user && data.user.email) || body.email || "",
+        phone: (data.user && data.user.phone) || "",
+      });
+      els.irAccountPassword.value = "";
+      setStatus("");
+    }
+    loadMine();
+  } catch (error) {
+    setAccountError(error.message || "That did not work. Try again.");
+  } finally {
+    submit.disabled = false;
+    paintAccount();
+  }
+});
+
+function lagosTime(iso) {
+  if (!iso) return "";
+  try {
+    return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Lagos", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  } catch (e) { return ""; }
+}
+
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+
+async function reportPost(postId, reason) {
+  const { status, data } = await irRequest("report", { method: "POST", body: { id: postId, reason } });
+  if (status === 200) { setStatus("Thanks. The newsroom will look at this report."); return true; }
+  if (status === 503 && data.code === "not_configured") { setStatus("Reports are opening soon."); return false; }
+  setStatus(data.message || "Could not send that report. Try again.");
+  return false;
+}
+
+function postCard(post, mineMode) {
+  const card = el("article", "card post");
+  if (post.imageUrl) {
+    const img = el("img", "photo");
+    img.src = post.imageUrl; img.alt = ""; img.loading = "lazy";
+    card.appendChild(img);
+  }
+  if (post.category) card.appendChild(el("span", "chip", post.category));
+  card.appendChild(el("h3", null, post.title || ""));
+  if (post.body) card.appendChild(el("p", null, post.body));
+  const metaBits = [];
+  if (post.location) metaBits.push(post.location);
+  metaBits.push(post.authorName || "Afia reader");
+  const when = lagosTime(post.publishedAt || post.createdAt);
+  if (when) metaBits.push(when);
+  card.appendChild(el("p", "meta", metaBits.join(" · ")));
+
+  if (mineMode) {
+    const badgeText = post.status === "approved" ? "Approved" : post.status === "rejected" ? "Rejected" : "Waiting for approval";
+    const badge = el("span", "badge " + (post.status === "approved" ? "approved" : post.status === "rejected" ? "rejected" : ""), badgeText);
+    card.appendChild(badge);
+    if (post.status === "pending") {
+      const row = el("div", "row");
+      const del = el("button", null, "Delete");
+      del.type = "button";
+      del.addEventListener("click", async () => {
+        del.disabled = true;
+        const { status, data } = await irRequest("delete", { method: "POST", body: { id: post._id } });
+        if (status === 200) { card.remove(); setStatus("Report deleted."); }
+        else { del.disabled = false; setStatus(data.message || "Could not delete that report."); }
+      });
+      row.appendChild(del);
+      card.appendChild(row);
+    }
+    return card;
+  }
+
+  const row = el("div", "row");
+  const reportBtn = el("button", "ghost", "Report");
+  const blockBtn = el("button", "ghost", "Block " + (post.authorName || "author"));
+  reportBtn.type = "button"; blockBtn.type = "button";
+  const reportBox = el("div", "reportbox");
+  reportBox.hidden = true;
+  const reasonInput = el("input");
+  reasonInput.type = "text"; reasonInput.placeholder = "Why should the newsroom look at this? (optional)"; reasonInput.maxLength = 500;
+  const sendReport = el("button", null, "Send report");
+  sendReport.type = "button";
+  sendReport.addEventListener("click", async () => {
+    if (!session || !session.token) { setStatus("Sign in to report a post."); document.querySelector("main").scrollIntoView(); return; }
+    sendReport.disabled = true;
+    const ok = await reportPost(post._id, reasonInput.value.trim());
+    sendReport.disabled = false;
+    if (ok) { reportBox.hidden = true; }
+  });
+  reportBox.appendChild(reasonInput);
+  reportBox.appendChild(sendReport);
+  reportBtn.addEventListener("click", () => { reportBox.hidden = !reportBox.hidden; });
+  blockBtn.addEventListener("click", () => {
+    const list = blockedAuthors();
+    if (post.authorId && !list.includes(post.authorId)) { list.push(post.authorId); saveBlocked(list); }
+    card.remove();
+    setStatus("Posts from this author are hidden on this phone.");
+  });
+  row.appendChild(reportBtn);
+  row.appendChild(blockBtn);
+  card.appendChild(row);
+  card.appendChild(reportBox);
+  return card;
+}
+
+async function loadList(append) {
+  setStatus(append ? "" : "Loading reports...");
+  const params = new URLSearchParams({ limit: "20" });
+  if (append && lastCursor) params.set("before", lastCursor);
+  let response;
+  try {
+    response = await fetch(irApi("list") + "&" + params.toString(), { headers: { Accept: "application/json" } });
+  } catch (e) {
+    setStatus("Reports could not load. Check your connection and try again.");
+    return;
+  }
+  const data = await response.json().catch(() => ({}));
+  if (response.status !== 200) {
+    setStatus(data.message || "Reports could not load. Try again.");
+    return;
+  }
+  setStatus("");
+  const posts = Array.isArray(data.posts) ? data.posts : [];
+  const blocked = blockedAuthors();
+  const visible = posts.filter((p) => !p.authorId || !blocked.includes(p.authorId));
+  if (!append) els.irTimeline.textContent = "";
+  if (!append && visible.length === 0) {
+    els.irTimeline.appendChild(el("p", "empty", "No approved reports yet. Be the first to file one."));
+  }
+  for (const post of visible) els.irTimeline.appendChild(postCard(post, false));
+  if (posts.length) lastCursor = posts[posts.length - 1].publishedAt || posts[posts.length - 1].createdAt || lastCursor;
+  els.irMore.hidden = !(posts.length >= 20);
+}
+
+async function loadMine() {
+  if (!session || !session.token) return;
+  const { status, data } = await irRequest("mine");
+  els.irMine.textContent = "";
+  if (status !== 200) {
+    if (session && session.token) els.irMine.appendChild(el("p", "empty", data.message || "Your reports could not load."));
+    return;
+  }
+  const posts = Array.isArray(data.posts) ? data.posts : [];
+  if (!posts.length) els.irMine.appendChild(el("p", "empty", "You have not filed a report yet."));
+  for (const post of posts) els.irMine.appendChild(postCard(post, true));
+  els.irPurge.hidden = !posts.length;
+}
+
+els.irMore.addEventListener("click", () => loadList(true));
+els.irTabTimeline.addEventListener("click", () => {
+  els.irTimelineWrap.hidden = false; els.irMineWrap.hidden = true;
+  els.irTabTimeline.setAttribute("aria-pressed", "true");
+  els.irTabMine.setAttribute("aria-pressed", "false");
+});
+els.irTabMine.addEventListener("click", () => {
+  els.irTimelineWrap.hidden = true; els.irMineWrap.hidden = false;
+  els.irTabTimeline.setAttribute("aria-pressed", "false");
+  els.irTabMine.setAttribute("aria-pressed", "true");
+  loadMine();
+});
+
+els.irPhoto.addEventListener("change", () => {
+  photoFile = els.irPhoto.files && els.irPhoto.files[0] ? els.irPhoto.files[0] : null;
+  if (photoFile) {
+    els.irPhotoPreview.src = URL.createObjectURL(photoFile);
+    els.irPhotoPreview.style.display = "block";
+  } else {
+    els.irPhotoPreview.style.display = "none";
+    els.irPhotoPreview.removeAttribute("src");
+  }
+});
+
+function resizedBase64(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      URL.revokeObjectURL(url);
+      const maxSide = 1600;
+      const scale = Math.min(1, maxSide / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.max(1, Math.round(img.width * scale));
+      canvas.height = Math.max(1, Math.round(img.height * scale));
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+      canvas.toBlob((blob) => {
+        if (!blob) { reject(new Error("Could not read that photo.")); return; }
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result || "").split(",")[1] || "");
+        reader.onerror = () => reject(new Error("Could not read that photo."));
+        reader.readAsDataURL(blob);
+      }, "image/jpeg", 0.82);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("That photo could not be opened.")); };
+    img.src = url;
+  });
+}
+
+els.irSubmit.addEventListener("click", async () => {
+  const msg = els.irComposeMsg;
+  msg.textContent = "";
+  msg.className = "okmsg";
+  if (!session || !session.token) { msg.className = "error"; msg.textContent = "Sign in to file a report."; return; }
+  const title = els.irTitle.value.trim();
+  const body = els.irBody.value.trim();
+  if (title.length < 3) { msg.className = "error"; msg.textContent = "Add a headline."; return; }
+  if (body.length < 10) { msg.className = "error"; msg.textContent = "Add a few more details."; return; }
+  els.irSubmit.disabled = true;
+  els.irSubmit.textContent = "Sending...";
+  try {
+    const payload = { title, body, category: els.irCategory.value, location: els.irLocation.value.trim() };
+    if (photoFile) payload.imageBase64 = await resizedBase64(photoFile);
+    const { status, data } = await irRequest("submit", { method: "POST", body: payload });
+    if (status === 200) {
+      msg.textContent = "Sent. It will appear in the timeline once the newsroom approves it.";
+      els.irTitle.value = ""; els.irBody.value = ""; els.irLocation.value = "";
+      els.irPhoto.value = ""; photoFile = null;
+      els.irPhotoPreview.style.display = "none";
+      loadMine();
+    } else if (status === 503 && data.code === "not_configured") {
+      msg.className = "error"; msg.textContent = "Reports are opening soon.";
+    } else if (status === 401) {
+      msg.className = "error"; msg.textContent = "Your sign-in expired. Sign in again.";
+    } else {
+      msg.className = "error"; msg.textContent = data.message || "Could not send that report. Try again.";
+    }
+  } catch (error) {
+    msg.className = "error";
+    msg.textContent = error.message || "Could not send that report. Check your connection.";
+  } finally {
+    els.irSubmit.disabled = false;
+    els.irSubmit.textContent = "Send report";
+  }
+});
+
+els.irPurge.addEventListener("click", async () => {
+  if (!purgeArmed) {
+    purgeArmed = true;
+    els.irPurge.textContent = "Tap again to delete all your iReports";
+    purgeTimer = setTimeout(() => {
+      purgeArmed = false;
+      els.irPurge.textContent = "Delete all my iReports";
+    }, 5000);
+    return;
+  }
+  clearTimeout(purgeTimer);
+  purgeArmed = false;
+  els.irPurge.disabled = true;
+  const { status, data } = await irRequest("purgeMine", { method: "POST", body: {} });
+  els.irPurge.disabled = false;
+  els.irPurge.textContent = "Delete all my iReports";
+  if (status === 200) {
+    els.irMine.textContent = "";
+    els.irMine.appendChild(el("p", "empty", "Your iReports were deleted."));
+    els.irPurge.hidden = true;
+    setStatus("Your iReports were deleted.");
+    loadList(false);
+  } else {
+    setStatus(data.message || "Could not delete your reports. Try again.");
+  }
+});
+
+(function init() {
+  try {
+    const raw = localStorage.getItem("afia-session");
+    if (raw) session = JSON.parse(raw);
+  } catch (e) { session = null; }
+  paintAccount();
+  loadList(false);
+})();
+</script>
+</body>
+</html>
