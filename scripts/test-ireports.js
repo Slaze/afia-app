@@ -16,6 +16,7 @@ const state = {
   listResult: [],
   failCreates: false,
   mutateHeaders: [],
+  assetUrls: [],
 };
 
 function resp(ok, status, obj) {
@@ -47,6 +48,7 @@ global.fetch = async (url, opts = {}) => {
   }
   if (u.includes("/assets/images/")) {
     state.assets += 1;
+    state.assetUrls.push(u);
     return resp(true, 200, { _id: "asset" + state.assets });
   }
   if (u.includes("/data/mutate/")) {
@@ -71,6 +73,7 @@ function reset() {
   state.deleteReadback = null; state.purgeMode = false;
   state.purgeDocs = []; state.purgeReports = []; state.listResult = []; state.failCreates = false;
   state.mutateHeaders = [];
+  state.assetUrls = [];
 }
 async function call(action, { method = "GET", token, body } = {}) {
   const req = { method, query: { action }, headers: token ? { authorization: "Bearer " + token } : {}, body };
@@ -351,6 +354,14 @@ const valid = { title: "Test headline", body: "Something happened near the marke
   process.env.SANITY_WRITE_TOKEN = "test-token";
   process.env.SANITY_PROJECT_ID = "testproj";
   check("29 env whitespace trimmed for token/header", r.statusCode === 200 && authHeader === "Bearer test-token", { s: r.statusCode, authHeader });
+
+  // 30 asset upload uses the real Sanity path (/assets/images/{dataset}, no /datasets/)
+  reset();
+  r = await call("submit", { method: "POST", token: "nested-token", body: { ...valid, imageBase64: PNG.toString("base64") } });
+  const assetUrl = state.assetUrls[0] || "";
+  check("30 asset upload URL is /assets/images/production",
+    r.statusCode === 200 && assetUrl === "https://testproj.api.sanity.io/v2021-06-07/assets/images/production?filename=ireport.png",
+    assetUrl);
 
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
