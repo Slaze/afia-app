@@ -21,9 +21,16 @@ const LIMITS = {
   listDefault: 20,
   listMax: 50,
   submitsPerHour: 10,
+  reportsPerHour: 20,
 };
 
 const submitLog = new Map();
+const reportLog = new Map();
+// Token-authenticated Sanity queries on this API version use the raw
+// perspective, which includes drafts. Public/author reads must exclude
+// them explicitly. purgeMine intentionally omits this filter so it also
+// sweeps the caller's drafts.
+const NO_DRAFTS = ' && !(_id in path("drafts.**"))';
 
 function writeToken() {
   return process.env.SANITY_WRITE_TOKEN || "";
@@ -39,6 +46,7 @@ function authorKeyFor(raw) {
   const id = u.id !== undefined && u.id !== null ? u.id : u._id !== undefined && u._id !== null ? u._id : u.user_id;
   if (id !== undefined && id !== null && String(id) !== "") return String(id);
   const email = String(u.email || "").trim().toLowerCase();
+  if (!email) return null;
   return crypto.createHash("sha256").update(email).digest("hex");
 }
 
@@ -62,7 +70,9 @@ async function verifyUser(req) {
   if (!response.ok) return null;
   const data = await response.json().catch(() => null);
   if (!data) return null;
-  return { authorKey: authorKeyFor(data), name: authorNameFor(data) };
+  const authorKey = authorKeyFor(data);
+  if (!authorKey) return null;
+  return { authorKey, name: authorNameFor(data) };
 }
 
 function httpError(status, message, code) {
@@ -114,17 +124,17 @@ async function uploadAsset(buf, mime, ext) {
   return id;
 }
 
-function throttleHit(key) {
+function throttleHit(map, key, limit) {
   const now = Date.now();
-  const arr = (submitLog.get(key) || []).filter((t) => now - t < 3600000);
-  submitLog.set(key, arr);
-  return arr.length >= LIMITS.submitsPerHour;
+  const arr = (map.get(key) || []).filter((t) => now - t < 3600000);
+  map.set(key, arr);
+  return arr.length >= limit;
 }
 
-function throttleRecord(key) {
-  const arr = submitLog.get(key) || [];
+function throttleRecord(map, key) {
+  const arr = map.get(key) || [];
   arr.push(Date.now());
-  submitLog.set(key, arr);
+  map.set(key, arr);
 }
 
 function requireToken() {
@@ -138,7 +148,7 @@ async function handleList(req, res) {
   const before = String(req.query.before || "").trim();
   const beforeFilter = before ? " && coalesce(publishedAt, createdAt) < $before" : "";
   const groq =
-    '*[_type=="ireport" && status=="approved"' + beforeFilter +
+    '*[_type=="ireport" && status=="approved"' + beforeFilter + NO_DRAFTS +
     "] | order(coalesce(publishedAt, createdAt) desc)[0..." + limit + "]" +
     '{_id,title,body,location,category,authorName,authorId,publishedAt,createdAt,"imageUrl":image.asset->url}';
   const rows = await sanityQuery(groq, before ? { before } : {});
@@ -147,7 +157,7 @@ async function handleList(req, res) {
 
 async function handleMine(req, res, user) {
   const rows = await sanityQuery(
-    '*[_type=="ireport" && authorId==$authorId] | order(createdAt desc)[0...50]{_id,title,body,location,category,authorName,authorId,status,publishedAt,createdAt,"imageUrl":image.asset->url}',
+    '*[_type=="ireport" && authorId==$authorId' + NO_DRAFTS + '] | order(createdAt desc)[0...50]{_id,title,body,location,category,authorName,authorId,status,publishedAt,createdAt,"imageUrl":image.asset->url}',
     { authorId: user.authorKey }
   );
   res.status(200).json({ posts: rows });
@@ -173,7 +183,7 @@ async function handleSubmit(req, res, user) {
     image.buf = buf;
   }
 
-  if (throttleHit(user.authorKey)) throw httpError(429, "You have sent many reports recently. Please wait a bit.");
+  if (throttleHit(submitLog, user.authorKey, LIMITS.submitsPerHour)) throw httpError(429, "You have sent many reports recently. Please wait a bit.");
   requireToken();
 
   let assetId = null;
@@ -193,7 +203,7 @@ async function handleSubmit(req, res, user) {
   if (assetId) doc.image = { _type: "image", asset: { _type: "reference", _ref: assetId } };
 
   const result = await sanityMutate([{ create: doc }]);
-  throttleRecord(user.authorKey);
+  throttleRecord(submitLog, user.authorKey);
   const id = result && result.results && result.results[0] ? result.results[0].id : null;
   res.status(200).json({ id, status: "pending" });
 }
@@ -204,12 +214,21 @@ async function handleReport(req, res, user) {
   if (!id) throw httpError(400, "Missing report id.");
   const reason = String(body.reason || "").trim().slice(0, LIMITS.reasonMax);
   requireToken();
-  const foundRaw = await sanityQuery('*[_type=="ireport" && _id==$id][0]{_id,status}', { id });
+  if (throttleHit(reportLog, user.authorKey, LIMITS.reportsPerHour)) throw httpError(429, "You have sent many reports recently. Please wait a bit.");
+  const foundRaw = await sanityQuery('*[_type=="ireport" && _id==$id' + NO_DRAFTS + '][0]{_id,status}', { id });
   const found = Array.isArray(foundRaw) ? foundRaw[0] : foundRaw;
   if (!found || !found._id || found.status !== "approved") throw httpError(404, "That report no longer exists.");
+  const since = new Date(Date.now() - 86400000).toISOString();
+  const dupRaw = await sanityQuery('*[_type=="ireportReport" && reporterId==$reporterId && targetId==$targetId && createdAt > $since' + NO_DRAFTS + '][0]{_id}', { reporterId: user.authorKey, targetId: id, since });
+  const dup = Array.isArray(dupRaw) ? dupRaw[0] : dupRaw;
+  if (dup && dup._id) {
+    res.status(200).json({ ok: true, duplicate: true });
+    return;
+  }
   const doc = { _type: "ireportReport", targetId: id, reporterId: user.authorKey, createdAt: new Date().toISOString() };
   if (reason) doc.reason = reason;
   await sanityMutate([{ create: doc }]);
+  throttleRecord(reportLog, user.authorKey);
   res.status(200).json({ ok: true });
 }
 
@@ -218,7 +237,7 @@ async function handleDelete(req, res, user) {
   const id = String(body.id || "").trim();
   if (!id) throw httpError(400, "Missing report id.");
   requireToken();
-  const docRaw = await sanityQuery('*[_type=="ireport" && _id==$id][0]{_id,authorId,status}', { id });
+  const docRaw = await sanityQuery('*[_type=="ireport" && _id==$id' + NO_DRAFTS + '][0]{_id,authorId,status}', { id });
   const doc = Array.isArray(docRaw) ? docRaw[0] : docRaw;
   if (!doc || !doc._id || doc.authorId !== user.authorKey) throw httpError(404, "That report no longer exists.");
   if (doc.status !== "pending") throw httpError(409, "Only waiting reports can be deleted here.");

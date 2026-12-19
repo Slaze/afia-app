@@ -95,6 +95,7 @@
       <input type="file" id="irPhoto" accept="image/*">
     </label>
     <img id="irPhotoPreview" alt="Photo preview">
+    <div class="row" id="irPhotoRemoveRow" hidden><button type="button" class="ghost" id="irPhotoRemove">Remove photo</button></div>
     <label>Headline
       <input type="text" id="irTitle" maxlength="120" placeholder="What happened?">
     </label>
@@ -137,12 +138,13 @@ const els = {};
 ["irStatus","irAccountForm","irAccountId","irAccountName","irAccountPhone","irAccountPassword","irAccountConfirm",
  "irAccountSubmit","irAccountError","irAccountNote","irSignedInBar","irSignedInName","irSignOut","irSignInFields",
  "irModeIn","irModeUp","irNameLabel","irPhoneLabel","irConfirmLabel","irCompose","irPhoto","irPhotoPreview",
- "irTitle","irCategory","irLocation","irBody","irSubmit","irComposeMsg","irTimeline","irMine","irTabTimeline",
+ "irTitle","irCategory","irLocation","irBody","irSubmit","irComposeMsg","irPhotoRemove","irPhotoRemoveRow","irTimeline","irMine","irTabTimeline",
  "irTabMine","irMore","irPurge","irMineWrap","irTimelineWrap"].forEach((id) => { els[id] = $(id); });
 
 let session = null;
 let accountMode = "in";
 let photoFile = null;
+let previewUrl = null;
 let lastCursor = null;
 let purgeArmed = false;
 let purgeTimer = null;
@@ -398,7 +400,8 @@ async function loadList(append) {
   const visible = posts.filter((p) => !p.authorId || !blocked.includes(p.authorId));
   if (!append) els.irTimeline.textContent = "";
   if (!append && visible.length === 0) {
-    els.irTimeline.appendChild(el("p", "empty", "No approved reports yet. Be the first to file one."));
+    const msg = posts.length ? "All posts here are from authors you blocked." : "No approved reports yet. Be the first to file one.";
+    els.irTimeline.appendChild(el("p", "empty", msg));
   }
   for (const post of visible) els.irTimeline.appendChild(postCard(post, false));
   if (posts.length) lastCursor = posts[posts.length - 1].publishedAt || posts[posts.length - 1].createdAt || lastCursor;
@@ -424,6 +427,7 @@ els.irTabTimeline.addEventListener("click", () => {
   els.irTimelineWrap.hidden = false; els.irMineWrap.hidden = true;
   els.irTabTimeline.setAttribute("aria-pressed", "true");
   els.irTabMine.setAttribute("aria-pressed", "false");
+  loadList(false);
 });
 els.irTabMine.addEventListener("click", () => {
   els.irTimelineWrap.hidden = true; els.irMineWrap.hidden = false;
@@ -432,16 +436,28 @@ els.irTabMine.addEventListener("click", () => {
   loadMine();
 });
 
+function clearPhoto() {
+  photoFile = null;
+  els.irPhoto.value = "";
+  if (previewUrl) { URL.revokeObjectURL(previewUrl); previewUrl = null; }
+  els.irPhotoPreview.style.display = "none";
+  els.irPhotoPreview.removeAttribute("src");
+  els.irPhotoRemoveRow.hidden = true;
+}
+
 els.irPhoto.addEventListener("change", () => {
   photoFile = els.irPhoto.files && els.irPhoto.files[0] ? els.irPhoto.files[0] : null;
   if (photoFile) {
-    els.irPhotoPreview.src = URL.createObjectURL(photoFile);
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = URL.createObjectURL(photoFile);
+    els.irPhotoPreview.src = previewUrl;
     els.irPhotoPreview.style.display = "block";
+    els.irPhotoRemoveRow.hidden = false;
   } else {
-    els.irPhotoPreview.style.display = "none";
-    els.irPhotoPreview.removeAttribute("src");
+    clearPhoto();
   }
 });
+els.irPhotoRemove.addEventListener("click", clearPhoto);
 
 function resizedBase64(file) {
   return new Promise((resolve, reject) => {
@@ -487,9 +503,8 @@ els.irSubmit.addEventListener("click", async () => {
     if (status === 200) {
       msg.textContent = "Sent. It will appear in the timeline once the newsroom approves it.";
       els.irTitle.value = ""; els.irBody.value = ""; els.irLocation.value = "";
-      els.irPhoto.value = ""; photoFile = null;
-      els.irPhotoPreview.style.display = "none";
-      loadMine();
+      clearPhoto();
+      els.irTabMine.click();
     } else if (status === 503 && data.code === "not_configured") {
       msg.className = "error"; msg.textContent = "Reports are opening soon.";
     } else if (status === 401) {

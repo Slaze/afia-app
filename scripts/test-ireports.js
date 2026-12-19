@@ -25,6 +25,8 @@ global.fetch = async (url, opts = {}) => {
     if (auth === "Bearer nested-token") return resp(true, 200, { user: { _id: "u9", name: "Nested", email: "n@example.com" } });
     if (auth === "Bearer noid-token") return resp(true, 200, { name: "NoId", email: "noid@example.com" });
     if (auth === "Bearer throttle-token") return resp(true, 200, { id: "thr1", name: "Thr", email: "thr@example.com" });
+    if (auth === "Bearer empty-token") return resp(true, 200, { name: "Mystery" });
+    if (auth === "Bearer reporter-token") return resp(true, 200, { id: "rep1", name: "Reporter", email: "rep@example.com" });
     return resp(false, 401, { message: "Unauthenticated." });
   }
   if (u.includes("/data/query/")) {
@@ -186,6 +188,54 @@ const valid = { title: "Test headline", body: "Something happened near the marke
     codes.push(rr.statusCode);
   }
   check("13 throttle: 10 pass then 429", codes.slice(0, 10).every((c) => c === 200) && codes[10] === 429 && codes[11] === 429, codes);
+
+  // 14 author-key collision fail-closed
+  reset();
+  r = await call("submit", { method: "POST", token: "empty-token", body: valid });
+  check("14 empty-id/empty-email user 401, no writes", r.statusCode === 401 && state.mutates.length === 0, r.statusCode);
+
+  // 15 draft exclusion on public/author reads, sweep on purge
+  reset();
+  await call("list");
+  const listQ = state.queries[0] || "";
+  reset();
+  await call("mine", { token: "good-token" });
+  const mineQ = state.queries[0] || "";
+  reset();
+  state.deleteReadback = { _id: "p1", authorId: "42", status: "pending" };
+  await call("delete", { method: "POST", token: "good-token", body: { id: "p1" } });
+  const delQ = state.queries[0] || "";
+  reset();
+  state.purgeMode = true;
+  state.purgeDocs = [{ _id: "p1", image: { asset: { _ref: "a1" } } }];
+  await call("purgeMine", { method: "POST", token: "good-token", body: {} });
+  const purgeQs = state.queries.join(" ");
+  check("15 drafts excluded from list/mine/delete, purge sweeps drafts",
+    listQ.includes("drafts.**") && mineQ.includes("drafts.**") && delQ.includes("drafts.**") && !purgeQs.includes("drafts.**"),
+    { listQ, mineQ, delQ, purgeQs });
+  state.purgeMode = false;
+
+  // 16 report dedupe
+  reset();
+  state.deleteReadback = { _id: "post1", status: "approved" };
+  await call("report", { method: "POST", token: "good-token", body: { id: "post1" } });
+  const repCreates1 = creates().filter((c) => c._type === "ireportReport").length;
+  state.purgeReports = [{ _id: "r1" }];
+  r = await call("report", { method: "POST", token: "good-token", body: { id: "post1" } });
+  const repCreates2 = creates().filter((c) => c._type === "ireportReport").length;
+  check("16 duplicate report deduped",
+    r.statusCode === 200 && r.body && r.body.duplicate === true && repCreates1 === 1 && repCreates2 === 1,
+    { s: r.statusCode, b: r.body, repCreates1, repCreates2 });
+
+  // 17 report throttle
+  reset();
+  state.deleteReadback = { _id: "x", status: "approved" };
+  const rcodes = [];
+  for (let i = 0; i < 21; i += 1) {
+    const rr = await call("report", { method: "POST", token: "reporter-token", body: { id: "t" + i } });
+    rcodes.push(rr.statusCode);
+  }
+  check("17 report throttle: 20 pass then 429", rcodes.slice(0, 20).every((c) => c === 200) && rcodes[20] === 429, rcodes);
 
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
