@@ -62,7 +62,7 @@
         <div class="row"><button type="button" id="irSignOut">Sign out</button></div>
       </div>
       <div id="irSignInFields">
-        <div class="row" style="margin-top:0">
+        <div class="row" style="margin-top:0" id="irModesRow">
           <button type="button" id="irModeIn" aria-pressed="true">Sign in</button>
           <button type="button" id="irModeUp" aria-pressed="false">Create account</button>
         </div>
@@ -82,7 +82,10 @@
           <input type="password" id="irAccountConfirm" autocomplete="new-password">
         </label>
         <p id="irAccountError" class="error"></p>
-        <div class="row"><button type="submit" class="primary" id="irAccountSubmit">Sign in</button></div>
+        <div class="row"><button type="submit" class="primary" id="irAccountSubmit">Sign in</button>
+          <button type="button" class="ghost" id="irForgot">Forgot password?</button>
+          <button type="button" class="ghost" id="irBackToSignIn" hidden>Back to sign in</button>
+        </div>
         <p class="meta" id="irAccountNote">Use your existing Afia account, or create one. Posting needs an account; reading does not.</p>
       </div>
     </form>
@@ -137,12 +140,13 @@ const $ = (id) => document.getElementById(id);
 const els = {};
 ["irStatus","irAccountForm","irAccountId","irAccountName","irAccountPhone","irAccountPassword","irAccountConfirm",
  "irAccountSubmit","irAccountError","irAccountNote","irSignedInBar","irSignedInName","irSignOut","irSignInFields",
- "irModeIn","irModeUp","irNameLabel","irPhoneLabel","irConfirmLabel","irCompose","irPhoto","irPhotoPreview",
+ "irModeIn","irModeUp","irModesRow","irForgot","irBackToSignIn","irNameLabel","irPhoneLabel","irConfirmLabel","irCompose","irPhoto","irPhotoPreview",
  "irTitle","irCategory","irLocation","irBody","irSubmit","irComposeMsg","irPhotoRemove","irPhotoRemoveRow","irTimeline","irMine","irTabTimeline",
  "irTabMine","irMore","irPurge","irMineWrap","irTimelineWrap"].forEach((id) => { els[id] = $(id); });
 
 let session = null;
 let accountMode = "in";
+let noteOverride = "";
 let photoFile = null;
 let previewUrl = null;
 let lastCursor = null;
@@ -222,17 +226,30 @@ function paintAccount() {
   els.irCompose.hidden = !signedIn;
   els.irTabMine.hidden = !signedIn;
   const up = accountMode === "up";
+  const forgot = accountMode === "forgot";
   els.irNameLabel.hidden = !up;
   els.irPhoneLabel.hidden = !up;
   els.irConfirmLabel.hidden = !up;
-  els.irAccountSubmit.textContent = up ? "Create account" : "Sign in";
+  els.irModesRow.hidden = forgot;
+  els.irAccountPassword.parentElement.hidden = forgot;
+  els.irForgot.hidden = forgot || up;
+  els.irBackToSignIn.hidden = !forgot;
+  els.irAccountSubmit.textContent = forgot ? "Send reset link" : up ? "Create account" : "Sign in";
   els.irModeIn.setAttribute("aria-pressed", up ? "false" : "true");
   els.irModeUp.setAttribute("aria-pressed", up ? "true" : "false");
   els.irAccountPassword.autocomplete = up ? "new-password" : "current-password";
+  if (forgot) els.irAccountNote.textContent = "Enter the email on the account. The reset link is sent there.";
+  else if (!signedIn) els.irAccountNote.textContent = "Use your existing Afia account, or create one. Posting needs an account; reading does not.";
+  if (noteOverride) {
+    els.irAccountNote.textContent = noteOverride;
+    noteOverride = "";
+  }
 }
 
 els.irModeIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
 els.irModeUp.addEventListener("click", () => { accountMode = "up"; setAccountError(""); paintAccount(); });
+els.irForgot.addEventListener("click", () => { accountMode = "forgot"; setAccountError(""); paintAccount(); });
+els.irBackToSignIn.addEventListener("click", () => { accountMode = "in"; setAccountError(""); paintAccount(); });
 els.irSignOut.addEventListener("click", async () => {
   try { await accountRequest("auth/logout", {}); } catch (e) {}
   signOutLocal();
@@ -244,8 +261,16 @@ els.irAccountForm.addEventListener("submit", async (event) => {
   setAccountError("");
   const submit = els.irAccountSubmit;
   submit.disabled = true;
-  submit.textContent = accountMode === "up" ? "Creating account..." : "Signing in...";
+  submit.textContent = accountMode === "forgot" ? "Sending..." : accountMode === "up" ? "Creating account..." : "Signing in...";
   try {
+    if (accountMode === "forgot") {
+      const email = els.irAccountId.value.trim();
+      if (!email.includes("@")) { setAccountError("Enter the email on the account. The reset link is sent there."); return; }
+      const data = await accountRequest("auth/forgot-password", { email });
+      noteOverride = (data && data.message) || "If an account exists for that email, a reset link is on its way.";
+      accountMode = "in";
+      return;
+    }
     if (accountMode === "up") {
       const name = els.irAccountName.value.trim();
       const email = els.irAccountId.value.trim();
