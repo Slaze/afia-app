@@ -15,6 +15,7 @@ const state = {
   purgeReports: [],
   listResult: [],
   failCreates: false,
+  mutateHeaders: [],
 };
 
 function resp(ok, status, obj) {
@@ -50,6 +51,7 @@ global.fetch = async (url, opts = {}) => {
   }
   if (u.includes("/data/mutate/")) {
     const body = JSON.parse(opts.body || "{}");
+    state.mutateHeaders.push(opts.headers || {});
     if (state.failCreates && (body.mutations || []).some((m) => m.create)) return resp(false, 500, { error: "boom" });
     state.mutates.push(body.mutations || []);
     return resp(true, 200, { transactionId: "tx", results: (body.mutations || []).map(() => ({ id: "x", operation: "create" })) });
@@ -68,6 +70,7 @@ function reset() {
   state.queries = []; state.queryUrls = []; state.queryOpts = []; state.mutates = []; state.assets = 0;
   state.deleteReadback = null; state.purgeMode = false;
   state.purgeDocs = []; state.purgeReports = []; state.listResult = []; state.failCreates = false;
+  state.mutateHeaders = [];
 }
 async function call(action, { method = "GET", token, body } = {}) {
   const req = { method, query: { action }, headers: token ? { authorization: "Bearer " + token } : {}, body };
@@ -338,6 +341,16 @@ const valid = { title: "Test headline", body: "Something happened near the marke
   const defUrl = state.queryUrls[0] || "";
   process.env.SANITY_PROJECT_ID = "testproj";
   check("28b list falls back to station project when unset", defUrl.includes("p9qytxax.apicdn.sanity.io"), defUrl.slice(0, 90));
+
+  // 29 pasted env values with whitespace are trimmed before use
+  reset();
+  process.env.SANITY_WRITE_TOKEN = " test-token\n";
+  process.env.SANITY_PROJECT_ID = " testproj ";
+  r = await call("submit", { method: "POST", token: "good-token", body: valid });
+  const authHeader = (state.mutateHeaders[0] || {}).Authorization || "";
+  process.env.SANITY_WRITE_TOKEN = "test-token";
+  process.env.SANITY_PROJECT_ID = "testproj";
+  check("29 env whitespace trimmed for token/header", r.statusCode === 200 && authHeader === "Bearer test-token", { s: r.statusCode, authHeader });
 
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);

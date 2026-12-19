@@ -9,10 +9,10 @@
 const crypto = require("crypto");
 
 function projectId() {
-  return process.env.SANITY_PROJECT_ID || "p9qytxax";
+  return (process.env.SANITY_PROJECT_ID || "p9qytxax").trim();
 }
 function datasetName() {
-  return process.env.SANITY_DATASET || "production";
+  return (process.env.SANITY_DATASET || "production").trim();
 }
 const STEM_BASE = "https://stem.iconiaglobal.com/api/v1";
 const CATEGORIES = ["News", "Event", "Traffic", "Weather", "Sport", "Community", "Other"];
@@ -39,7 +39,7 @@ const reportLog = new Map();
 const NO_DRAFTS = ' && !(_id in path("drafts.**"))';
 
 function writeToken() {
-  return process.env.SANITY_WRITE_TOKEN || "";
+  return (process.env.SANITY_WRITE_TOKEN || "").trim();
 }
 
 function meUser(raw) {
@@ -327,6 +327,7 @@ async function handler(req, res) {
     if (action === "delete") return await handleDelete(req, res, user);
     return await handlePurgeMine(req, res, user);
   } catch (error) {
+    console.error("ireports", action, error && error.stack ? error.stack : error);
     const status = error.status || 500;
     const body = { message: status >= 500 && !error.code ? "Something went wrong. Try again." : error.message };
     if (error.code) body.code = error.code;
