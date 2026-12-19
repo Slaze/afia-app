@@ -123,7 +123,7 @@ function sniffImage(buf) {
 
 async function uploadAsset(buf, mime, ext) {
   const response = await fetch(
-    "https://" + projectId() + ".api.sanity.io/v2021-06-07/assets/images/datasets/" + datasetName() + "?filename=ireport." + ext,
+    "https://" + projectId() + ".api.sanity.io/v2021-06-07/assets/images/" + datasetName() + "?filename=ireport." + ext,
     { method: "POST", headers: { Authorization: "Bearer " + writeToken(), "Content-Type": mime }, body: buf }
   );
   if (!response.ok) throw httpError(502, "The photo could not be saved.");
